@@ -119,6 +119,7 @@
  ]
 }
 </script>
+<link rel="stylesheet" href="/assets/css/site-v1.css">
 </head>
 <body>
 
@@ -149,9 +150,15 @@
           <li><a href="/solitary-study/">The Solitary Study<span class="nav-sub-note">A recommended syllabus for learning the Western esoteric tradition through the writers themselves</span></a></li>
         </ul>
       </li>
-      <li class="nav-mobile-only"><a href="/#contact">Inquire</a></li>
+      <!-- ga:book-mobile --><li class="nav-mobile-only"><a href="/#pricing">Book a Reading</a></li><li class="nav-mobile-only"><a href="/?service=consultation#contact" data-service="consultation">Schedule a Consultation</a></li><!-- /ga:book-mobile -->
     </ul>
-    <a href="/#begin" class="nav-cta">Begin a Consultation</a>
+    <!-- ga:book --><div class="ga-book" data-ga-book>
+      <a href="/#pricing" class="nav-cta ga-book-btn" aria-haspopup="true" aria-expanded="false" aria-controls="ga-book-menu">Book a Reading</a>
+      <ul class="ga-book-menu" id="ga-book-menu">
+        <li><a href="/#pricing">Book a Reading<span>Hermetic Tarot and Hermetic Praxis readings, booked directly</span></a></li>
+        <li><a href="/?service=consultation#contact" data-service="consultation">Schedule a Consultation<span>Complimentary 15-minute consultation for bespoke and ceremonial work</span></a></li>
+      </ul>
+    </div><!-- /ga:book -->
     <button class="nav-toggle" id="navToggle" aria-label="Menu" aria-controls="navLinks">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
         <line x1="3" y1="6" x2="21" y2="6"/>
@@ -342,22 +349,38 @@
 
 </main>
 
-<footer>
+<!-- ga:closing --><section class="ga-close" aria-labelledby="ga-close-h">
+  <div class="container ga-close-grid">
+    <div class="ga-close-media">
+      <p class="eyebrow ga-close-kick">From the lectures</p>
+      <div class="ga-yt" data-yt="WxWFyuKFz6Y">
+        <button type="button" class="ga-yt-play" aria-label="Play video: How Tarot Really Works: Psychic Ability, Intuition, Synchronicity, or Something More">
+          <img src="https://i.ytimg.com/vi/WxWFyuKFz6Y/hqdefault.jpg" alt="" loading="lazy" width="480" height="360">
+          <span class="ga-yt-icon" aria-hidden="true"><svg viewBox="0 0 68 48"><rect x="1" y="1" width="66" height="46" rx="10"/><path d="M27 15 L46 24 L27 33 Z"/></svg></span>
+        </button>
+      </div>
+      <p class="ga-close-vtitle">How Tarot Really Works: Psychic Ability, Intuition, Synchronicity, or Something More <span>· <a href="/lectures/how-tarot-really-works/">Read the lecture</a></span></p>
+    </div>
+    <div class="ga-close-text">
+      <p class="eyebrow ga-close-kick">A private reading</p>
+      <h2 id="ga-close-h">Sit for a <span class="italic-accent">reading.</span></h2>
+      <p>The tradition explored on these pages is also a living practice. I give private Hermetic Tarot and Hermetic Praxis readings in person in New Jersey, and by Zoom or phone anywhere in the world.</p>
+      <p class="ga-close-fine">Readings can be booked directly. For bespoke and ceremonial work, such as an altar, a talisman or a blessing, begin with a complimentary 15-minute consultation.</p>
+      <div class="ga-close-actions">
+        <a href="/#pricing" class="btn btn-primary">Book a Reading <svg class="arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+        <a href="/?service=consultation#contact" class="btn btn-ghost" data-service="consultation">Schedule a Consultation</a>
+      </div>
+    </div>
+  </div>
+</section><!-- /ga:closing -->
+
+<!-- ga:footer --><footer>
   <div class="container">
     <div class="footer-grid">
       <div>
-        <div class="footer-brand">
-          <svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true">
-            <circle cx="50" cy="50" r="42"/>
-            <path d="M50 8 L92 50 L50 92 L8 50 Z"/>
-            <path d="M50 8 L50 92 M8 50 L92 50"/>
-            <circle cx="50" cy="50" r="6" fill="currentColor"/>
-          </svg>
-          GRECO ARCANA
-        </div>
-        <p>
-          A serious practice in hermetic tarot, ceremonial magic, and spiritual alchemy, rooted in the Western Mystery Tradition and conducted with the discipline that tradition requires.
-        </p>
+        <div class="footer-brand"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><circle cx="50" cy="50" r="42"/><path d="M50 8 L92 50 L50 92 L8 50 Z"/><path d="M50 8 L50 92 M8 50 L92 50"/><circle cx="50" cy="50" r="6" fill="currentColor"/></svg>GRECO ARCANA</div>
+        <p>A serious practice in hermetic tarot, ceremonial magic, and spiritual alchemy, rooted in the Western Mystery Tradition and conducted with the discipline that tradition requires.</p>
+        <p class="ga-foot-book"><a href="/#pricing">Book a Reading</a> · <a href="/?service=consultation#contact">Schedule a Consultation</a></p>
       </div>
       <div>
         <h5>Practice</h5>
@@ -365,10 +388,11 @@
           <li><a href="/#about">The Practitioner</a></li>
           <li><a href="/services/">Offerings</a></li>
           <li><a href="/#pricing">Pricing</a></li>
-          <li><a href="/new-jersey/">Hidden New Jersey</a></li>
           <li><a href="/lectures/">Lectures</a></li>
+          <li><a href="/new-jersey/">Hidden New Jersey</a></li>
           <li><a href="/occult-archives/">The Occult Archives</a></li>
           <li><a href="/solitary-study/">The Solitary Study</a></li>
+          <li><a href="/silver-temple/">The Silver Temple</a></li>
         </ul>
       </div>
       <div>
@@ -383,10 +407,11 @@
       <div>
         <h5>Ceremonial</h5>
         <ul>
-          <li><a href="/services/ceremonial-magic/">Ceremonial Magic</a></li>
-          <li><a href="/services/talismans-and-amulets/">Talismans</a></li>
+          <li><a href="/services/ceremonial-magic/">Blessings &amp; Ceremonial Magic</a></li>
+          <li><a href="/services/altar-creation/">Altar Creation</a></li>
+          <li><a href="/services/talismans-and-amulets/">Talismans &amp; Amulets</a></li>
           <li><a href="/services/tarot-deck-consecration/">Consecrations</a></li>
-          <li><a href="/#contact">Mentorship</a></li>
+          <li><a href="/?service=mentorship#contact">Mentorship</a></li>
         </ul>
       </div>
     </div>
@@ -396,10 +421,11 @@
       <p>By Appointment · NJ</p>
     </div>
   </div>
-</footer>
+</footer><!-- /ga:footer -->
 
 <script src="/assets/js/main.js"></script>
 <script src="/assets/js/nav-v2.js" defer></script>
 <script src="/assets/js/study-v1.js" defer></script>
+<script src="/assets/js/site-v1.js" defer></script>
 </body>
 </html>
