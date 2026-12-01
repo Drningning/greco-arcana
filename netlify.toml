@@ -6,8 +6,15 @@
   # from occult-archives/_src/catalogue.json on every deploy. Standard-library Python only.
   # If this ever fails, Netlify keeps the previous version of the site live.
   # Then builds The Solitary Study from solitary-study/_src/study.json (its pages and sitemap block).
-  command = "python3 scripts/build_archives.py && python3 scripts/build_study.py"
+  # Order: shared components on every hand-written page (scripts/site_partials.py), the two
+  # generators, then the sitemap check, which lists any page not yet in sitemap.xml.
+  command = "python3 scripts/sync_site.py && python3 scripts/build_archives.py && python3 scripts/build_study.py && python3 scripts/build_sitemap.py"
 
+# Trailing slashes: every Greco Arcana page is a folder with an index.html, so its one
+# address ends in a slash (/lectures/). Netlify sends the no-slash form there with a 301,
+# and every page's canonical tag and sitemap entry use the slash form. The Silver Temple
+# keeps its .html addresses (/silver-temple/faq.html), which its canonical tags name.
+#
 # Pretty URLs — these are the redirects for the new multi-page structure.
 # Netlify by default serves /services/banishing-rituals/index.html at the
 # URL /services/banishing-rituals/ — these redirects ensure clean URLs work

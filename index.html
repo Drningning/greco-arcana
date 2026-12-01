@@ -53,8 +53,14 @@
       },
       "areaServed": [
         { "@type": "State", "name": "New Jersey" },
+        { "@type": "AdministrativeArea", "name": "Union County, New Jersey" },
+        { "@type": "AdministrativeArea", "name": "Essex County, New Jersey" },
+        { "@type": "AdministrativeArea", "name": "Hudson County, New Jersey" },
+        { "@type": "AdministrativeArea", "name": "Mercer County, New Jersey" },
+        { "@type": "AdministrativeArea", "name": "Monmouth County, New Jersey" },
+        { "@type": "AdministrativeArea", "name": "Cape May County, New Jersey" },
         { "@type": "State", "name": "New York" },
-        { "@type": "Place", "name": "Worldwide (via Zoom)" }
+        { "@type": "Place", "name": "Worldwide (via Zoom and phone)" }
       ],
       "serviceType": [
         "Hermetic Tarot Reading",
@@ -94,7 +100,11 @@
         "Sacred Geometry",
         "The Perennial Philosophy"
       ],
-      "worksFor": { "@id": "https://grecoarcana.com/#business" }
+      "worksFor": { "@id": "https://grecoarcana.com/#business" },
+      "sameAs": [
+        "https://www.youtube.com/@GrecoArcana",
+        "https://www.instagram.com/grecoarcana/"
+      ]
     },
     {
       "@type": "WebSite",
@@ -208,6 +218,7 @@
     .hero-lede-long{font-size:1.05rem;}
   }
 </style>
+<link rel="stylesheet" href="/assets/css/site-v1.css">
 </head>
 
 <body>
@@ -240,9 +251,15 @@
           <li><a href="/solitary-study/">The Solitary Study<span class="nav-sub-note">A recommended syllabus for learning the Western esoteric tradition through the writers themselves</span></a></li>
         </ul>
       </li>
-      <li class="nav-mobile-only"><a href="#contact">Inquire</a></li>
+      <!-- ga:book-mobile --><li class="nav-mobile-only"><a href="/#pricing">Book a Reading</a></li><li class="nav-mobile-only"><a href="/?service=consultation#contact" data-service="consultation">Schedule a Consultation</a></li><!-- /ga:book-mobile -->
     </ul>
-    <a href="#begin" class="nav-cta">Begin a Consultation</a>
+    <!-- ga:book --><div class="ga-book" data-ga-book>
+      <a href="/#pricing" class="nav-cta ga-book-btn" aria-haspopup="true" aria-expanded="false" aria-controls="ga-book-menu">Book a Reading</a>
+      <ul class="ga-book-menu" id="ga-book-menu">
+        <li><a href="/#pricing">Book a Reading<span>Hermetic Tarot and Hermetic Praxis readings, booked directly</span></a></li>
+        <li><a href="/?service=consultation#contact" data-service="consultation">Schedule a Consultation<span>Complimentary 15-minute consultation for bespoke and ceremonial work</span></a></li>
+      </ul>
+    </div><!-- /ga:book -->
     <button class="nav-toggle" id="navToggle" aria-label="Menu">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
         <line x1="3" y1="6" x2="21" y2="6"/>
@@ -283,15 +300,15 @@
   <div class="hero-content">
     <div class="hero-eyebrow">
       <span class="dash"></span>
-      <span class="eyebrow">Hermetic Tarot · Ceremonial Magic · New Jersey</span>
+      <h1 class="hero-h1">Hermetic Tarot Readings &amp; Ceremonial Magic in New Jersey &amp; Online</h1>
       <span class="dash"></span>
     </div>
 
-    <h1>
+    <p class="hero-motto">
       <span style="animation-delay: 0.5s">Know thyself.</span><br>
       <span style="animation-delay: 0.8s">Then act accordingly.</span>
       <span class="accent" style="animation: fadeIn 1.2s 1.3s var(--ease-out) forwards; opacity:0;">As above, so below.</span>
-    </h1>
+    </p>
 
     <div class="hero-lede hero-lede-long">
       <p>The ancients called it the <em>Royal Art</em>: the work of discovering the hidden order of creation, and learning to participate in it consciously.</p>
@@ -302,14 +319,14 @@
     </div>
 
     <div class="hero-cta-group">
-      <a href="#begin" class="btn btn-primary">
-        Begin the Work
-        <svg class="arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-          <line x1="5" y1="12" x2="19" y2="12"/>
-          <polyline points="12 5 19 12 12 19"/>
-        </svg>
-      </a>
-      <a href="#services" class="btn btn-ghost">Explore the Mysteries</a>
+      <span class="hero-cta-path">
+        <a href="#pricing" class="btn btn-primary">Book a Reading <svg class="arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+        <span class="hero-cta-note">Tarot and Hermetic Praxis readings</span>
+      </span>
+      <span class="hero-cta-path">
+        <a href="#contact" class="btn btn-ghost" data-service="consultation">Schedule a Consultation</a>
+        <span class="hero-cta-note">Complimentary 15-minute intake for bespoke work</span>
+      </span>
     </div>
   </div>
 
@@ -399,11 +416,25 @@
     </figure>
     <div class="reveal begin-text">
       <span class="eyebrow" style="display:block; margin-bottom: 1.5rem;">Start Here</span>
-      <h2>Begin with a Private <span class="italic-accent">Symbolic Consultation.</span></h2>
-      <p>Most clients do not need to know which service to choose before they begin. The first step is a Private Symbolic Consultation. This brief introductory session allows us to understand what you are facing, clarify the question, and determine the right form of work. In some cases, that may be a Hermetic Tarot reading. In others, it may call for the full Hermetic Praxis Reading, a blessing, an altar, a talisman or amulet, a consecration, or another form of ceremonial support.</p>
-      <p>Greco Arcana does not operate as a casual booking menu. The work begins by understanding the matter properly. If you are facing a serious decision, a relationship crossroads, a career transition, a spiritual blockage, a home issue, a repeated symbolic pattern, or a need for ritual support, begin here.</p>
+      <h2>Two ways to <span class="italic-accent">begin.</span></h2>
+      <p>If you already know that you would like a reading, you may book it directly. Every reading is given live and in conversation, in person in New Jersey or by Zoom anywhere in the world, and any preparatory notes will reach you before we meet.</p>
+      <div class="begin-paths">
+        <div class="begin-path">
+          <h3>Direct readings</h3>
+          <ul>
+            <li>Resolution to an Issue <span>· $100</span></li>
+            <li>Comprehensive Reading <span>· $300</span></li>
+            <li>Hermetic Praxis Reading <span>· $400</span></li>
+          </ul>
+          <a href="#pricing" class="btn btn-primary">Book a Reading <svg class="arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+        </div>
+        <div class="begin-path">
+          <h3>Bespoke &amp; ceremonial work</h3>
+          <p>Altar creation, custom talismans and amulets, blessings of homes and spaces, and mentorship begin with a complimentary 15-minute Private Symbolic Consultation. So does any matter that does not yet have a clear shape: a serious decision, a complex crossroads, a pattern that keeps returning.</p>
+          <a href="#contact" class="btn btn-ghost" data-service="consultation">Schedule a Consultation</a>
+        </div>
+      </div>
       <p class="begin-gold">Tell me what you are facing, and we will determine the correct form of work.</p>
-      <a href="#contact" class="btn btn-primary">Begin with a Private Symbolic Consultation <svg class="arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
     </div>
   </div>
 </section>
@@ -663,7 +694,7 @@
     </div>
 
     <p class="reveal" style="max-width: 680px; margin: 0 auto 3rem; text-align: center; color: var(--vellum-aged); font-size: 1.02rem; line-height: 1.7; border: 1px solid rgba(201,169,110,0.2); padding: 1.4rem 1.8rem;">
-      New here? You do not need to choose from this menu. Begin with a <a href="#begin" style="color: var(--gold);">Private Symbolic Consultation</a> and we will determine the right form of work together.
+      Readings may be booked directly from this menu. Unsure which is right, or looking for bespoke ceremonial work? Begin with a complimentary 15-minute <a href="#contact" data-service="consultation" style="color: var(--gold);">Private Symbolic Consultation</a>.
     </p>
 
     <!-- Tarot Readings -->
@@ -681,7 +712,7 @@
           Yes-or-no questions. Decision alignment. For those who already know the territory and need a single clear signal.
         </p>
         <span class="note">Reserved for current Greco Arcana clients.</span>
-        <div class="card-actions"><a href="/services/hermetic-tarot-reading/" class="btn btn-ghost">Learn more</a><a href="#contact" class="btn btn-ghost">Inquire</a></div>
+        <div class="card-actions"><a href="/services/hermetic-tarot-reading/" class="btn btn-ghost">Learn more</a><a href="#contact" data-service="aligned" class="btn btn-ghost">Inquire</a></div>
       </div>
 
       <div class="price-card">
@@ -696,7 +727,7 @@
         <p class="description">
           A focused working for career and work questions, family matters, and romantic relationship examinations. We approach your situation from the perspectives of fire, water, air, and earth, and we see where each element leads your journey.
         </p>
-        <div class="card-actions"><a href="/services/hermetic-tarot-reading/" class="btn btn-ghost">Learn more</a><a href="#contact" class="btn btn-ghost">Book</a></div>
+        <div class="card-actions"><a href="/services/hermetic-tarot-reading/" class="btn btn-ghost">Learn more</a><a href="#contact" data-service="single" class="btn btn-ghost">Book</a></div>
       </div>
 
       <div class="price-card">
@@ -712,7 +743,7 @@
         <p class="description">
           The full spectrum of the tarot, turned upon yourself. Where the Clear Sign and the Resolution are chosen by design, here we see what lies underneath the material you, and we go wherever that takes us.
         </p>
-        <div class="card-actions"><a href="/services/hermetic-tarot-reading/" class="btn btn-ghost">Learn more</a><a href="#contact" class="btn btn-ghost">Book</a></div>
+        <div class="card-actions"><a href="/services/hermetic-tarot-reading/" class="btn btn-ghost">Learn more</a><a href="#contact" data-service="comprehensive" class="btn btn-ghost">Book</a></div>
       </div>
 
       <div class="price-card featured">
@@ -728,7 +759,7 @@
         <p class="description">
           Tarot, astrology, ceremonial magic, numerology, gematria, and herbal alchemy—integrated. Multiple spreads, full natal chart, and personal numerology alignment.
         </p>
-        <div class="card-actions"><a href="/services/hermetic-praxis-reading/" class="btn btn-ghost">Learn more</a><a href="#contact" class="btn btn-primary">Reserve</a></div>
+        <div class="card-actions"><a href="/services/hermetic-praxis-reading/" class="btn btn-ghost">Learn more</a><a href="#contact" data-service="praxis" class="btn btn-primary">Reserve</a></div>
       </div>
     </div>
 
@@ -750,7 +781,7 @@
           <p class="description">
             Proper consecration of a scrying stone—your instrument is awakened to the work it was made for.
           </p>
-          <div class="card-actions"><a href="/services/shewstone-consecration/" class="btn btn-ghost">Learn more</a><a href="#contact" class="btn btn-ghost">Inquire</a></div>
+          <div class="card-actions"><a href="/services/shewstone-consecration/" class="btn btn-ghost">Learn more</a><a href="#contact" data-service="shewstone" class="btn btn-ghost">Inquire</a></div>
         </div>
 
         <div class="price-card">
@@ -764,7 +795,7 @@
           <p class="description">
             For homes, offices, real estate transactions, or new spaces. A full ceremonial blessing performed on-site, with purification, consecration, and protection proper to the place and its purpose.
           </p>
-          <div class="card-actions"><a href="/services/ceremonial-magic/" class="btn btn-ghost">Learn more</a><a href="#contact" class="btn btn-ghost">Inquire</a></div>
+          <div class="card-actions"><a href="/services/ceremonial-magic/" class="btn btn-ghost">Learn more</a><a href="#contact" data-service="blessing" class="btn btn-ghost">Inquire</a></div>
         </div>
 
         <div class="price-card">
@@ -781,7 +812,7 @@
           <p class="description">
             A home altar built from your chart, your numbers, your cards, your ancestors, and the spirits of your land. A working source of power, not a shelf of objects.
           </p>
-          <div class="card-actions"><a href="/services/altar-creation/" class="btn btn-ghost">Learn more</a><a href="#contact" class="btn btn-ghost">Inquire</a></div>
+          <div class="card-actions"><a href="/services/altar-creation/" class="btn btn-ghost">Learn more</a><a href="#contact" data-service="altar" class="btn btn-ghost">Inquire</a></div>
         </div>
 
         <div class="price-card">
@@ -796,7 +827,7 @@
           <p class="description">
             A full consecration ritual to make a new deck your own. Performed at appropriate planetary hour with attendant invocations.
           </p>
-          <div class="card-actions"><a href="/services/tarot-deck-consecration/" class="btn btn-ghost">Learn more</a><a href="#contact" class="btn btn-ghost">Inquire</a></div>
+          <div class="card-actions"><a href="/services/tarot-deck-consecration/" class="btn btn-ghost">Learn more</a><a href="#contact" data-service="deck" class="btn btn-ghost">Inquire</a></div>
         </div>
 
         <div class="price-card">
@@ -826,7 +857,7 @@
           <p class="description">
             The planetary force, symbols, materials, and election determined for your specific aim, and the object consecrated by ceremony.
           </p>
-          <div class="card-actions"><a href="/services/talismans-and-amulets/" class="btn btn-ghost">Learn more</a><a href="#contact" class="btn btn-ghost">Inquire</a></div>
+          <div class="card-actions"><a href="/services/talismans-and-amulets/" class="btn btn-ghost">Learn more</a><a href="#contact" data-service="talisman" class="btn btn-ghost">Inquire</a></div>
         </div>
       </div>
     </div>
@@ -1036,7 +1067,7 @@
       <span class="eyebrow" style="display: block; margin-bottom: 1.5rem;">Serving New Jersey & the Greater New York Region</span>
       <h2 style="font-family: var(--serif-display); font-size: clamp(1.6rem, 3vw, 2.2rem); font-weight: 500; color: var(--vellum); margin-bottom: 1.5rem; letter-spacing: 0.02em;">A practice rooted in New Jersey.</h2>
       <p style="color: var(--vellum-aged); font-size: 1.1rem; line-height: 1.75; margin-bottom: 2rem;">
-        In-person engagements throughout New Jersey, from Morristown to Bay Head, from Jersey City to Cranford, in a quiet room set apart for the work. By phone or Zoom for clients elsewhere.
+        In-person engagements throughout New Jersey, from Montclair to Asbury Park, from Jersey City to Princeton, in a quiet room set apart for the work. By phone or Zoom for clients elsewhere.
       </p>
       <a href="/new-jersey/" class="btn btn-ghost">
         New Jersey & Greater New York
@@ -1060,7 +1091,7 @@
         <span class="eyebrow">Inquire</span>
         <h2>Begin the <span class="italic-accent">work.</span></h2>
         <p>
-          New clients begin with a Private Symbolic Consultation. You do not need to choose a service in advance. Tell me what you are facing, and I will respond within two business days with next steps and any preparatory notes for our work. The Hermetic Praxis Reading requires your time of birth and place of birth in advance.
+          Choose the reading you would like to book, or request a complimentary 15-minute Private Symbolic Consultation for bespoke and ceremonial work, or if you are unsure where to begin. Tell me what you are facing, and I will respond within two business days with availability and any preparatory notes for our work. The Hermetic Praxis Reading requires your time of birth and place of birth in advance.
         </p>
         <ul class="contact-list">
           <li>
@@ -1115,7 +1146,7 @@
           <label for="service">Service of Interest</label>
           <select id="service" name="service" required>
             <option value="">Select</option>
-            <option value="consultation">Private Symbolic Consultation (recommended first step)</option>
+            <option value="consultation">Private Symbolic Consultation (Complimentary 15-Min)</option>
             <option value="praxis">Hermetic Praxis Reading · 1.5 hr · $400</option>
             <option value="comprehensive">Comprehensive Reading · 1 hr · $300</option>
             <option value="single">Resolution to an Issue · 30 min · $100</option>
@@ -1159,22 +1190,13 @@
 </section>
 
 <!-- ============ FOOTER ============ -->
-<footer>
+<!-- ga:footer --><footer>
   <div class="container">
     <div class="footer-grid">
       <div>
-        <div class="footer-brand">
-          <svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="1.2">
-            <circle cx="50" cy="50" r="42"/>
-            <path d="M50 8 L92 50 L50 92 L8 50 Z"/>
-            <path d="M50 8 L50 92 M8 50 L92 50"/>
-            <circle cx="50" cy="50" r="6" fill="currentColor"/>
-          </svg>
-          GRECO ARCANA
-        </div>
-        <p>
-          A serious practice in hermetic tarot, ceremonial magic, and spiritual alchemy, rooted in the Western Mystery Tradition and conducted with the discipline that tradition requires.
-        </p>
+        <div class="footer-brand"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><circle cx="50" cy="50" r="42"/><path d="M50 8 L92 50 L50 92 L8 50 Z"/><path d="M50 8 L50 92 M8 50 L92 50"/><circle cx="50" cy="50" r="6" fill="currentColor"/></svg>GRECO ARCANA</div>
+        <p>A serious practice in hermetic tarot, ceremonial magic, and spiritual alchemy, rooted in the Western Mystery Tradition and conducted with the discipline that tradition requires.</p>
+        <p class="ga-foot-book"><a href="/#pricing">Book a Reading</a> · <a href="/?service=consultation#contact">Schedule a Consultation</a></p>
       </div>
       <div>
         <h5>Practice</h5>
@@ -1182,10 +1204,11 @@
           <li><a href="/#about">The Practitioner</a></li>
           <li><a href="/services/">Offerings</a></li>
           <li><a href="/#pricing">Pricing</a></li>
+          <li><a href="/lectures/">Lectures</a></li>
           <li><a href="/new-jersey/">Hidden New Jersey</a></li>
-          <li><a href="/#speaking">Lectures</a></li>
           <li><a href="/occult-archives/">The Occult Archives</a></li>
           <li><a href="/solitary-study/">The Solitary Study</a></li>
+          <li><a href="/silver-temple/">The Silver Temple</a></li>
         </ul>
       </div>
       <div>
@@ -1200,11 +1223,11 @@
       <div>
         <h5>Ceremonial</h5>
         <ul>
-          <li><a href="/services/ceremonial-magic/">Blessings</a></li>
+          <li><a href="/services/ceremonial-magic/">Blessings &amp; Ceremonial Magic</a></li>
           <li><a href="/services/altar-creation/">Altar Creation</a></li>
-          <li><a href="/services/talismans-and-amulets/">Talismans</a></li>
+          <li><a href="/services/talismans-and-amulets/">Talismans &amp; Amulets</a></li>
           <li><a href="/services/tarot-deck-consecration/">Consecrations</a></li>
-          <li><a href="/#contact">Mentorship</a></li>
+          <li><a href="/?service=mentorship#contact">Mentorship</a></li>
         </ul>
       </div>
     </div>
@@ -1214,9 +1237,10 @@
       <p>By Appointment · NJ</p>
     </div>
   </div>
-</footer>
+</footer><!-- /ga:footer -->
 
 <script src="/assets/js/main.js"></script>
 <script src="/assets/js/nav-v2.js" defer></script>
+<script src="/assets/js/site-v1.js" defer></script>
 </body>
 </html>

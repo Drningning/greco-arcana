@@ -1,0 +1,168 @@
+/* ============================================
+   GRECO ARCANA: SITE-WIDE COMPONENTS (v1)
+   The "Book a Reading" header menu, the closing video and reading invitation,
+   the homepage motto, and the booking line in the footer. Loaded on every page.
+   The markup comes from scripts/site_partials.py.
+   Netlify caches /assets/css/* for a year: save changes as site-v2.css.
+   ============================================ */
+
+/* ---------- Book a Reading menu (header) ---------- */
+.ga-book { position: relative; }
+.ga-book-btn { display: inline-flex; align-items: center; gap: 0.6rem; }
+.ga-book-btn::after {
+  content: ""; width: 5px; height: 5px;
+  border-right: 1px solid currentColor; border-bottom: 1px solid currentColor;
+  transform: translateY(-2px) rotate(45deg); opacity: 0.8;
+}
+.ga-book-menu {
+  position: absolute; top: 100%; right: 0;
+  min-width: 300px; margin: 0.9rem 0 0; padding: 0.8rem 0; list-style: none;
+  background: rgba(5, 7, 9, 0.97);
+  border: 1px solid rgba(201, 169, 110, 0.28);
+  box-shadow: 0 24px 50px -20px rgba(0, 0, 0, 0.8);
+  backdrop-filter: blur(12px);
+  opacity: 0; visibility: hidden; transform: translateY(6px);
+  transition: opacity 0.3s ease, transform 0.3s ease, visibility 0.3s;
+  z-index: 120;
+}
+.ga-book-menu::before { content: ""; position: absolute; left: 0; right: 0; top: -1rem; height: 1rem; }
+.ga-book:hover .ga-book-menu,
+.ga-book:focus-within .ga-book-menu,
+.ga-book.is-open .ga-book-menu { opacity: 1; visibility: visible; transform: translateY(0); }
+.ga-book.is-dismissed .ga-book-menu { opacity: 0; visibility: hidden; }
+.ga-book-menu a {
+  display: block; padding: 0.75rem 1.5rem;
+  font-family: var(--serif-display, 'Cinzel', Georgia, serif);
+  font-size: 0.72rem; letter-spacing: 0.2em; text-transform: uppercase;
+  color: var(--vellum, #ece3cf);
+}
+.ga-book-menu a span {
+  display: block; margin-top: 0.3rem;
+  font-family: var(--serif-italic, 'Cormorant Garamond', Georgia, serif); font-style: italic;
+  font-size: 0.95rem; letter-spacing: 0; text-transform: none;
+  color: var(--vellum-aged, #b9ad95); white-space: normal; line-height: 1.35;
+}
+.ga-book-menu a:hover, .ga-book-menu a:focus-visible { color: var(--gold-bright, #e8c987); background: rgba(201, 169, 110, 0.07); outline: none; }
+.ga-book-btn:focus-visible { outline: 1px solid var(--gold-bright, #e8c987); outline-offset: 4px; }
+
+/* Silver Temple header: the menu sits in the Temple's own dropdown style */
+.ga-st-book > button { color: var(--moonlight, #eceada); }
+
+/* ---------- Closing section: lecture video + reading invitation ---------- */
+.ga-close {
+  --gc-accent: var(--gold, #c9a96e);
+  --gc-bright: var(--gold-bright, #e8c987);
+  --gc-text: var(--vellum-aged, #b9ad95);
+  --gc-head: var(--vellum, #ece3cf);
+  --gc-bg: var(--ink-deep, #050709);
+  --gc-line: rgba(201, 169, 110, 0.22);
+  --gc-on: #0b0d10;
+  position: relative; z-index: 2;
+  padding: 6rem 0;
+  background: linear-gradient(180deg, var(--gc-bg) 0%, rgba(201, 169, 110, 0.035) 100%);
+  border-top: 1px solid var(--gc-line);
+}
+.ga-close--silver {
+  --gc-accent: var(--accent, #a9b6cf);
+  --gc-bright: var(--moonlight, #eceada);
+  --gc-text: var(--silver, #c9cfda);
+  --gc-head: var(--moonlight, #eceada);
+  --gc-bg: var(--midnight, #0d1320);
+  --gc-line: var(--hairline, rgba(201, 207, 218, 0.18));
+  --gc-on: #0d1320;
+  background: linear-gradient(180deg, var(--midnight, #0d1320) 0%, var(--midnight-2, #131b2c) 100%);
+}
+.ga-close .container { max-width: 1200px; margin: 0 auto; padding: 0 2rem; }
+.ga-close-grid { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 4rem; align-items: center; }
+.ga-close .ga-close-kick {
+  display: block; margin: 0 0 1rem;
+  font-family: var(--serif-display, 'Cinzel', Georgia, serif);
+  font-size: 0.7rem; letter-spacing: 0.32em; text-transform: uppercase; color: var(--gc-accent);
+}
+.ga-yt { position: relative; aspect-ratio: 16 / 9; background: #000; border: 1px solid var(--gc-line); overflow: hidden; }
+.ga-yt iframe, .ga-yt-play { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.ga-yt-play { padding: 0; background: #000; cursor: pointer; display: block; }
+.ga-yt-play img { width: 100%; height: 100%; object-fit: cover; display: block; opacity: 0.82; filter: saturate(0.85); transition: opacity 0.4s ease; }
+.ga-yt-play:hover img, .ga-yt-play:focus-visible img { opacity: 1; }
+.ga-yt-play:focus-visible { outline: 2px solid var(--gc-bright); outline-offset: 3px; }
+.ga-yt-icon { position: absolute; left: 50%; top: 50%; width: 78px; height: 55px; transform: translate(-50%, -50%); }
+.ga-yt-icon svg { width: 100%; height: 100%; }
+.ga-yt-icon rect { fill: rgba(5, 7, 9, 0.72); stroke: var(--gc-accent); stroke-width: 1.2; }
+.ga-yt-icon path { fill: var(--gc-bright); }
+.ga-close-vtitle { margin: 1rem 0 0; font-family: var(--serif-italic, 'Cormorant Garamond', Georgia, serif); font-style: italic; font-size: 1.05rem; color: var(--gc-text); line-height: 1.5; }
+.ga-close-vtitle span { font-style: normal; white-space: nowrap; }
+.ga-close-vtitle a, .ga-foot-book a { color: var(--gc-accent, #c9a96e); border-bottom: 1px solid currentColor; }
+.ga-close-text h2 {
+  font-family: var(--serif-display, 'Cormorant Garamond', Georgia, serif); font-weight: 400;
+  font-size: clamp(2rem, 4vw, 3rem); line-height: 1.1; letter-spacing: 0.02em; color: var(--gc-head); margin: 0 0 1.4rem;
+}
+.ga-close-text h2 .italic-accent { font-family: var(--serif-italic, 'Cormorant Garamond', Georgia, serif); font-style: italic; color: var(--gc-bright); }
+.ga-close-text p { color: var(--gc-text); font-size: 1.15rem; line-height: 1.75; margin: 0 0 1.2rem; }
+.ga-close-text .ga-close-fine { font-size: 1rem; font-style: italic; opacity: 0.9; }
+.ga-close-actions { display: flex; flex-wrap: wrap; gap: 0.9rem; margin-top: 2rem; }
+.ga-close-actions .btn {
+  display: inline-flex; align-items: center; gap: 0.7rem;
+  padding: 1rem 1.6rem; margin: 0;
+  font-family: var(--serif-display, 'Cinzel', Georgia, serif);
+  font-size: 0.74rem; letter-spacing: 0.22em; text-transform: uppercase; text-decoration: none;
+  border: 1px solid var(--gc-accent); transition: background 0.3s ease, color 0.3s ease;
+}
+.ga-close-actions .btn-primary { background: var(--gc-accent); color: var(--gc-on); }
+.ga-close-actions .btn-primary:hover { background: var(--gc-bright); border-color: var(--gc-bright); color: var(--gc-on); }
+.ga-close-actions .btn-ghost { background: transparent; color: var(--gc-bright); }
+.ga-close-actions .btn-ghost:hover { background: rgba(201, 169, 110, 0.12); }
+.ga-close--silver .ga-close-actions .btn-ghost:hover { background: rgba(169, 182, 207, 0.12); }
+.ga-close-actions .btn:focus-visible { outline: 1px solid var(--gc-bright); outline-offset: 3px; }
+.ga-close-actions .arrow { width: 14px; height: 14px; }
+@media (max-width: 900px) {
+  .ga-close { padding: 4.5rem 0; }
+  .ga-close-grid { grid-template-columns: 1fr; gap: 2.8rem; }
+  .ga-close-text { order: -1; }
+}
+@media (max-width: 520px) {
+  .ga-close .container { padding: 0 1.25rem; }
+  .ga-close-actions .btn { width: 100%; justify-content: center; }
+}
+
+/* ---------- Footer booking line ---------- */
+footer .ga-foot-book { margin-top: 1.1rem; font-family: var(--serif-display, 'Cinzel', Georgia, serif); font-size: 0.72rem; letter-spacing: 0.18em; text-transform: uppercase; color: var(--gold-deep, #8b7448); }
+footer .ga-foot-book a { --gc-accent: var(--gold, #c9a96e); border-bottom-color: rgba(201, 169, 110, 0.4); }
+
+/* ---------- Homepage: motto, heading, two paths ---------- */
+.hero .hero-motto {
+  font-family: var(--serif-display); font-size: clamp(2.5rem, 7vw, 5.5rem); font-weight: 400;
+  letter-spacing: 0.04em; line-height: 1.05; margin: 0 0 2rem; color: var(--vellum);
+}
+.hero .hero-motto .accent {
+  display: block; font-family: var(--serif-italic); font-style: italic; font-weight: 400;
+  font-size: 0.7em; color: var(--gold-bright); letter-spacing: 0.01em; margin-top: 0.3em;
+}
+.hero .hero-motto span:not(.accent) { display: inline-block; opacity: 0; animation: rise 1s var(--ease-out) forwards; }
+.hero h1.hero-h1 {
+  font-family: var(--serif-display); font-size: 0.78rem; font-weight: 400;
+  letter-spacing: 0.3em; text-transform: uppercase; line-height: 1.6;
+  color: var(--gold); margin: 0;
+}
+.hero-cta-group .hero-cta-path { display: inline-flex; flex-direction: column; align-items: center; gap: 0.6rem; }
+.hero-cta-group .hero-cta-note { font-family: var(--serif-italic); font-style: italic; font-size: 0.95rem; color: var(--vellum-aged); }
+.begin-paths { display: grid; grid-template-columns: 1fr 1fr; gap: 1.2rem; margin: 1.8rem 0 2rem; }
+.begin-path { border: 1px solid rgba(201, 169, 110, 0.25); padding: 1.3rem 1.4rem; }
+.begin-path h3 { font-family: var(--serif-display); font-size: 0.78rem; letter-spacing: 0.24em; text-transform: uppercase; color: var(--gold); margin: 0 0 0.7rem; font-weight: 500; }
+.begin-path p { font-size: 1.02rem; line-height: 1.6; margin: 0 0 1rem; }
+.begin-path ul { list-style: none; margin: 0 0 1.1rem; padding: 0; }
+.begin-path li { padding: 0.25rem 0; color: var(--vellum); font-size: 1rem; }
+.begin-path li span { color: var(--gold-bright); }
+.begin-path .btn { margin: 0; }
+@media (max-width: 760px) { .begin-paths { grid-template-columns: 1fr; } }
+
+@media (prefers-reduced-motion: reduce) {
+  .ga-book-menu, .ga-yt-play img, .ga-close-actions .btn { transition: none; }
+}
+.begin-path .btn { padding: 0.95rem 1.3rem; font-size: 0.7rem; white-space: nowrap; }
+.ga-st-book > button { white-space: nowrap; border: 1px solid var(--accent, #a9b6cf) !important; padding: 0.35rem 0.8rem !important; }
+.ga-st-book .st-drop-panel { left: auto; right: 0; }
+@media (max-width: 880px) { .ga-st-book > button { border: 0 !important; padding: 0.35rem 0 !important; } .ga-st-book .st-drop-panel { right: auto; } }
+
+/* Small screens: the booking choices live in the menu (☰), not in the header bar */
+@media (max-width: 960px) { .ga-book { display: none; } }
+.hero-cta-group .btn { white-space: nowrap; display: inline-flex; align-items: center; justify-content: center; gap: 0.7rem; }

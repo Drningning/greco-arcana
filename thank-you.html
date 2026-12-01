@@ -72,6 +72,7 @@
     margin-top: 2.5rem;
   }
 </style>
+<link rel="stylesheet" href="/assets/css/site-v1.css">
 </head>
 <body>
 
@@ -103,9 +104,15 @@
           <li><a href="/solitary-study/">The Solitary Study<span class="nav-sub-note">A recommended syllabus for learning the Western esoteric tradition through the writers themselves</span></a></li>
         </ul>
       </li>
-      <li class="nav-mobile-only"><a href="/#contact">Inquire</a></li>
+      <!-- ga:book-mobile --><li class="nav-mobile-only"><a href="/#pricing">Book a Reading</a></li><li class="nav-mobile-only"><a href="/?service=consultation#contact" data-service="consultation">Schedule a Consultation</a></li><!-- /ga:book-mobile -->
     </ul>
-    <a href="/#contact" class="nav-cta">Book a Reading</a>
+    <!-- ga:book --><div class="ga-book" data-ga-book>
+      <a href="/#pricing" class="nav-cta ga-book-btn" aria-haspopup="true" aria-expanded="false" aria-controls="ga-book-menu">Book a Reading</a>
+      <ul class="ga-book-menu" id="ga-book-menu">
+        <li><a href="/#pricing">Book a Reading<span>Hermetic Tarot and Hermetic Praxis readings, booked directly</span></a></li>
+        <li><a href="/?service=consultation#contact" data-service="consultation">Schedule a Consultation<span>Complimentary 15-minute consultation for bespoke and ceremonial work</span></a></li>
+      </ul>
+    </div><!-- /ga:book -->
     <button class="nav-toggle" id="navToggle" aria-label="Menu">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
         <line x1="3" y1="6" x2="21" y2="6"/>
@@ -141,5 +148,6 @@
 
 <script src="/assets/js/main.js"></script>
 <script src="/assets/js/nav-v2.js" defer></script>
+<script src="/assets/js/site-v1.js" defer></script>
 </body>
 </html>

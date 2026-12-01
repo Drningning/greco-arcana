@@ -15,6 +15,8 @@ Netlify runs this on every deploy (see netlify.toml). Standard library only.
 Run locally with:  python3 scripts/build_archives.py
 """
 import html, json, math, os, re, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import site_partials
 from datetime import date
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -952,6 +954,8 @@ def update_sitemap(chron, arts, today):
 
 # ---------------------------------------------------------------- main
 def write(rel, content):
+    # Shared components (Book a Reading menu, closing section, footer) from site_partials.py
+    content = site_partials.apply(content, rel if rel.endswith("/") else rel + "/")
     fn = os.path.join(ROOT, rel.strip("/"), "index.html")
     os.makedirs(os.path.dirname(fn), exist_ok=True)
     with open(fn, "w", encoding="utf-8") as f:
