@@ -19,6 +19,9 @@ import zlib
 SITE = "https://grecoarcana.com"
 CSS_TAG = '<link rel="stylesheet" href="/assets/css/site-v1.css">'
 JS_TAG = '<script src="/assets/js/site-v1.js" defer></script>'
+# Lead attribution (town-page source on inquiries, booking-click events). New file name,
+# because /assets/js/* is cached for a year.
+LEADS_TAG = '<script src="/assets/js/leads-v1.js" defer></script>'
 
 BOOK_URL = "/#pricing"
 CONSULT_URL = "/?service=consultation#contact"
@@ -31,7 +34,12 @@ VIDEOS = {
     "WxWFyuKFz6Y": ("How Tarot Really Works: Psychic Ability, Intuition, Synchronicity, or Something More", "/lectures/how-tarot-really-works/"),
     "qx1vicGD82Y": ("The Three Point Tarot Spread: A 6-Card Spread for Deep Problem Solving", "/lectures/three-point-tarot-spread/"),
     "jDZAgW9Yuqw": ("A Real Tarot Reading on Power, Choice & Consequences", "/lectures/a-real-tarot-reading-power-choice-consequences/"),
+    "UL1cvd8XPSU": ("A Short Hermetic Tarot Reading on Zoom (Demonstration)", "/services/hermetic-tarot-reading/#sample-reading"),
 }
+# The short Zoom demonstration is the default closing video on every page, so each page
+# ends by showing what a reading is and how to book one. Pages that already show it
+# (the tarot service page, the town pages) fall back to the lecture rotation.
+DEMO_VIDEO = "UL1cvd8XPSU"
 ROTATION = ["EgnI9hHyMPw", "WxWFyuKFz6Y", "qx1vicGD82Y", "jDZAgW9Yuqw"]
 # The services pages feature a real reading, so visitors can see how one unfolds.
 SERVICES_VIDEO = "jDZAgW9Yuqw"
@@ -47,7 +55,17 @@ TOWNS = {
     "princeton": ("Princeton", "the surrounding Mercer County communities", True),
     "red-bank": ("Red Bank", "Fair Haven, Little Silver, Rumson, Shrewsbury and the surrounding Monmouth County communities", True),
     "asbury-park": ("Asbury Park", "Ocean Grove, Neptune, Bradley Beach, Belmar and the surrounding Monmouth County communities", True),
-    "cape-may": ("Cape May", "the Jersey Shore", False),  # served remotely, per the Cape May page
+    "cape-may": ("Cape May", "the rest of the Jersey Shore", False),  # served remotely, per the Cape May page
+    # Hidden New Jersey, second series (December 2026). False = readings by Zoom or phone.
+    "galloway": ("Galloway", "Leeds Point, Smithville and the surrounding Atlantic County communities", False),
+    "west-milford": ("West Milford", "the surrounding Passaic County Highlands communities", False),
+    "totowa": ("Totowa", "Little Falls, Woodland Park, Wayne and the surrounding Passaic County communities", False),
+    "allamuchy": ("Allamuchy", "Independence, Hope, Hackettstown and the surrounding Warren County communities", False),
+    "alpine": ("Alpine", "Closter, Tenafly, Cresskill and the surrounding Bergen County communities", True),
+    "middletown": ("Middletown", "Port Monmouth, Atlantic Highlands, Keansburg and the surrounding Monmouth County communities", True),
+    "flemington": ("Flemington", "Raritan Township, Ringoes and the surrounding Hunterdon County communities", False),
+    "clinton": ("Clinton", "Annandale, High Bridge, Lebanon and the surrounding Hunterdon County communities", False),
+    "montague": ("Montague", "High Point, Sussex and the surrounding Sussex County communities", False),
 }
 
 ARROW = ('<svg class="arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">'
@@ -88,6 +106,8 @@ def st_nav_cta():
 
 # ---------------------------------------------------------------- closing section
 def pick_video(path, exclude=()):
+    if DEMO_VIDEO not in exclude:
+        return DEMO_VIDEO
     if path.startswith("/services/"):
         if SERVICES_VIDEO not in exclude:
             return SERVICES_VIDEO
@@ -103,7 +123,10 @@ def town_of(path):
 def closing(path, exclude=(), silver=False):
     vid = pick_video(path, exclude)
     title, lecture = VIDEOS[vid]
-    more = (f'<a href="{lecture}">Read the lecture</a>' if lecture
+    demo = vid == DEMO_VIDEO
+    kick = "A sample reading" if demo else "From the lectures"
+    thumb = "maxresdefault" if demo else "hqdefault"
+    more = (f'<a href="{lecture}">{"About this demonstration" if demo else "Read the lecture"}</a>' if lecture
             else f'<a href="https://www.youtube.com/watch?v={vid}" rel="noopener" target="_blank">Watch on YouTube</a>')
     town = town_of(path)
     if town and town[2]:
@@ -112,7 +135,7 @@ def closing(path, exclude=(), silver=False):
                 f"and bless homes and spaces on site. Clients further afield sit by Zoom or phone.")
     elif town:
         name, near, _ = town
-        lede = (f"Clients in {e(name)} and along {e(near)} sit for private Hermetic Tarot and Hermetic Praxis readings by Zoom or phone, "
+        lede = (f"Clients in {e(name)} and {e(near)} sit for private Hermetic Tarot and Hermetic Praxis readings by Zoom or phone, "
                 f"and consecrated talismans and instruments can be prepared at a distance. In-person work takes place in northern and central New Jersey.")
     else:
         lede = ("The tradition explored on these pages is also a living practice. I give private Hermetic Tarot and Hermetic Praxis readings "
@@ -120,10 +143,10 @@ def closing(path, exclude=(), silver=False):
     return f'''<!-- ga:closing --><section class="ga-close{' ga-close--silver' if silver else ''}" aria-labelledby="ga-close-h">
   <div class="container ga-close-grid">
     <div class="ga-close-media">
-      <p class="eyebrow ga-close-kick">From the lectures</p>
+      <p class="eyebrow ga-close-kick">{kick}</p>
       <div class="ga-yt" data-yt="{vid}">
         <button type="button" class="ga-yt-play" aria-label="Play video: {e(title)}">
-          <img src="https://i.ytimg.com/vi/{vid}/hqdefault.jpg" alt="" loading="lazy" width="480" height="360">
+          <img src="https://i.ytimg.com/vi/{vid}/{thumb}.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/{vid}/hqdefault.jpg';" alt="" loading="lazy" width="480" height="360">
           <span class="ga-yt-icon" aria-hidden="true"><svg viewBox="0 0 68 48"><rect x="1" y="1" width="66" height="46" rx="10"/><path d="M27 15 L46 24 L27 33 Z"/></svg></span>
         </button>
       </div>
@@ -141,6 +164,30 @@ def closing(path, exclude=(), silver=False):
     </div>
   </div>
 </section><!-- /ga:closing -->'''
+
+
+# ---------------------------------------------------------------- town pages: sample reading
+DEMO_NOTE = "I prepared this scenario for the demonstration. In a typical Zoom reading, we talk through your question and the cards together."
+
+
+def town_demo(path, with_button=True):
+    """The short reading demonstration, placed on each town page just above its tarot section."""
+    town = town_of(path)
+    name = town[0] if town else "New Jersey"
+    btn = (f'\n      <p style="margin:1.6rem 0 0;"><a href="{BOOK_URL}" class="btn btn-primary" data-book="town-demo" '
+           f'style="display:inline-flex;align-items:center;gap:0.75rem;white-space:nowrap;color:var(--ink-deep);border:1px solid var(--gold);">Book a Reading {ARROW}</a></p>') if with_button else ""
+    return f'''<!-- ga:town-demo --><div class="ga-demo" style="margin:3.5rem 0 0;padding:2.4rem 0 0;border-top:1px solid rgba(201,169,110,0.18);">
+      <span class="eyebrow" style="display:block;margin-bottom:0.8rem;">A sample reading</span>
+      <h3 style="margin:0 0 1rem;">Watch a Short Hermetic Tarot Reading</h3>
+      <p>Not sure what a reading feels like? In this short Zoom demonstration, I use five cards from the French Masonic Tarot to explore a career decision. Readings for {e(name)} clients follow the same pattern, live and in conversation.</p>
+      <div class="ga-yt" data-yt="{DEMO_VIDEO}" style="margin:1.4rem 0 0;">
+        <button type="button" class="ga-yt-play" aria-label="Play video: {e(VIDEOS[DEMO_VIDEO][0])}">
+          <img src="https://i.ytimg.com/vi/{DEMO_VIDEO}/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/{DEMO_VIDEO}/hqdefault.jpg';" alt="" loading="lazy" width="1280" height="720">
+          <span class="ga-yt-icon" aria-hidden="true"><svg viewBox="0 0 68 48"><rect x="1" y="1" width="66" height="46" rx="10"/><path d="M27 15 L46 24 L27 33 Z"/></svg></span>
+        </button>
+      </div>
+      <p style="margin-top:0.8rem;font-family:var(--serif-italic);font-style:italic;font-size:0.98rem;color:var(--vellum-aged);">{DEMO_NOTE}</p>{btn}
+    </div><!-- /ga:town-demo -->'''
 
 
 # ---------------------------------------------------------------- footer
@@ -173,9 +220,7 @@ FOOTER = f'''<!-- ga:footer --><footer>
         <h5>Readings</h5>
         <ul>
           <li><a href="/services/hermetic-praxis-reading/">Hermetic Praxis</a></li>
-          <li><a href="/services/hermetic-tarot-reading/">Comprehensive</a></li>
-          <li><a href="/#pricing">Resolution to an Issue</a></li>
-          <li><a href="/#pricing">Need a Clear Sign</a></li>
+          <li><a href="/services/hermetic-tarot-reading/">Hermetic Tarot</a></li>
         </ul>
       </div>
       <div>
@@ -212,6 +257,8 @@ def _add_assets(s):
         s = s.replace("</head>", CSS_TAG + "\n</head>", 1)
     if "/assets/js/site-v1.js" not in s:
         s = s.replace("</body>", JS_TAG + "\n</body>", 1)
+    if "/assets/js/leads-v1.js" not in s:
+        s = s.replace("</body>", LEADS_TAG + "\n</body>", 1)
     return s
 
 
@@ -236,6 +283,15 @@ def apply(s, path):
         s, done = _swap(s, "book-mobile", nav_mobile())
         if not done:
             s = re.sub(r'<li class="nav-mobile-only"><a href="[^"]*">Inquire</a></li>', lambda m: nav_mobile(), s, count=1)
+
+    # town pages: the sample reading sits just above the tarot section (h2 id="tarot-readings")
+    if town_of(path):
+        old = re.search(r"<!-- ga:town-demo -->.*?<!-- /ga:town-demo -->", s, re.S)
+        keep_btn = not (old and 'data-book="town-demo"' not in old.group(0))
+        block = town_demo(path, with_button=keep_btn)
+        s, done = _swap(s, "town-demo", block)
+        if not done and '<h2 id="tarot-readings"' in s:
+            s = s.replace('<h2 id="tarot-readings"', block + '\n\n    <h2 id="tarot-readings"', 1)
 
     # closing section: replaces the old "Begin the work" band where there is one
     if not no_close:

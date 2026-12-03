@@ -22,7 +22,9 @@ SKIP_DIRS = {"_src", "scripts", "assets", ".git", "node_modules"}
 SKIP_PATHS = {"/services/banishing-rituals/"}  # a redirect stub, kept only for old links
 
 COUNTIES = {"bayonne": "Hudson", "jersey-city": "Hudson", "hoboken": "Hudson", "montclair": "Essex", "westfield": "Union",
-            "summit": "Union", "princeton": "Mercer", "red-bank": "Monmouth", "asbury-park": "Monmouth", "cape-may": "Cape May"}
+            "summit": "Union", "princeton": "Mercer", "red-bank": "Monmouth", "asbury-park": "Monmouth", "cape-may": "Cape May",
+            "galloway": "Atlantic", "west-milford": "Passaic", "totowa": "Passaic", "allamuchy": "Warren", "alpine": "Bergen",
+            "middletown": "Monmouth", "flemington": "Hunterdon", "clinton": "Hunterdon", "montague": "Sussex"}
 
 PERSON = {"@type": "Person", "@id": P.SITE + "/#joseph-greco", "name": "Joseph Greco", "url": P.SITE + "/#about"}
 PUBLISHER = {"@type": "Organization", "@id": P.SITE + "/#business", "name": "Greco Arcana", "url": P.SITE + "/"}

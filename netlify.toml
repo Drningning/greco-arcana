@@ -131,6 +131,51 @@
   to = "/new-jersey/cape-may/"
   status = 301
 
+[[redirects]]
+  from = "/new-jersey/galloway"
+  to = "/new-jersey/galloway/"
+  status = 301
+
+[[redirects]]
+  from = "/new-jersey/west-milford"
+  to = "/new-jersey/west-milford/"
+  status = 301
+
+[[redirects]]
+  from = "/new-jersey/totowa"
+  to = "/new-jersey/totowa/"
+  status = 301
+
+[[redirects]]
+  from = "/new-jersey/allamuchy"
+  to = "/new-jersey/allamuchy/"
+  status = 301
+
+[[redirects]]
+  from = "/new-jersey/alpine"
+  to = "/new-jersey/alpine/"
+  status = 301
+
+[[redirects]]
+  from = "/new-jersey/middletown"
+  to = "/new-jersey/middletown/"
+  status = 301
+
+[[redirects]]
+  from = "/new-jersey/flemington"
+  to = "/new-jersey/flemington/"
+  status = 301
+
+[[redirects]]
+  from = "/new-jersey/clinton"
+  to = "/new-jersey/clinton/"
+  status = 301
+
+[[redirects]]
+  from = "/new-jersey/montague"
+  to = "/new-jersey/montague/"
+  status = 301
+
 
 
 # --- Lectures: pretty URLs for the new lecture pages ---
