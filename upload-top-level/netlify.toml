@@ -1,0 +1,332 @@
+# Netlify configuration for Greco Arcana
+
+[build]
+  publish = "."
+  # Regenerates The Occult Archives (index pages, catalogue, related links, sitemap block)
+  # from occult-archives/_src/catalogue.json on every deploy. Standard-library Python only.
+  # If this ever fails, Netlify keeps the previous version of the site live.
+  # Then builds The Solitary Study from solitary-study/_src/study.json (its pages and sitemap block).
+  # Order: shared components on every hand-written page (scripts/site_partials.py), the two
+  # generators, then the sitemap check, which lists any page not yet in sitemap.xml.
+  command = "python3 scripts/sync_site.py && python3 scripts/build_archives.py && python3 scripts/build_study.py && python3 scripts/build_sitemap.py"
+
+# Trailing slashes: every Greco Arcana page is a folder with an index.html, so its one
+# address ends in a slash (/lectures/). Netlify sends the no-slash form there with a 301,
+# and every page's canonical tag and sitemap entry use the slash form. The Silver Temple
+# keeps its .html addresses (/silver-temple/faq.html), which its canonical tags name.
+#
+# Pretty URLs — these are the redirects for the new multi-page structure.
+# Netlify by default serves /services/banishing-rituals/index.html at the
+# URL /services/banishing-rituals/ — these redirects ensure clean URLs work
+# even if someone visits without the trailing slash, or via legacy anchor links.
+
+# Banishing Rituals consolidated into Ceremonial Magic. 301 the old paths so the
+# existing "banishing ritual NJ" / "house cleansing" ranking passes to the new page.
+# force = true so the redirect wins even if the old file is still present on the host.
+[[redirects]]
+  from = "/services/banishing-rituals/*"
+  to = "/services/ceremonial-magic/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/services/banishing-rituals"
+  to = "/services/ceremonial-magic/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/services/hermetic-tarot-reading"
+  to = "/services/hermetic-tarot-reading/"
+  status = 301
+
+[[redirects]]
+  from = "/services/hermetic-praxis-reading"
+  to = "/services/hermetic-praxis-reading/"
+  status = 301
+
+[[redirects]]
+  from = "/services/ceremonial-magic"
+  to = "/services/ceremonial-magic/"
+  status = 301
+
+[[redirects]]
+  from = "/services/altar-creation"
+  to = "/services/altar-creation/"
+  status = 301
+
+[[redirects]]
+  from = "/services/talismans-and-amulets"
+  to = "/services/talismans-and-amulets/"
+  status = 301
+
+[[redirects]]
+  from = "/services/tarot-deck-consecration"
+  to = "/services/tarot-deck-consecration/"
+  status = 301
+
+[[redirects]]
+  from = "/services/shewstone-consecration"
+  to = "/services/shewstone-consecration/"
+  status = 301
+
+[[redirects]]
+  from = "/services"
+  to = "/services/"
+  status = 301
+
+[[redirects]]
+  from = "/new-jersey"
+  to = "/new-jersey/"
+  status = 301
+
+# --- New Jersey town pages: pretty URLs ---
+[[redirects]]
+  from = "/new-jersey/bayonne"
+  to = "/new-jersey/bayonne/"
+  status = 301
+
+[[redirects]]
+  from = "/new-jersey/jersey-city"
+  to = "/new-jersey/jersey-city/"
+  status = 301
+
+[[redirects]]
+  from = "/new-jersey/hoboken"
+  to = "/new-jersey/hoboken/"
+  status = 301
+
+[[redirects]]
+  from = "/new-jersey/montclair"
+  to = "/new-jersey/montclair/"
+  status = 301
+
+[[redirects]]
+  from = "/new-jersey/westfield"
+  to = "/new-jersey/westfield/"
+  status = 301
+
+[[redirects]]
+  from = "/new-jersey/red-bank"
+  to = "/new-jersey/red-bank/"
+  status = 301
+
+[[redirects]]
+  from = "/new-jersey/princeton"
+  to = "/new-jersey/princeton/"
+  status = 301
+
+[[redirects]]
+  from = "/new-jersey/asbury-park"
+  to = "/new-jersey/asbury-park/"
+  status = 301
+
+[[redirects]]
+  from = "/new-jersey/summit"
+  to = "/new-jersey/summit/"
+  status = 301
+
+[[redirects]]
+  from = "/new-jersey/cape-may"
+  to = "/new-jersey/cape-may/"
+  status = 301
+
+[[redirects]]
+  from = "/new-jersey/galloway"
+  to = "/new-jersey/galloway/"
+  status = 301
+
+[[redirects]]
+  from = "/new-jersey/west-milford"
+  to = "/new-jersey/west-milford/"
+  status = 301
+
+[[redirects]]
+  from = "/new-jersey/totowa"
+  to = "/new-jersey/totowa/"
+  status = 301
+
+[[redirects]]
+  from = "/new-jersey/allamuchy"
+  to = "/new-jersey/allamuchy/"
+  status = 301
+
+[[redirects]]
+  from = "/new-jersey/alpine"
+  to = "/new-jersey/alpine/"
+  status = 301
+
+[[redirects]]
+  from = "/new-jersey/middletown"
+  to = "/new-jersey/middletown/"
+  status = 301
+
+[[redirects]]
+  from = "/new-jersey/flemington"
+  to = "/new-jersey/flemington/"
+  status = 301
+
+[[redirects]]
+  from = "/new-jersey/clinton"
+  to = "/new-jersey/clinton/"
+  status = 301
+
+[[redirects]]
+  from = "/new-jersey/montague"
+  to = "/new-jersey/montague/"
+  status = 301
+
+
+
+# --- Lectures: pretty URLs for the new lecture pages ---
+[[redirects]]
+  from = "/lectures"
+  to = "/lectures/"
+  status = 301
+
+[[redirects]]
+  from = "/lectures/how-i-read-tarot-correspondences"
+  to = "/lectures/how-i-read-tarot-correspondences/"
+  status = 301
+
+[[redirects]]
+  from = "/lectures/how-tarot-really-works"
+  to = "/lectures/how-tarot-really-works/"
+  status = 301
+
+[[redirects]]
+  from = "/lectures/which-tarot-deck-minor-arcana"
+  to = "/lectures/which-tarot-deck-minor-arcana/"
+  status = 301
+
+[[redirects]]
+  from = "/lectures/three-point-tarot-spread"
+  to = "/lectures/three-point-tarot-spread/"
+  status = 301
+
+[[redirects]]
+  from = "/lectures/the-twos-of-tarot"
+  to = "/lectures/the-twos-of-tarot/"
+  status = 301
+
+[[redirects]]
+  from = "/lectures/the-fours-of-tarot"
+  to = "/lectures/the-fours-of-tarot/"
+  status = 301
+
+[[redirects]]
+  from = "/lectures/the-sevens-of-tarot"
+  to = "/lectures/the-sevens-of-tarot/"
+  status = 301
+
+[[redirects]]
+  from = "/lectures/the-nines-of-tarot"
+  to = "/lectures/the-nines-of-tarot/"
+  status = 301
+
+[[redirects]]
+  from = "/lectures/the-devil-tarot-card-meaning"
+  to = "/lectures/the-devil-tarot-card-meaning/"
+  status = 301
+
+[[redirects]]
+  from = "/lectures/the-lovers-tarot-card-meaning"
+  to = "/lectures/the-lovers-tarot-card-meaning/"
+  status = 301
+
+[[redirects]]
+  from = "/lectures/page-of-swords-meaning"
+  to = "/lectures/page-of-swords-meaning/"
+  status = 301
+
+[[redirects]]
+  from = "/lectures/nine-of-swords-meaning"
+  to = "/lectures/nine-of-swords-meaning/"
+  status = 301
+
+[[redirects]]
+  from = "/lectures/what-is-freemasonry"
+  to = "/lectures/what-is-freemasonry/"
+  status = 301
+
+[[redirects]]
+  from = "/lectures/the-lost-word"
+  to = "/lectures/the-lost-word/"
+  status = 301
+
+[[redirects]]
+  from = "/lectures/freemasonry-and-lineage"
+  to = "/lectures/freemasonry-and-lineage/"
+  status = 301
+
+# --- Retired Essays: 301 the old /writings/ paths (incl. the stray "files 3" folder) to home ---
+[[redirects]]
+  from = "/writings/*"
+  to = "/"
+  status = 301
+
+[[redirects]]
+  from = "/writings"
+  to = "/"
+  status = 301
+
+
+# --- The Occult Archives: pretty URLs ---
+[[redirects]]
+  from = "/occult-archives"
+  to = "/occult-archives/"
+  status = 301
+
+[[redirects]]
+  from = "/occult-archives/chronicles"
+  to = "/occult-archives/chronicles/"
+  status = 301
+
+[[redirects]]
+  from = "/occult-archives/objects-of-power"
+  to = "/occult-archives/objects-of-power/"
+  status = 301
+
+[[redirects]]
+  from = "/occult-archives/john-dee-edward-kelley"
+  to = "/occult-archives/john-dee-edward-kelley/"
+  status = 301
+
+[[redirects]]
+  from = "/occult-archives/objects-of-power/ring-of-solomon"
+  to = "/occult-archives/objects-of-power/ring-of-solomon/"
+  status = 301
+
+[[redirects]]
+  from = "/occult-archives/objects-of-power/ring-of-gyges"
+  to = "/occult-archives/objects-of-power/ring-of-gyges/"
+  status = 301
+
+[[redirects]]
+  from = "/occult-archives/objects-of-power/golden-menorah-of-jerusalem"
+  to = "/occult-archives/objects-of-power/golden-menorah-of-jerusalem/"
+  status = 301
+
+[[redirects]]
+  from = "/occult-archives/objects-of-power/gaming-board-of-gwenddoleu"
+  to = "/occult-archives/objects-of-power/gaming-board-of-gwenddoleu/"
+  status = 301
+
+# Cache static assets aggressively
+[[headers]]
+  for = "/assets/css/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+[[headers]]
+  for = "/assets/js/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+# Security headers
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Frame-Options = "SAMEORIGIN"
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
