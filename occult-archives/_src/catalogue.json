@@ -418,6 +418,78 @@
    "og": "cagliostro-engraved-portrait-banner-og.jpg",
    "alt": "Eighteenth-century engraved portrait of Cagliostro in a circular frame, looking upward, in an open-collared shirt and fur-trimmed coat",
    "credit": "Count Alessandro di Cagliostro, eighteenth-century engraved portrait. Public domain (18th-century engraving)."
+  },
+  "davidstaff": {
+   "base": "rembrandt-david-and-goliath-1655",
+   "w": 2894,
+   "h": 2490,
+   "sizes": [
+    640,
+    1280,
+    1920
+   ],
+   "og": "rembrandt-david-and-goliath-1655-og.jpg",
+   "alt": "Etching of the young David, staff and sling in hand, facing the towering armoured Goliath across a battlefield",
+   "credit": "Rembrandt van Rijn, David and Goliath, etching for Menasseh ben Israel's Piedra gloriosa, 1655. In the Midrash, the staff David carried that day was the staff of Moses. Public domain."
+  },
+  "mosesbush": {
+   "base": "moses-burning-bush-dura-europos",
+   "w": 695,
+   "h": 992,
+   "sizes": [
+    640,
+    695
+   ],
+   "alt": "Ancient wall painting of Moses in a white robe, barefoot, reaching toward a green bush, with a hand of God extending from above",
+   "credit": "Moses and the burning bush, wall painting from the synagogue at Dura-Europos, Syria, circa 244 CE. Public domain."
+  },
+  "noahchain": {
+   "base": "noah-sacrifice-tower-of-babel-hulett",
+   "w": 2576,
+   "h": 1392,
+   "sizes": [
+    640,
+    1280
+   ],
+   "alt": "Three-panel engraving: Noah kneeling at an altar as animals enter the ark, the Tower of Babel rising into clouds, and Noah's family praying beneath a rainbow",
+   "credit": "Noah and the ark, the Tower of Babel, and Noah's sacrifice beneath the rainbow. Engraving by J. Hulett, 18th century. Wellcome Collection. Public Domain Mark."
+  },
+  "adameve": {
+   "base": "rembrandt-adam-and-eve-1638",
+   "w": 2894,
+   "h": 2490,
+   "sizes": [
+    640,
+    1280
+   ],
+   "alt": "Etching of Adam and Eve beneath the tree of knowledge, Eve holding the fruit as a dragon-like serpent coils in the branches",
+   "credit": "Rembrandt van Rijn, Adam and Eve, etching, 1638. In the tradition, the staff was first entrusted to Adam in the Garden. Public domain."
+  },
+  "wtewael": {
+   "base": "wtewael-moses-striking-the-rock-1624",
+   "w": 2576,
+   "h": 1714,
+   "sizes": [
+    640,
+    1280,
+    1920
+   ],
+   "og": "wtewael-moses-striking-the-rock-1624-og.jpg",
+   "alt": "Crowded painting of the Israelites in a wooded landscape filling jars and drinking as water gushes from a rock that Moses touches with his staff, Aaron beside him in priestly robes",
+   "credit": "Joachim Anthonisz Wtewael, Moses Striking the Rock, 1624. National Gallery of Art, Washington. Open Access, public domain.",
+   "source": "https://www.nga.gov/artworks/53142-moses-striking-rock"
+  },
+  "millais": {
+   "base": "millais-victory-o-lord-1871",
+   "w": 1780,
+   "h": 2490,
+   "sizes": [
+    640,
+    1280
+   ],
+   "alt": "Painting of the aged Moses slumped on a hilltop at sunset, his arms held up by Aaron in red and Hur in black, who grips a staff",
+   "credit": "John Everett Millais, Victory O Lord!, 1871. Aaron and Hur hold up the arms of Moses at Rephidim while the staff of God is raised over Israel. Manchester Art Gallery. Public domain.",
+   "source": "https://commons.wikimedia.org/wiki/File:VictoryOLord.JPG"
   }
  },
  "chronicles": [
@@ -1215,11 +1287,144 @@
    "name": "The Staff of Moses",
    "slug": "staff-of-moses",
    "association": "Miracles and command over natural forces",
-   "trailEnds": "Unknown; biblical period",
+   "trailEnds": "Hidden at the fall of the First Temple, traditional chronology",
    "tradition": "Hebrew & Biblical",
    "type": "Staff or rod",
    "collection": "lost",
-   "published": false
+   "published": true,
+   "url": "/occult-archives/objects-of-power/staff-of-moses/",
+   "title": "The Staff of Moses",
+   "subtitle": "The rod made in the twilight of creation.",
+   "seoTitle": "The Staff of Moses: Where Is the Rod of God?",
+   "metaDescription": "Made at the twilight of creation, passed from Adam to Moses, carried by kings, then hidden. Follow the Staff of Moses through scripture, midrash and relics.",
+   "excerpt": "Before Moses ever held it, the staff had passed through the hands of Adam, Enoch, Noah and the patriarchs. Then it vanished with the kings of Judah.",
+   "datePublished": "2026-12-09",
+   "dateModified": "2026-12-09",
+   "image": "wtewael",
+   "period": "Biblical period; hidden at the fall of the First Temple, 586 BCE",
+   "lastLocation": "Hidden at the destruction of the First Temple, Jerusalem",
+   "power": "Transformation, the plagues of Egypt, the dividing of the sea and water from rock",
+   "status": "Whereabouts Unknown",
+   "statusLine": "Whereabouts unknown · promised to return",
+   "aliases": [
+    "The Rod of God",
+    "The Staff of God",
+    "The Sapphire Staff",
+    "The Staff of the Patriarchs"
+   ],
+   "dossier": [
+    [
+     "Known aliases",
+     "The Staff of Moses, the Rod of God, the Sapphire Staff, the Staff of the Patriarchs"
+    ],
+    [
+     "Traditional origin",
+     "Created at twilight on the eve of the first Sabbath, according to the Mishnah"
+    ],
+    [
+     "Material",
+     "Unknown in scripture; sapphire, according to the Midrash"
+    ],
+    [
+     "Inscription",
+     "The Ineffable Name and the initials of the ten plagues, according to the Midrash and Targum"
+    ],
+    [
+     "Legendary maker",
+     "God, at the close of creation"
+    ],
+    [
+     "Original custodian",
+     "Adam, in the Garden of Eden, according to Pirkei de-Rabbi Eliezer"
+    ],
+    [
+     "Chain of custody",
+     "Adam, Enoch, Noah, Shem, Abraham, Isaac, Jacob, Joseph, Jethro, Moses"
+    ],
+    [
+     "Last legendary possessor",
+     "The kings of Judah"
+    ],
+    [
+     "Estimated disappearance",
+     "586 BCE, at the destruction of the First Temple, traditional chronology"
+    ],
+    [
+     "Last reported location",
+     "Hidden in Jerusalem; some traditions place it with the Ark"
+    ],
+    [
+     "Alleged powers",
+     "Transformation, the plagues of Egypt, the dividing of the sea, water from rock and victory in battle"
+    ],
+    [
+     "Means of acquisition",
+     "Drawn from the ground by the one who could read its letters"
+    ]
+   ],
+   "principles": [
+    "divine authority",
+    "sacred return"
+   ],
+   "related": [
+    "ring-of-solomon",
+    "excalibur",
+    "golden-menorah-of-jerusalem"
+   ],
+   "services": [
+    {
+     "label": "Ceremonial Magic",
+     "url": "/services/ceremonial-magic/",
+     "blurb": "The staff and the wand as working instruments of the magician's authority."
+    }
+   ],
+   "studies": [
+    {
+     "stage": "hidden-virtues-of-nature",
+     "why": "Lévi calls the staff the help of the secret and everlasting forces of nature."
+    },
+    {
+     "stage": "lost-word",
+     "why": "A staff engraved with the Ineffable Name, carried by kings until it was hidden."
+    }
+   ],
+   "about": [
+    {
+     "@type": "Thing",
+     "name": "Staff of Moses"
+    },
+    {
+     "@type": "Person",
+     "name": "Moses"
+    },
+    {
+     "@type": "Person",
+     "name": "Aaron"
+    },
+    {
+     "@type": "Person",
+     "name": "Jethro"
+    },
+    {
+     "@type": "Thing",
+     "name": "Pirkei de-Rabbi Eliezer"
+    },
+    {
+     "@type": "Thing",
+     "name": "Ark of the Covenant"
+    }
+   ],
+   "keywords": [
+    "Staff of Moses",
+    "Rod of Moses",
+    "Rod of God",
+    "Aaron's rod",
+    "sapphire staff",
+    "Pirkei de-Rabbi Eliezer",
+    "Jethro's garden",
+    "Meribah",
+    "Topkapi Palace staff of Moses"
+   ]
   },
   {
    "number": 7,
