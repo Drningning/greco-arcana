@@ -10,6 +10,22 @@
   # generators, then the sitemap check, which lists any page not yet in sitemap.xml.
   command = "python3 scripts/sync_site.py && python3 scripts/build_archives.py && python3 scripts/build_study.py && python3 scripts/build_sitemap.py"
 
+# HTTPS: send every http:// request to the secure address with one permanent 301, so
+# Google sees a single version of each page. These must stay above every other redirect.
+# There is no www-to-apex rule here on purpose: Netlify's primary-domain setting handles
+# that, and a rule here could loop if www were ever made the primary domain.
+[[redirects]]
+  from = "http://grecoarcana.com/*"
+  to = "https://grecoarcana.com/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "http://www.grecoarcana.com/*"
+  to = "https://grecoarcana.com/:splat"
+  status = 301
+  force = true
+
 # Trailing slashes: every Greco Arcana page is a folder with an index.html, so its one
 # address ends in a slash (/lectures/). Netlify sends the no-slash form there with a 301,
 # and every page's canonical tag and sitemap entry use the slash form. The Silver Temple

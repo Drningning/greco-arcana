@@ -490,6 +490,296 @@
    "alt": "Painting of the aged Moses slumped on a hilltop at sunset, his arms held up by Aaron in red and Hur in black, who grips a staff",
    "credit": "John Everett Millais, Victory O Lord!, 1871. Aaron and Hur hold up the arms of Moses at Rephidim while the staff of God is raised over Israel. Manchester Art Gallery. Public domain.",
    "source": "https://commons.wikimedia.org/wiki/File:VictoryOLord.JPG"
+  },
+  "aaron-tissot": {
+   "base": "tissot-rod-of-aaron-devours-the-other-rods",
+   "w": 1280,
+   "h": 992,
+   "sizes": [
+    640,
+    1280
+   ],
+   "og": "tissot-rod-of-aaron-devours-the-other-rods-og.jpg",
+   "alt": "Painting of Pharaoh enthroned beneath a canopy while robed figures watch serpents writhe on the floor before Moses and Aaron",
+   "credit": "James Tissot, The Rod of Aaron Devours the Other Rods, c. 1896 to 1902. The Jewish Museum, New York. Public domain.",
+   "source": "https://commons.wikimedia.org/wiki/File:Tissot_The_Rod_of_Aaron_Devours_the_Other_Rods.jpg"
+  },
+  "aaron-hirschvogel": {
+   "base": "hirschvogel-blossoming-of-aarons-rod",
+   "w": 1280,
+   "h": 1015,
+   "sizes": [
+    640,
+    1280
+   ],
+   "og": "hirschvogel-blossoming-of-aarons-rod-og.jpg",
+   "alt": "Sixteenth-century etching of robed elders gathered before the Tabernacle and its seven-branched lampstand, where the twelve rods are laid out",
+   "credit": "Augustin Hirschvogel, The Blossoming of Aaron's Rod, sixteenth-century etching. Public domain.",
+   "source": "https://commons.wikimedia.org/wiki/File:Hirschvogel_The_Blossoming_of_Aarons_Rod.jpg"
+  },
+  "hermes-durant": {
+   "base": "hermes-trismegistus-durant-engraving",
+   "w": 2140,
+   "h": 2762,
+   "sizes": [
+    640,
+    1280,
+    1920
+   ],
+   "og": "hermes-trismegistus-durant-engraving-og.jpg",
+   "alt": "Engraving of Hermes Trismegistus as a robed and bearded sage with an armillary sphere, instruments and a kneeling figure at his feet",
+   "credit": "Hermes Trismegistus, seventeenth-century engraving, after Jean-Louis Durant. Public domain.",
+   "source": "https://commons.wikimedia.org/wiki/File:HermesTrismegistusCaucHighRes.jpg"
+  },
+  "emerald-ms": {
+   "base": "emerald-tablet-arabic-manuscript-majles-14456",
+   "w": 4096,
+   "h": 2680,
+   "sizes": [
+    640,
+    1280,
+    1920
+   ],
+   "og": "emerald-tablet-arabic-manuscript-majles-14456-og.jpg",
+   "alt": "An open Arabic manuscript with dense script on two pages, the right-hand text tapering into a triangle",
+   "credit": "Arabic manuscript witness to the Emerald Tablet tradition, Majles Library, Tehran, MS 14456. Public domain.",
+   "source": "https://commons.wikimedia.org/wiki/File:Emerald_Tablet_Majles_Library_MS_14456;IR1526.jpg"
+  },
+  "mathers-portrait": {
+   "base": "macgregor-mathers-egyptian-dress",
+   "w": 250,
+   "h": 317,
+   "sizes": [
+    250
+   ],
+   "og": "macgregor-mathers-egyptian-dress-og.jpg",
+   "alt": "Black-and-white photograph of S. L. MacGregor Mathers in profile, wearing an Egyptian headdress and robes and holding a flowering stem",
+   "credit": "S. L. MacGregor Mathers in Egyptian ceremonial dress, c. 1890s. Public domain. The photograph establishes no provenance for any wand.",
+   "source": "https://commons.wikimedia.org/wiki/File:Samuel_Liddell_MacGregor_Mathers_in_Egyptian_getup.jpg"
+  },
+  "rosecross": {
+   "base": "golden-dawn-rose-cross-lamen-diagram",
+   "w": 1920,
+   "h": 2508,
+   "sizes": [
+    640,
+    1280,
+    1920
+   ],
+   "og": "golden-dawn-rose-cross-lamen-diagram-og.jpg",
+   "alt": "Diagram of the Golden Dawn Rose Cross Lamen: a cross in elemental colors bearing a rose of twenty-two petals lettered in Hebrew",
+   "credit": "Fuzzypeg, the Rose Cross Lamen of the Golden Dawn, diagram. Public domain. Golden Dawn symbolism, separate from the Lotus Wand.",
+   "source": "https://commons.wikimedia.org/wiki/File:Rose_Cross_Lamen.svg"
+  },
+  "polygraphia": {
+   "base": "trithemius-polygraphia-french-cipher-alphabets",
+   "w": 500,
+   "h": 659,
+   "sizes": [
+    500
+   ],
+   "og": "trithemius-polygraphia-french-cipher-alphabets-og.jpg",
+   "alt": "Printed page headed Livre cinquiesme with rows of cipher characters and their Latin letter equivalents, printed in red and black",
+   "credit": "Cipher alphabets from a French edition of Johannes Trithemius's Polygraphia. Public domain.",
+   "source": "https://commons.wikimedia.org/wiki/File:NyctoFrenchPolygraphia.jpg"
+  },
+  "cipher-folio13": {
+   "base": "golden-dawn-cipher-manuscripts-folio-13",
+   "w": 453,
+   "h": 603,
+   "sizes": [
+    453
+   ],
+   "og": "golden-dawn-cipher-manuscripts-folio-13-og.jpg",
+   "alt": "A handwritten leaf of the Golden Dawn Cipher Manuscripts, with lines of cipher characters and small diagrams",
+   "credit": "Golden Dawn Cipher Manuscripts, folio 13. Public domain.",
+   "source": "https://commons.wikimedia.org/wiki/File:Cipher_Manuscripts_Folio_13.gif"
+  },
+  "kohinoor-armlet": {
+   "base": "koh-i-noor-in-its-original-armlet",
+   "w": 1280,
+   "h": 657,
+   "sizes": [
+    640,
+    1280
+   ],
+   "og": "koh-i-noor-in-its-original-armlet-og.jpg",
+   "alt": "Nineteenth-century engraving of the Koh-i-Noor mounted at the center of an armlet between two smaller stones, with silk tassels",
+   "credit": "The Koh-i-Noor in its armlet mount, as shown before the 1852 recutting. Historical illustration, public domain.",
+   "source": "https://commons.wikimedia.org/wiki/File:Kohinoor.jpg"
+  },
+  "duleep": {
+   "base": "maharaja-duleep-singh-laby-after-hardinge",
+   "w": 3123,
+   "h": 4000,
+   "sizes": [
+    640,
+    1280,
+    1920
+   ],
+   "og": "maharaja-duleep-singh-laby-after-hardinge-og.jpg",
+   "alt": "Lithograph of the boy Maharaja Duleep Singh seated on a golden throne, in a jewelled turban with a plume",
+   "credit": "A. Laby after Charles Stewart Hardinge, Maharaja Duleep Singh, 1840s. Public domain.",
+   "source": "https://commons.wikimedia.org/wiki/File:Maharaja_Duleep_Singh.jpg"
+  },
+  "harmonia-vase": {
+   "base": "polynices-and-eriphyle-louvre-g442",
+   "w": 1280,
+   "h": 1536,
+   "sizes": [
+    640,
+    1280
+   ],
+   "og": "polynices-and-eriphyle-louvre-g442-og.jpg",
+   "alt": "Red-figure vase painting: Polynices holds out a necklace from an open box to Eriphyle, who reaches toward it",
+   "credit": "Mannheim Painter, Polynices offering Eriphyle the necklace, Attic red-figure oinochoe, c. 450 to 440 BCE. Louvre G 442. Public domain.",
+   "source": "https://commons.wikimedia.org/wiki/File:Polynices_Eriphyle_Louvre_G442.jpg"
+  },
+  "amphiaraus": {
+   "base": "amphiaraus-departing-in-his-chariot",
+   "w": 1280,
+   "h": 952,
+   "sizes": [
+    640,
+    1280
+   ],
+   "og": "amphiaraus-departing-in-his-chariot-og.jpg",
+   "alt": "Line drawing after a Greek vase: the armed seer Amphiaraus mounts his chariot as a veiled woman stands behind",
+   "credit": "Amphiaraus departing in his chariot, line drawing after an ancient vase, from Nordisk familjebok. Public domain.",
+   "source": "https://commons.wikimedia.org/wiki/File:Amfiaros,_Nordisk_familjebok.png"
+  },
+  "freyr-surtr": {
+   "base": "frolich-freyr-and-surtr",
+   "w": 1280,
+   "h": 1058,
+   "sizes": [
+    640,
+    1280
+   ],
+   "og": "frolich-freyr-and-surtr-og.jpg",
+   "alt": "Pen drawing of Freyr, labelled Freir, fighting the fire giant Surtr, who swings a sword above him",
+   "credit": "Lorenz Frølich, Freyr and Surtr, nineteenth-century illustration. Public domain.",
+   "source": "https://commons.wikimedia.org/wiki/File:Freyr_and_Surtr_by_Fr%C3%B8lich.jpg"
+  },
+  "freyr-throne": {
+   "base": "lawrence-freyr-on-odins-high-seat",
+   "w": 455,
+   "h": 703,
+   "sizes": [
+    455
+   ],
+   "og": "lawrence-freyr-on-odins-high-seat-og.jpg",
+   "alt": "Illustration of the god Freyr seated and leaning forward on Odin's high seat, gazing out across the worlds",
+   "credit": "Frederic Lawrence, Frey had seated himself on the throne of Odin, illustration, 1908. Public domain.",
+   "source": "https://commons.wikimedia.org/wiki/File:Frey_had_seated_himself_on_the_throne_of_Odin.jpg"
+  },
+  "houdini-group": {
+   "base": "houdini-crandon-prince-group-1924-banner",
+   "w": 1920,
+   "h": 823,
+   "sizes": [
+    640,
+    1280,
+    1920
+   ],
+   "og": "houdini-crandon-prince-group-1924-banner-og.jpg",
+   "alt": "Black-and-white group photograph of five people standing before a brick wall: Walter Franklin Prince, Mina Crandon and Harry Houdini among them",
+   "credit": "Walter Franklin Prince, Mina Crandon and Harry Houdini, 1924. Photograph credited to Houdini on Wikimedia Commons. Public domain.",
+   "source": "https://commons.wikimedia.org/wiki/File:Walter_Franklin_Prince_with_Mina_Crandon_and_Houdini.png"
+  },
+  "margery-cabinet": {
+   "base": "mina-crandon-in-houdinis-cabinet",
+   "w": 507,
+   "h": 557,
+   "sizes": [
+    507
+   ],
+   "og": "mina-crandon-in-houdinis-cabinet-og.jpg",
+   "alt": "Photograph of Mina Crandon seated inside a wooden cabinet with only her head and arms emerging, Houdini seated beside it",
+   "credit": "Malcolm Bird, Mina Crandon in Houdini's restraint cabinet, 1924. Public domain.",
+   "source": "https://commons.wikimedia.org/wiki/File:Mina_Crandon_with_Harry_Houdini.png"
+  },
+  "helvetius": {
+   "base": "johann-friedrich-helvetius-portrait-banner",
+   "w": 1920,
+   "h": 823,
+   "sizes": [
+    640,
+    1280,
+    1920
+   ],
+   "og": "johann-friedrich-helvetius-portrait-banner-og.jpg",
+   "alt": "Engraved portrait of Johann Friedrich Helvetius with long hair and a broad collar, above a Latin inscription naming him a physician of The Hague",
+   "credit": "Johann Friedrich Schweitzer, known as Helvetius, seventeenth-century engraved portrait. Public domain.",
+   "source": "https://commons.wikimedia.org/wiki/File:Johann_Friedrich_Schweitzer.png"
+  },
+  "spinoza": {
+   "base": "baruch-spinoza-anonymous-portrait",
+   "w": 1377,
+   "h": 1600,
+   "sizes": [
+    640,
+    1280,
+    1377
+   ],
+   "og": "baruch-spinoza-anonymous-portrait-og.jpg",
+   "alt": "Oil portrait of Baruch Spinoza with long dark curls and a white collar",
+   "credit": "Anonymous portrait of Baruch Spinoza, c. 1665. Herzog August Bibliothek, Wolfenbüttel. Public domain.",
+   "source": "https://commons.wikimedia.org/wiki/File:Spinoza.jpg"
+  },
+  "lynn-glen": {
+   "base": "lynn-glen-ayrshire",
+   "w": 1280,
+   "h": 958,
+   "sizes": [
+    640,
+    1280
+   ],
+   "og": "lynn-glen-ayrshire-og.jpg",
+   "alt": "A shallow stream spilling over low rock ledges in a green, wooded glen",
+   "credit": "Rosser1954, Lynn Glen, Dalry, Ayrshire. Public domain. Landscape context only; the exact place where Bessie met Thom Reid is not identified.",
+   "source": "https://commons.wikimedia.org/wiki/File:Lynn_Glen_small_spout.JPG"
+  },
+  "monkcastle": {
+   "base": "monkcastle-and-home-farm-1906",
+   "w": 3085,
+   "h": 1881,
+   "sizes": [
+    640,
+    1280,
+    1920
+   ],
+   "og": "monkcastle-and-home-farm-1906-og.jpg",
+   "alt": "Sepia photograph of an old stone tower house among trees beside farm buildings",
+   "credit": "W. Robertson, Monkcastle and home farm, Ayrshire, 1906. A later view of the district. Public domain.",
+   "source": "https://commons.wikimedia.org/wiki/File:Monkcastle_and_home_farm,_1906.jpg"
+  },
+  "colosseum-frith": {
+   "base": "frith-interior-of-the-colosseum-banner",
+   "w": 1920,
+   "h": 823,
+   "sizes": [
+    640,
+    1280,
+    1920
+   ],
+   "og": "frith-interior-of-the-colosseum-banner-og.jpg",
+   "alt": "Nineteenth-century photograph of the ruined interior of the Colosseum, its broken tiers of arches rising around the arena floor",
+   "credit": "Francis Frith, interior of the Colosseum, Rome, nineteenth century. Public domain.",
+   "source": "https://commons.wikimedia.org/wiki/File:Frith,_Francis_(1822-1898)_-_Roma_-_Interno_del_Colosseo.jpg"
+  },
+  "cellini-statue": {
+   "base": "benvenuto-cellini-statue-uffizi",
+   "w": 1280,
+   "h": 2191,
+   "sizes": [
+    640,
+    1280
+   ],
+   "og": "benvenuto-cellini-statue-uffizi-og.jpg",
+   "alt": "Marble statue of Benvenuto Cellini in a niche of the Uffizi colonnade, holding a small sculpture",
+   "credit": "Jebulon, statue of Benvenuto Cellini at the Uffizi, Florence, 2012 photograph of the nineteenth-century statue. CC0.",
+   "source": "https://commons.wikimedia.org/wiki/File:Benvenuto_Cellini_Florence_Uffizi.jpg"
   }
  },
  "chronicles": [
@@ -568,7 +858,8 @@
      "stage": "sacred-art",
      "why": "Enochian magic is one of the currents that converge in modern ceremonial magic."
     }
-   ]
+   ],
+   "video": "qx1vicGD82Y"
   },
   {
    "slug": "white-house-astrologer",
@@ -642,7 +933,8 @@
      "stage": "science-of-correspondence",
      "why": "The philosophy that gives astrology its meaning: as above, so below."
     }
-   ]
+   ],
+   "video": "EgnI9hHyMPw"
   },
   {
    "slug": "jack-parsons-babalon-working",
@@ -718,7 +1010,8 @@
      "stage": "sacred-art",
      "why": "Parsons worked within Crowley's Thelema, one of the modern ceremonial currents traced in Stage VII."
     }
-   ]
+   ],
+   "video": "uAOsVjfOX8c"
   },
   {
    "slug": "cagliostro-egyptian-freemasonry",
@@ -804,6 +1097,295 @@
      "why": "His promise of physical and spiritual regeneration drew on the alchemical and Rosicrucian currents studied in Stage VI."
     }
    ]
+  },
+  {
+   "slug": "houdini-margery-seance",
+   "url": "/occult-archives/chronicles/houdini-margery-seance/",
+   "episode": "005",
+   "datePublished": "2026-12-17",
+   "dateModified": "2026-12-17",
+   "title": "The Night Houdini Put a Ghost to the Test",
+   "subtitle": "Harry Houdini, the medium Margery and the spirit who left someone else's thumbprint.",
+   "seoTitle": "Houdini and Margery: The Séance That Tested a Ghost",
+   "metaDescription": "In 1924 Houdini tested the medium Margery for Scientific American. The bell box, a thumbprint that matched a living dentist, and how to test spirits.",
+   "excerpt": "Harry Houdini spent the day before a séance making sure his leg would hurt.",
+   "category": "Spiritualism",
+   "tags": [
+    "Houdini",
+    "Margery",
+    "Mina Crandon",
+    "Spiritualism",
+    "Séance",
+    "Scientific American"
+   ],
+   "period": "1924",
+   "location": "Boston",
+   "tradition": "Spiritualism",
+   "cardTradition": "Spiritualism",
+   "theme": "How to try the spirits, and who should be tested.",
+   "image": "houdini-group",
+   "principles": [
+    "discernment",
+    "perception"
+   ],
+   "related": [
+    "john-dee-edward-kelley",
+    "cagliostro-egyptian-freemasonry",
+    "bessie-dunlop-thom-reid"
+   ],
+   "about": [
+    {
+     "@type": "Person",
+     "name": "Harry Houdini"
+    },
+    {
+     "@type": "Person",
+     "name": "Mina Crandon"
+    },
+    {
+     "@type": "Thing",
+     "name": "Scientific American psychic prize"
+    },
+    {
+     "@type": "Person",
+     "name": "Iamblichus"
+    }
+   ],
+   "keywords": [
+    "Houdini Margery",
+    "Mina Crandon",
+    "Houdini séance",
+    "Walter thumbprint",
+    "Scientific American prize",
+    "testing spirits"
+   ],
+   "heroCaption": [
+    "Walter Franklin Prince, Mina Crandon and Harry Houdini, 1924",
+    "The investigator, the medium and the magician."
+   ],
+   "video": "WxWFyuKFz6Y",
+   "studies": [
+    {
+     "stage": "nature-of-reality",
+     "why": "What counts as evidence for the unseen is the question at the heart of Stage II."
+    }
+   ]
+  },
+  {
+   "slug": "helvetius-philosophers-stone",
+   "url": "/occult-archives/chronicles/helvetius-philosophers-stone/",
+   "episode": "006",
+   "datePublished": "2026-12-17",
+   "dateModified": "2026-12-17",
+   "title": "The Stranger Who Brought the Philosopher's Stone",
+   "subtitle": "A physician, his wife, a crumb of the Stone and Spinoza's visit to The Hague.",
+   "seoTitle": "Helvetius and the Philosopher's Stone: The Hague, 1666",
+   "metaDescription": "In 1666 a stranger showed Helvetius the Philosopher's Stone. His wife made the projection and Spinoza came to see the gold. The case and its alchemy.",
+   "excerpt": "The first time the physician tried his visitor's material, he used a speck stolen under his thumbnail. It didn't work.",
+   "category": "Alchemy",
+   "tags": [
+    "Helvetius",
+    "Philosopher's Stone",
+    "Spinoza",
+    "Alchemy",
+    "Transmutation"
+   ],
+   "period": "1666 to 1667",
+   "location": "The Hague",
+   "tradition": "Alchemy",
+   "cardTradition": "Alchemy",
+   "theme": "What a witness can see, and what he can only be told.",
+   "image": "helvetius",
+   "principles": [
+    "alchemy",
+    "discernment"
+   ],
+   "related": [
+    "emerald-tablet",
+    "john-dee-edward-kelley",
+    "cagliostro-egyptian-freemasonry"
+   ],
+   "about": [
+    {
+     "@type": "Person",
+     "name": "Johann Friedrich Helvetius"
+    },
+    {
+     "@type": "Person",
+     "name": "Baruch Spinoza"
+    },
+    {
+     "@type": "Thing",
+     "name": "Philosopher's Stone"
+    },
+    {
+     "@type": "Thing",
+     "name": "Vitulus Aureus"
+    }
+   ],
+   "keywords": [
+    "Helvetius",
+    "Philosopher's Stone",
+    "Spinoza alchemy",
+    "Vitulus Aureus",
+    "transmutation",
+    "Elias Artista"
+   ],
+   "heroCaption": [
+    "Johann Friedrich Helvetius (1630 to 1709)",
+    "Physician to the Prince of Orange and author of The Golden Calf."
+   ],
+   "video": "wx08eQEeRs4",
+   "studies": [
+    {
+     "stage": "mystery-of-regeneration",
+     "why": "Projection, the Stone's final act, is the alchemical image of regeneration."
+    }
+   ]
+  },
+  {
+   "slug": "bessie-dunlop-thom-reid",
+   "url": "/occult-archives/chronicles/bessie-dunlop-thom-reid/",
+   "episode": "007",
+   "datePublished": "2026-12-17",
+   "dateModified": "2026-12-17",
+   "title": "The Woman Whose Teacher Was a Dead Man",
+   "subtitle": "Bessie Dunlop of Lyne, the ghost of Thom Reid and the Queen of Elfame.",
+   "seoTitle": "Bessie Dunlop and Thom Reid: A Ghost, a Healer and Elfame",
+   "metaDescription": "In 1576 Bessie Dunlop told her judges a soldier killed at Pinkie taught her to heal. Her trial, the Queen of Elfame and the assistant spirits of magic.",
+   "excerpt": "Bessie Dunlop met her teacher on the road. His name was Thom Reid. He had been dead for nearly thirty years.",
+   "category": "Folk Magic",
+   "tags": [
+    "Bessie Dunlop",
+    "Thom Reid",
+    "Scottish witch trials",
+    "Elfame",
+    "Familiar spirits"
+   ],
+   "period": "1576",
+   "location": "Ayrshire, Scotland",
+   "tradition": "Scottish folk magic",
+   "cardTradition": "Folk Magic",
+   "theme": "Help from the unseen world, and the price it asks.",
+   "image": "monkcastle",
+   "principles": [
+    "discernment",
+    "trial"
+   ],
+   "related": [
+    "houdini-margery-seance",
+    "john-dee-edward-kelley",
+    "cellini-colosseum-necromancy"
+   ],
+   "about": [
+    {
+     "@type": "Person",
+     "name": "Bessie Dunlop"
+    },
+    {
+     "@type": "Person",
+     "name": "Thom Reid"
+    },
+    {
+     "@type": "Thing",
+     "name": "Queen of Elfame"
+    },
+    {
+     "@type": "Thing",
+     "name": "Greek Magical Papyri"
+    }
+   ],
+   "keywords": [
+    "Bessie Dunlop",
+    "Thom Reid",
+    "Queen of Elfame",
+    "Scottish witch trial",
+    "familiar spirit",
+    "paredros"
+   ],
+   "heroCaption": [
+    "Monkcastle, Ayrshire",
+    "Near the road where Bessie Dunlop said she first met Thom Reid."
+   ],
+   "video": "JzsEZMgXFKY",
+   "studies": [
+    {
+     "stage": "hidden-virtues-of-nature",
+     "why": "Bessie's cures for people and cattle are folk practice of the virtues studied in Stage IV."
+    }
+   ]
+  },
+  {
+   "slug": "cellini-colosseum-necromancy",
+   "url": "/occult-archives/chronicles/cellini-colosseum-necromancy/",
+   "episode": "008",
+   "datePublished": "2026-12-17",
+   "dateModified": "2026-12-17",
+   "title": "The Night They Summoned Demons in the Colosseum",
+   "subtitle": "Benvenuto Cellini, a Sicilian priest, a boy medium and the legions in the ruins.",
+   "seoTitle": "Cellini's Necromancy in the Colosseum: The Rite Explained",
+   "metaDescription": "Benvenuto Cellini watched a priest summon spirits in the Colosseum. The boy medium, the circle and the grimoires, traced to the Greek Magical Papyri.",
+   "excerpt": "Benvenuto Cellini wanted to find a girl named Angelica. A Sicilian priest offered to help him find her through demons.",
+   "category": "Ceremonial Magic",
+   "tags": [
+    "Cellini",
+    "Colosseum",
+    "Necromancy",
+    "Grimoires",
+    "Greek Magical Papyri"
+   ],
+   "period": "1530s",
+   "location": "Rome",
+   "tradition": "Renaissance necromancy",
+   "cardTradition": "Ceremonial Magic",
+   "theme": "The circle, the boy who sees, and the reason for entering.",
+   "image": "colosseum-frith",
+   "principles": [
+    "discernment",
+    "initiation"
+   ],
+   "related": [
+    "bessie-dunlop-thom-reid",
+    "john-dee-edward-kelley",
+    "jack-parsons-babalon-working"
+   ],
+   "about": [
+    {
+     "@type": "Person",
+     "name": "Benvenuto Cellini"
+    },
+    {
+     "@type": "Thing",
+     "name": "Colosseum"
+    },
+    {
+     "@type": "Thing",
+     "name": "Greek Magical Papyri"
+    },
+    {
+     "@type": "Thing",
+     "name": "Heptameron"
+    }
+   ],
+   "keywords": [
+    "Cellini Colosseum",
+    "Benvenuto Cellini necromancy",
+    "boy medium",
+    "Heptameron",
+    "Key of Solomon",
+    "PGM"
+   ],
+   "heroCaption": [
+    "The Colosseum, Rome",
+    "The setting of Cellini's night with the Sicilian priest."
+   ],
+   "video": "9xm_qkl-WG4",
+   "studies": [
+    {
+     "stage": "sacred-art",
+     "why": "The circle, the fumigations and the license to depart are the working technique of the Sacred Art."
+    }
+   ]
   }
  ],
  "artifacts": [
@@ -820,11 +1402,11 @@
    "url": "/occult-archives/objects-of-power/ring-of-solomon/",
    "title": "The Ring of Solomon",
    "subtitle": "The lost instrument of divine authority.",
-   "seoTitle": "The Lost Ring of Solomon: Powers, Origins and Whereabouts",
-   "metaDescription": "Investigate the legendary Ring of Solomon, its supernatural powers, mysterious disappearance and the clues preserved in ancient texts.",
+   "seoTitle": "Ring of Solomon: Its Powers, Seal and Where It Went",
+   "metaDescription": "Solomon's ring commanded demons and was lost to Asmodeus. Follow it through the Testament of Solomon, the Talmud (Gittin 68) and al-Tabari.",
    "excerpt": "Of all the treasures attributed to King Solomon, perhaps none was more valuable than a single ring.",
    "datePublished": "2026-11-24",
-   "dateModified": "2026-11-24",
+   "dateModified": "2026-12-17",
    "image": "ring",
    "period": "Circa 10th century BCE, according to traditional chronology",
    "lastLocation": "Jerusalem",
@@ -921,7 +1503,8 @@
      "stage": "sacred-art",
      "why": "The Solomonic tradition of spiritual authority in ceremonial magic."
     }
-   ]
+   ],
+   "video": "S9pikBguagw"
   },
   {
    "number": 2,
@@ -1151,7 +1734,8 @@
    ],
    "url": "/occult-archives/objects-of-power/excalibur/",
    "datePublished": "2026-11-26",
-   "dateModified": "2026-11-26"
+   "dateModified": "2026-11-26",
+   "video": "1KQQdqt8NoE"
   },
   {
    "number": 4,
@@ -1268,7 +1852,8 @@
      "stage": "mystery-of-regeneration",
      "why": "Renaissance alchemists read the Golden Fleece as an allegory of the Great Work."
     }
-   ]
+   ],
+   "video": "SGjWCgfCnp8"
   },
   {
    "number": 5,
@@ -1424,7 +2009,8 @@
     "Jethro's garden",
     "Meribah",
     "Topkapi Palace staff of Moses"
-   ]
+   ],
+   "video": "_N68vsC6f-g"
   },
   {
    "number": 7,
@@ -1447,8 +2033,118 @@
    "tradition": "Alchemical & Hermetic",
    "type": "Tablet or book",
    "collection": "legend",
-   "published": false,
-   "featuredForthcoming": true
+   "published": true,
+   "title": "The Emerald Tablet",
+   "subtitle": "Thirteen lines that may have outlived their stone.",
+   "seoTitle": "The Emerald Tablet: Origins, Text and Lost Original",
+   "metaDescription": "The Emerald Tablet of Hermes gave alchemy 'as above, so below.' Trace it from Arabic sources to Latin, Newton's translation and the legends of the cave.",
+   "excerpt": "The most famous text in alchemy is only a few lines long, and nobody has ever produced the emerald it was supposedly written on.",
+   "image": "emerald-ms",
+   "period": "Earliest surviving text, Arabic, circa 8th to 10th century CE",
+   "lastLocation": "Legend places it in a cave or tomb with the body of Hermes",
+   "power": "The secret of the One Thing and of transformation",
+   "status": "Claimed but Unverified",
+   "statusLine": "Text survives · original tablet unverified",
+   "aliases": [
+    "Tabula Smaragdina",
+    "Secret of Creation",
+    "Kitab Sirr al-Khaliqa"
+   ],
+   "dossier": [
+    [
+     "Known aliases",
+     "Tabula Smaragdina, Secret of Hermes"
+    ],
+    [
+     "Traditional origin",
+     "Attributed to Hermes Trismegistus"
+    ],
+    [
+     "Earliest surviving source",
+     "Arabic texts attributed to Balinas, circa 8th to 10th century"
+    ],
+    [
+     "Material",
+     "Emerald, or green stone, according to legend"
+    ],
+    [
+     "Legendary discoverer",
+     "Balinas (Apollonius of Tyana) or Alexander the Great"
+    ],
+    [
+     "Last reported location",
+     "A cave or tomb beneath a statue of Hermes"
+    ],
+    [
+     "Alleged powers",
+     "The secret of creation and of the alchemical work"
+    ],
+    [
+     "Status of the text",
+     "Survives in Arabic and Latin; the physical tablet is unrecovered"
+    ]
+   ],
+   "principles": [
+    "alchemy",
+    "wisdom"
+   ],
+   "related": [
+    "cup-of-jamshid",
+    "holy-grail",
+    "staff-of-moses"
+   ],
+   "services": [
+    {
+     "label": "Hermetic Tarot Reading",
+     "url": "/services/hermetic-tarot-reading/",
+     "blurb": "Bring your own question to the cards, read through the Western Mystery Tradition."
+    },
+    {
+     "label": "Talismans",
+     "url": "/services/talismans-and-amulets/",
+     "blurb": "Hermetic correspondence made into a working object."
+    }
+   ],
+   "about": [
+    {
+     "@type": "Thing",
+     "name": "Emerald Tablet"
+    },
+    {
+     "@type": "Person",
+     "name": "Hermes Trismegistus"
+    },
+    {
+     "@type": "Person",
+     "name": "Isaac Newton"
+    },
+    {
+     "@type": "Thing",
+     "name": "Hermeticism"
+    }
+   ],
+   "keywords": [
+    "Emerald Tablet",
+    "Tabula Smaragdina",
+    "as above so below",
+    "Hermes Trismegistus",
+    "Newton Emerald Tablet",
+    "Balinas"
+   ],
+   "video": "rXeUH17JQwU",
+   "studies": [
+    {
+     "stage": "science-of-correspondence",
+     "why": "The Tablet's 'as above, so below' is the founding sentence of the doctrine of correspondences."
+    },
+    {
+     "stage": "mystery-of-regeneration",
+     "why": "Its operation of separation and reunion is the alchemical pattern of regeneration."
+    }
+   ],
+   "url": "/occult-archives/objects-of-power/emerald-tablet/",
+   "datePublished": "2026-12-17",
+   "dateModified": "2026-12-17"
   },
   {
    "number": 9,
@@ -1558,7 +2254,113 @@
    "tradition": "Norse & Germanic",
    "type": "Sword or spear",
    "collection": "legend",
-   "published": false
+   "published": true,
+   "title": "The Sword of Freyr",
+   "subtitle": "The blade that fought by itself, and was given away.",
+   "seoTitle": "Sword of Freyr: Where Did the God's Sword Go?",
+   "metaDescription": "Freyr's sword fought by itself, until he gave it to Skírnir to win Gerðr. Follow the trail through Skírnismál, Lokasenna and Surtr's blazing sword.",
+   "excerpt": "The god gave away a sword that fought by itself. The poems remembered the transaction all the way to the end of the world.",
+   "image": "freyr-surtr",
+   "period": "Norse mythological time; recorded in 13th-century Iceland",
+   "lastLocation": "With Skírnir, or among the giants as a bride-price",
+   "power": "Fights of its own accord if its wielder is wise",
+   "status": "Legendary Existence",
+   "statusLine": "Legendary · last held by Skírnir",
+   "aliases": [
+    "Freyr's sword"
+   ],
+   "dossier": [
+    [
+     "Known aliases",
+     "Freyr's sword; unnamed in the poems"
+    ],
+    [
+     "Traditional origin",
+     "Norse mythology, recorded in 13th-century Iceland"
+    ],
+    [
+     "Original custodian",
+     "Freyr, of the Vanir"
+    ],
+    [
+     "Last known bearer",
+     "Skírnir, Freyr's messenger"
+    ],
+    [
+     "Means of transfer",
+     "Given for the courtship of Gerðr; Loki calls it a payment"
+    ],
+    [
+     "Last reported location",
+     "Jötunheimr, or the hand of Surtr at Ragnarök"
+    ],
+    [
+     "Alleged powers",
+     "Fights of itself against giants, if wise is the wielder"
+    ],
+    [
+     "Primary sources",
+     "Skírnismál, Lokasenna, Völuspá, Gylfaginning"
+    ]
+   ],
+   "principles": [
+    "the sword",
+    "condition of use"
+   ],
+   "related": [
+    "excalibur",
+    "staff-of-moses",
+    "ring-of-gyges"
+   ],
+   "services": [
+    {
+     "label": "Hermetic Tarot Reading",
+     "url": "/services/hermetic-tarot-reading/",
+     "blurb": "Bring your own question to the cards, read through the Western Mystery Tradition."
+    },
+    {
+     "label": "Ceremonial Magic",
+     "url": "/services/ceremonial-magic/",
+     "blurb": "The sword as the discriminating power of the mind."
+    }
+   ],
+   "about": [
+    {
+     "@type": "Thing",
+     "name": "Sword of Freyr"
+    },
+    {
+     "@type": "Thing",
+     "name": "Freyr"
+    },
+    {
+     "@type": "Thing",
+     "name": "Skírnismál"
+    },
+    {
+     "@type": "Person",
+     "name": "Snorri Sturluson"
+    }
+   ],
+   "keywords": [
+    "Sword of Freyr",
+    "Freyr",
+    "Skirnir",
+    "Gerdr",
+    "Surtr",
+    "Ragnarok",
+    "Skírnismál"
+   ],
+   "video": "DI_A0rkMacc",
+   "studies": [
+    {
+     "stage": "hidden-virtues-of-nature",
+     "why": "A self-acting weapon raises the question of where an object's virtue lives: in the thing or in the wielder."
+    }
+   ],
+   "url": "/occult-archives/objects-of-power/sword-of-freyr/",
+   "datePublished": "2026-12-17",
+   "dateModified": "2026-12-17"
   },
   {
    "number": 19,
@@ -1650,7 +2452,8 @@
      "stage": "nature-of-reality",
      "why": "The ring comes from Plato's Republic, where it tests justice and the soul."
     }
-   ]
+   ],
+   "video": "ntIvj3-wu4w"
   },
   {
    "number": 20,
@@ -1706,7 +2509,113 @@
    "tradition": "Greek",
    "type": "Ring or jewel",
    "collection": "legend",
-   "published": false
+   "published": true,
+   "title": "The Necklace of Harmonia",
+   "subtitle": "A wedding gift that cursed a dynasty.",
+   "seoTitle": "Necklace of Harmonia: The Cursed Jewel of Thebes",
+   "metaDescription": "Hephaestus made a necklace for Harmonia's wedding that ruined every owner. Follow it from Thebes to Delphi, a tyrant's lover and the clues in Pausanias.",
+   "excerpt": "It was a wedding present from the gods. For generations, every woman who wore it brought ruin on her house.",
+   "image": "amphiaraus",
+   "period": "Heroic age of Thebes; dedicated at Delphi, lost in the 4th century BCE",
+   "lastLocation": "The sanctuary at Delphi, then taken by the Phocians",
+   "power": "Beauty and youth for the wearer; misfortune for the house",
+   "status": "Unrecovered",
+   "statusLine": "Unrecovered · last at Delphi",
+   "aliases": [
+    "Harmonia's necklace",
+    "Necklace of Eriphyle"
+   ],
+   "dossier": [
+    [
+     "Known aliases",
+     "Harmonia's necklace, the necklace of Eriphyle"
+    ],
+    [
+     "Traditional origin",
+     "Thebes, at the wedding of Cadmus and Harmonia"
+    ],
+    [
+     "Legendary maker",
+     "Hephaestus"
+    ],
+    [
+     "Notable possessors",
+     "Harmonia, Semele, Jocasta, Eriphyle"
+    ],
+    [
+     "Last legendary custodian",
+     "The sanctuary of Apollo at Delphi"
+    ],
+    [
+     "Estimated disappearance",
+     "Third Sacred War, mid 4th century BCE"
+    ],
+    [
+     "Last reported location",
+     "Delphi, then the Phocian general Phayllus"
+    ],
+    [
+     "Alleged powers",
+     "Beauty and youth; ruin for the wearer's house"
+    ]
+   ],
+   "principles": [
+    "character",
+    "trial"
+   ],
+   "related": [
+    "ring-of-gyges",
+    "golden-fleece",
+    "koh-i-noor-diamond"
+   ],
+   "services": [
+    {
+     "label": "Talismans",
+     "url": "/services/talismans-and-amulets/",
+     "blurb": "Mars and Venus brought into balance in a consecrated object."
+    },
+    {
+     "label": "Hermetic Tarot Reading",
+     "url": "/services/hermetic-tarot-reading/",
+     "blurb": "Bring your own question to the cards, read through the Western Mystery Tradition."
+    }
+   ],
+   "about": [
+    {
+     "@type": "Thing",
+     "name": "Necklace of Harmonia"
+    },
+    {
+     "@type": "Thing",
+     "name": "Harmonia"
+    },
+    {
+     "@type": "Thing",
+     "name": "Eriphyle"
+    },
+    {
+     "@type": "Person",
+     "name": "Pausanias"
+    }
+   ],
+   "keywords": [
+    "Necklace of Harmonia",
+    "cursed necklace",
+    "Eriphyle",
+    "Cadmus",
+    "Delphi",
+    "Phayllus"
+   ],
+   "video": "7_TWZSA7duk",
+   "studies": [
+    {
+     "stage": "science-of-correspondence",
+     "why": "Harmonia is the child of Mars and Venus, and her jewel is a lesson in planetary balance."
+    }
+   ],
+   "url": "/occult-archives/objects-of-power/necklace-of-harmonia/",
+   "datePublished": "2026-12-17",
+   "dateModified": "2026-12-17"
   },
   {
    "number": 25,
@@ -1761,7 +2670,114 @@
    "tradition": "Hebrew & Biblical",
    "type": "Staff or rod",
    "collection": "lost",
-   "published": false
+   "published": true,
+   "title": "The Rod of Aaron",
+   "subtitle": "The staff that flowered overnight.",
+   "seoTitle": "Rod of Aaron: Where Is the Rod That Budded?",
+   "metaDescription": "Aaron's rod blossomed and bore almonds overnight, then vanished from the record. Follow the clues through Numbers, Hebrews, the Talmud and Josephus.",
+   "excerpt": "Twelve rods went into the tent overnight. In the morning one of them had budded, blossomed and borne ripe almonds.",
+   "image": "aaron-tissot",
+   "period": "Biblical, Exodus period; last placed before the Ark",
+   "lastLocation": "Before the Ark of the Covenant, in the sanctuary",
+   "power": "Miraculous flowering; proof of chosen priesthood",
+   "status": "Unrecovered",
+   "statusLine": "Unrecovered · hidden with the Ark, by tradition",
+   "aliases": [
+    "Aaron's Rod",
+    "Staff of Aaron",
+    "Matteh Aharon"
+   ],
+   "dossier": [
+    [
+     "Known aliases",
+     "Aaron's Rod, Staff of Aaron, Matteh Aharon"
+    ],
+    [
+     "Traditional origin",
+     "Wilderness of Sinai, Exodus period"
+    ],
+    [
+     "Material",
+     "Almond wood, which budded, blossomed and bore almonds"
+    ],
+    [
+     "Original custodian",
+     "Aaron, the first High Priest"
+    ],
+    [
+     "Last legendary custodian",
+     "The Levites of the sanctuary"
+    ],
+    [
+     "Last reported location",
+     "Before the Ark of the Covenant"
+    ],
+    [
+     "Alleged powers",
+     "Miraculous flowering; a sign of divinely chosen priesthood"
+    ],
+    [
+     "Means of acquisition",
+     "Chosen in a test of twelve rods, Numbers 17"
+    ]
+   ],
+   "principles": [
+    "divine authority",
+    "spiritual authority"
+   ],
+   "related": [
+    "staff-of-moses",
+    "golden-menorah-of-jerusalem",
+    "ring-of-solomon"
+   ],
+   "services": [
+    {
+     "label": "Ceremonial Magic",
+     "url": "/services/ceremonial-magic/",
+     "blurb": "The rod and wand as instruments of consecrated authority."
+    },
+    {
+     "label": "Hermetic Tarot Reading",
+     "url": "/services/hermetic-tarot-reading/",
+     "blurb": "Bring your own question to the cards, read through the Western Mystery Tradition."
+    }
+   ],
+   "about": [
+    {
+     "@type": "Thing",
+     "name": "Aaron's rod"
+    },
+    {
+     "@type": "Person",
+     "name": "Aaron"
+    },
+    {
+     "@type": "Thing",
+     "name": "Ark of the Covenant"
+    },
+    {
+     "@type": "Thing",
+     "name": "Tabernacle"
+    }
+   ],
+   "keywords": [
+    "Rod of Aaron",
+    "Aaron's rod",
+    "Ark of the Covenant",
+    "almond rod",
+    "Numbers 17",
+    "Yoma 52b"
+   ],
+   "video": "UpulQEbREgw",
+   "studies": [
+    {
+     "stage": "lost-word",
+     "why": "The rod hidden with the Ark belongs to the same story of concealed sacred things that Royal Arch Masonry recovers."
+    }
+   ],
+   "url": "/occult-archives/objects-of-power/rod-of-aaron/",
+   "datePublished": "2026-12-17",
+   "dateModified": "2026-12-17"
   },
   {
    "number": 30,
@@ -2071,7 +3087,114 @@
    "tradition": "Gem lore",
    "type": "Ring or jewel",
    "collection": "relic",
-   "published": false
+   "published": true,
+   "title": "The Koh-i-Noor Diamond",
+   "subtitle": "The mountain of light, and the curse that follows it.",
+   "seoTitle": "Koh-i-Noor Diamond: Its History, Curse and Hiding Places",
+   "metaDescription": "The Koh-i-Noor passed from Mughal emperors to Nader Shah, Ranjit Singh and Queen Victoria. Follow its trail and the legend of who may wear it.",
+   "excerpt": "This object of power is not lost. It sits in the Tower of London. The trail worth following is how it got there and what it was before.",
+   "image": "kohinoor-armlet",
+   "period": "First securely recorded 17th to 18th century; recut 1852",
+   "lastLocation": "The Crown of Queen Elizabeth The Queen Mother, Tower of London",
+   "power": "Sovereignty for its keeper; misfortune for any man who wears it",
+   "status": "Surviving Artifact",
+   "statusLine": "Located, altered · Tower of London",
+   "aliases": [
+    "Kohinoor",
+    "Koh-i-Nur",
+    "Mountain of Light"
+   ],
+   "dossier": [
+    [
+     "Known aliases",
+     "Koh-i-Noor, Kohinoor, Mountain of Light"
+    ],
+    [
+     "Traditional origin",
+     "The Golconda mines of southern India, by tradition"
+    ],
+    [
+     "Material",
+     "Diamond; 186 carats before 1852, now about 105.6"
+    ],
+    [
+     "Notable possessors",
+     "Mughal emperors, Nader Shah, the Durrani rulers, Ranjit Singh, Queen Victoria"
+    ],
+    [
+     "Last ruler to wear it",
+     "Duleep Singh, as a boy"
+    ],
+    [
+     "Current location",
+     "The Crown of Queen Elizabeth The Queen Mother, Tower of London"
+    ],
+    [
+     "Alleged powers",
+     "Sovereignty over the world; misfortune to its male wearers"
+    ],
+    [
+     "Current claims",
+     "India, Pakistan, Afghanistan and Iran have all asserted claims"
+    ]
+   ],
+   "principles": [
+    "sovereignty",
+    "divine authority"
+   ],
+   "related": [
+    "ring-of-solomon",
+    "necklace-of-harmonia",
+    "cup-of-jamshid"
+   ],
+   "services": [
+    {
+     "label": "Talismans",
+     "url": "/services/talismans-and-amulets/",
+     "blurb": "Stones and gems as carriers of planetary virtue."
+    },
+    {
+     "label": "Hermetic Tarot Reading",
+     "url": "/services/hermetic-tarot-reading/",
+     "blurb": "Bring your own question to the cards, read through the Western Mystery Tradition."
+    }
+   ],
+   "about": [
+    {
+     "@type": "Thing",
+     "name": "Koh-i-Noor"
+    },
+    {
+     "@type": "Person",
+     "name": "Duleep Singh"
+    },
+    {
+     "@type": "Person",
+     "name": "Ranjit Singh"
+    },
+    {
+     "@type": "Person",
+     "name": "Nader Shah"
+    }
+   ],
+   "keywords": [
+    "Koh-i-Noor",
+    "Kohinoor curse",
+    "Mountain of Light",
+    "Duleep Singh",
+    "Crown Jewels",
+    "Golconda"
+   ],
+   "video": "4QxrD15YOlQ",
+   "studies": [
+    {
+     "stage": "hidden-virtues-of-nature",
+     "why": "The lore of gems as carriers of power is the subject of Stage IV."
+    }
+   ],
+   "url": "/occult-archives/objects-of-power/koh-i-noor-diamond/",
+   "datePublished": "2026-12-17",
+   "dateModified": "2026-12-17"
   },
   {
    "number": 46,
@@ -2188,7 +3311,8 @@
      "stage": "hidden-virtues-of-nature",
      "why": "Ancient writers compared the seven lamps with the seven planets."
     }
-   ]
+   ],
+   "video": "z2mct-mI_Y4"
   },
   {
    "number": 49,
@@ -2268,7 +3392,242 @@
     "Arthuret"
    ],
    "ogCard": "gaming-board-of-gwenddoleu-og.jpg",
-   "image": "chessking"
+   "image": "chessking",
+   "video": "xPrTPyemTjY"
+  },
+  {
+   "number": 50,
+   "name": "The Wand of MacGregor Mathers",
+   "slug": "wand-of-macgregor-mathers",
+   "association": "The adept's consecrated instrument of the Golden Dawn",
+   "trailEnds": "Dispersed after Mathers's death, Paris, 1918",
+   "tradition": "Golden Dawn",
+   "type": "Staff or rod",
+   "collection": "lost",
+   "title": "The Wand of MacGregor Mathers",
+   "subtitle": "Every adept made one. His is missing.",
+   "seoTitle": "MacGregor Mathers's Wand: The Golden Dawn's Lost Instrument",
+   "metaDescription": "Every Golden Dawn adept made consecrated wands, and the founder's own are missing. Follow Mathers's instruments through Blythe Road, Crowley and Paris.",
+   "excerpt": "Every adept of the Golden Dawn made a set of magical instruments by hand. The instruments of the man who wrote the instructions are not where you'd expect them to be.",
+   "image": "rosecross",
+   "period": "Circa 1888 to 1918",
+   "lastLocation": "Paris, with Moina Mathers after 1918",
+   "power": "Consecrated authority to direct the elemental and divine forces",
+   "status": "Whereabouts Unknown",
+   "statusLine": "Whereabouts unknown · last in Paris",
+   "aliases": [
+    "Lotus Wand of Mathers",
+    "Mathers's Fire Wand"
+   ],
+   "dossier": [
+    [
+     "Known aliases",
+     "Lotus Wand, Fire Wand, Chief Adept's wand"
+    ],
+    [
+     "Traditional origin",
+     "Hermetic Order of the Golden Dawn, London and Paris"
+    ],
+    [
+     "Maker",
+     "Samuel Liddell MacGregor Mathers, by the Order's own rule"
+    ],
+    [
+     "Material",
+     "Wood, painted and lettered by hand"
+    ],
+    [
+     "Original custodian",
+     "Mathers, chief of the Second Order"
+    ],
+    [
+     "Last known custodian",
+     "Moina Mathers, his widow"
+    ],
+    [
+     "Estimated disappearance",
+     "After 1918"
+    ],
+    [
+     "Last reported location",
+     "Paris"
+    ]
+   ],
+   "principles": [
+    "initiation",
+    "spiritual authority"
+   ],
+   "related": [
+    "cipher-manuscripts",
+    "staff-of-moses",
+    "rod-of-aaron"
+   ],
+   "services": [
+    {
+     "label": "Ceremonial Magic",
+     "url": "/services/ceremonial-magic/",
+     "blurb": "Making and consecrating the working instruments."
+    },
+    {
+     "label": "Tarot Deck Consecration",
+     "url": "/services/tarot-deck-consecration/",
+     "blurb": "Consecration as practiced in the Golden Dawn current."
+    }
+   ],
+   "about": [
+    {
+     "@type": "Person",
+     "name": "Samuel Liddell MacGregor Mathers"
+    },
+    {
+     "@type": "Person",
+     "name": "Moina Mathers"
+    },
+    {
+     "@type": "Thing",
+     "name": "Hermetic Order of the Golden Dawn"
+    },
+    {
+     "@type": "Person",
+     "name": "Aleister Crowley"
+    }
+   ],
+   "keywords": [
+    "MacGregor Mathers",
+    "Golden Dawn wand",
+    "Lotus Wand",
+    "Moina Mathers",
+    "Battle of Blythe Road",
+    "Golden Dawn instruments"
+   ],
+   "video": "EgnI9hHyMPw",
+   "studies": [
+    {
+     "stage": "sacred-art",
+     "why": "The adept's hand-made instruments are the practical heart of the Sacred Art."
+    }
+   ],
+   "published": true,
+   "url": "/occult-archives/objects-of-power/wand-of-macgregor-mathers/",
+   "datePublished": "2026-12-17",
+   "dateModified": "2026-12-17"
+  },
+  {
+   "number": 51,
+   "name": "The Cipher Manuscripts",
+   "slug": "cipher-manuscripts",
+   "association": "The coded rituals that founded the Golden Dawn",
+   "trailEnds": "Survive in private hands and collections",
+   "tradition": "Golden Dawn",
+   "type": "Tablet or book",
+   "collection": "relic",
+   "title": "The Cipher Manuscripts",
+   "subtitle": "Sixty folios in code that started a magical order.",
+   "seoTitle": "The Cipher Manuscripts: The Golden Dawn's Secret Origin",
+   "metaDescription": "Sixty coded folios gave the Golden Dawn its rituals and its German charter. Follow the Cipher Manuscripts through Woodford, Westcott and Sprengel.",
+   "excerpt": "In 1887 a London coroner decoded sixty pages of cipher and found the outline of an entire magical order. Where the pages came from is still argued about.",
+   "image": "cipher-folio13",
+   "period": "Written circa 1870s to 1880s; decoded 1887",
+   "lastLocation": "Surviving in collections; provenance disputed",
+   "power": "Authority to found and confer the grades of an initiatory order",
+   "status": "Surviving Artifact",
+   "statusLine": "Survives · origin disputed",
+   "aliases": [
+    "Cypher Manuscripts",
+    "Golden Dawn cipher"
+   ],
+   "dossier": [
+    [
+     "Known aliases",
+     "Cipher Manuscripts, Cypher MSS"
+    ],
+    [
+     "Traditional origin",
+     "England, circa 1870s to 1880s"
+    ],
+    [
+     "Material",
+     "About sixty folios in a substitution cipher"
+    ],
+    [
+     "Cipher",
+     "From Trithemius's Polygraphia, 1518"
+    ],
+    [
+     "Reputed sources",
+     "A. F. A. Woodford; Kenneth Mackenzie; Fred Hockley"
+    ],
+    [
+     "Decoded by",
+     "William Wynn Westcott, 1887"
+    ],
+    [
+     "Content",
+     "Outlines of the Golden Dawn grade rituals"
+    ],
+    [
+     "Questioned element",
+     "The address of 'Fräulein Sprengel' in Germany"
+    ]
+   ],
+   "principles": [
+    "initiation",
+    "discernment"
+   ],
+   "related": [
+    "wand-of-macgregor-mathers",
+    "emerald-tablet",
+    "ring-of-solomon"
+   ],
+   "services": [
+    {
+     "label": "Hermetic Tarot Reading",
+     "url": "/services/hermetic-tarot-reading/",
+     "blurb": "Bring your own question to the cards, read through the Western Mystery Tradition."
+    },
+    {
+     "label": "Ceremonial Magic",
+     "url": "/services/ceremonial-magic/",
+     "blurb": "Initiatory ritual as a living practice."
+    }
+   ],
+   "about": [
+    {
+     "@type": "Thing",
+     "name": "Cipher Manuscripts"
+    },
+    {
+     "@type": "Person",
+     "name": "William Wynn Westcott"
+    },
+    {
+     "@type": "Person",
+     "name": "Anna Sprengel"
+    },
+    {
+     "@type": "Thing",
+     "name": "Hermetic Order of the Golden Dawn"
+    }
+   ],
+   "keywords": [
+    "Cipher Manuscripts",
+    "Golden Dawn origins",
+    "Anna Sprengel",
+    "Westcott",
+    "Trithemius cipher",
+    "Golden Dawn history"
+   ],
+   "video": "wMtWjgZMOsg",
+   "studies": [
+    {
+     "stage": "language-of-the-mysteries",
+     "why": "A ritual hidden in cipher is the language of the mysteries in its most literal form."
+    }
+   ],
+   "published": true,
+   "url": "/occult-archives/objects-of-power/cipher-manuscripts/",
+   "datePublished": "2026-12-17",
+   "dateModified": "2026-12-17"
   }
  ]
 }

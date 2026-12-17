@@ -432,11 +432,32 @@ STUDY_STAGES = {
     "sacred-art": ("VII", "The Sacred Art"), "language-of-the-mysteries": ("VIII", "The Language of the Mysteries"), "lost-word": ("IX", "The Lost Word"),
 }
 VIDEO_TITLES = {
-    "wMtWjgZMOsg": ("When Freemasonry Speaks of Lineage, What Does That Really Mean?", "/lectures/freemasonry-and-lineage/"),
-    "wx08eQEeRs4": ("The Lost Word: The Holy Grail, the Philosopher's Stone, and the Secret of Freemasonry", "/lectures/the-lost-word/"),
-    "WxWFyuKFz6Y": ("How Tarot Really Works: Psychic Ability, Intuition, Synchronicity, or Something More", "/lectures/how-tarot-really-works/"),
-    "c7vw_cleUo0": ("What Is Freemasonry? The Flame of the Craft in the Dawn of the Age of Aquarius", "/lectures/what-is-freemasonry/"),
-    "EgnI9hHyMPw": ("How I Read Tarot Using the Western Esoteric Tradition's Correspondences", "/lectures/how-i-read-tarot-correspondences/"),
+    'jDZAgW9Yuqw': ('A Real Tarot Reading on Power, Choice & Consequences', "/lectures/a-real-tarot-reading-power-choice-consequences/"),
+    'uAOsVjfOX8c': ('Q&A: Atheism, Tarot, and Occultism: Why I Believe, and How My Path Began', "/lectures/atheism-tarot-and-occultism/"),
+    'AgEX4Ln_iVs': ("Community Question: What's My Biggest Disappointment with Modern Freemasonry?", "/lectures/disappointment-with-modern-freemasonry/"),
+    'wMtWjgZMOsg': ('When Freemasonry Speaks of Lineage, What Does That Really Mean?', "/lectures/freemasonry-and-lineage/"),
+    'EgnI9hHyMPw': ("How I Read Tarot Using the Western Esoteric Tradition's Correspondences", "/lectures/how-i-read-tarot-correspondences/"),
+    'WxWFyuKFz6Y': ('How Tarot Really Works: Psychic Ability, Intuition, Synchronicity, or Something More', "/lectures/how-tarot-really-works/"),
+    'DI_A0rkMacc': ('How to Read the King of Swords', "/lectures/king-of-swords-meaning/"),
+    '9xm_qkl-WG4': ('My Daily Rituals: Prayer, Tarot, Meditation and Protection', "/lectures/my-daily-rituals/"),
+    '-XgTB-HFvpI': ('The 9 of Swords: The Card Nobody Wants to Face', "/lectures/nine-of-swords-meaning/"),
+    '1KQQdqt8NoE': ('The Page of Swords: Truth, Becoming, and the First Wielded Sword', "/lectures/page-of-swords-meaning/"),
+    '4QxrD15YOlQ': ('The Devil Tarot Card: Lies, Addiction, and the Stories We Tell Ourselves', "/lectures/the-devil-tarot-card-meaning/"),
+    'SGjWCgfCnp8': ("How to Read the 5's of Hermetic Tarot", "/lectures/the-fives-of-tarot/"),
+    'XKhEjEnAzW0': ('The 4s of Tarot: Stability, Manifestation, and the Logos', "/lectures/the-fours-of-tarot/"),
+    'JzsEZMgXFKY': ('The Hermit: Tarot Card Meaning', "/lectures/the-hermit-tarot-card-meaning/"),
+    'rXeUH17JQwU': ('The Lodge Is a Mirror: What If Freemasonry Teaches Us to Read Creation?', "/lectures/the-lodge-is-a-mirror/"),
+    'wx08eQEeRs4': ("The Lost Word: The Holy Grail, the Philosopher's Stone, and the Secret of Freemasonry", "/lectures/the-lost-word/"),
+    '7_TWZSA7duk': ('The Lovers: Connection, Ordained Destiny, and the Gemini Current', "/lectures/the-lovers-tarot-card-meaning/"),
+    'ntIvj3-wu4w': ('The 9s of Tarot: The Solution Each Element Finds Before Completion', "/lectures/the-nines-of-tarot/"),
+    'S9pikBguagw': ('The Pillars and the Lost Word of Master Mason', "/lectures/the-pillars-and-the-lost-word/"),
+    'z2mct-mI_Y4': ('The 7s of Tarot: The Natural Expression of Each Suit', "/lectures/the-sevens-of-tarot/"),
+    'UpulQEbREgw': ('The Treasure of Modern Freemasonry', "/lectures/the-treasure-of-modern-freemasonry/"),
+    'xPrTPyemTjY': ('The 2s of Tarot: Polarity, Decision, and the First Division in Reality', "/lectures/the-twos-of-tarot/"),
+    'qx1vicGD82Y': ('The Three Point Tarot Spread: A 6-Card Spread for Deep Problem Solving', "/lectures/three-point-tarot-spread/"),
+    'c7vw_cleUo0': ('What Is Freemasonry? The Flame of the Craft in the Dawn of the Age of Aquarius', "/lectures/what-is-freemasonry/"),
+    'ruOCRmzbHgQ': ('Which Tarot Deck Should I Read With? The Minor Arcana', "/lectures/which-tarot-deck-minor-arcana/"),
+    '_N68vsC6f-g': ('York Rite vs Scottish Rite: The Deeper Masonic Difference', "/lectures/york-rite-vs-scottish-rite/"),
 }
 
 
@@ -743,6 +764,23 @@ def build_landing(chron, arts, imgs):
       <a href="/new-jersey/"><span class="ga-mono">Hidden New Jersey</span><strong>Folklore of the Garden State</strong><span class="ga-desc">Ghost stories, local legends and the history beneath them, town by town.</span></a>
       <a href="/lectures/what-is-freemasonry/"><span class="ga-mono">Lecture</span><strong>What Is Freemasonry?</strong><span class="ga-desc">The Craft as a system of symbolic instruction.</span></a>
       <a href="/lectures/the-lost-word/"><span class="ga-mono">Lecture</span><strong>The Lost Word</strong><span class="ga-desc">On the recovery of that which was lost.</span></a>
+    </div>
+  </div>
+</section>
+
+<section class="ga-section ga-section--band" aria-labelledby="complete-index">
+  <div class="container">
+    <div class="ga-section-head"><p class="ga-kicker">Everything in the Archives</p><h2 id="complete-index">The complete index</h2></div>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:2rem">
+      <div><p class="ga-mono" style="margin-bottom:.8rem">Chronicles of the Occult</p><ul style="list-style:none;padding:0;margin:0;line-height:1.9">
+        {"".join(f'<li><a href="{c["url"]}">{e(c["title"])}</a></li>' for c in chron)}
+      </ul></div>
+      <div><p class="ga-mono" style="margin-bottom:.8rem">Objects of Power</p><ul style="list-style:none;padding:0;margin:0;line-height:1.9">
+        {"".join(f'<li><a href="{a["url"]}">{e(a["title"])}</a></li>' for a in sorted(pub_arts, key=lambda a: a["number"]))}
+      </ul></div>
+      <div><p class="ga-mono" style="margin-bottom:.8rem">Elsewhere in the Library</p><ul style="list-style:none;padding:0;margin:0;line-height:1.9">
+        <li><a href="/lectures/">All recorded lectures</a></li><li><a href="/new-jersey/">Hidden New Jersey</a></li><li><a href="/silver-temple/">The Silver Temple</a></li><li><a href="/solitary-study/">The Solitary Study</a></li>
+      </ul></div>
     </div>
   </div>
 </section>
