@@ -1,0 +1,299 @@
+/* ============================================
+   GRECO ARCANA: LEARN TAROT SPREADS (v1)
+   /tarot-spreads/ and /newsletter/. Loaded after main.css and nav-v2.css.
+   --cloth is the panel color inside the spread drawings themselves, so each
+   drawing sits on one continuous reading cloth. The drawings are never recolored.
+   Netlify caches /assets/css/* for a year: save changes as spreads-v3.css.
+   ============================================ */
+:root { --cloth: #142a32; --card: #fbf7ec; --card-gold: #ecc78b; --line: rgba(201,169,110,0.24); }
+#main a:focus-visible, #main button:focus-visible, #main input:focus-visible, #main .ts-table:focus-visible { outline: 2px solid var(--gold-bright); outline-offset: 3px; }
+
+#main { font-variant-numeric: lining-nums; }
+
+/* section tabs */
+.ts-subnav { position: sticky; top: 72px; z-index: 40; margin-top: 76px; background: #050709; border-bottom: 1px solid var(--line); }
+.ts-subnav ul { list-style: none; display: flex; gap: 1.9rem; overflow-x: auto; scrollbar-width: none; }
+.ts-subnav ul::-webkit-scrollbar { display: none; }
+.ts-subnav a { display: block; padding: 0.8rem 0 0.7rem; font-size: 1.05rem; white-space: nowrap; color: var(--vellum-aged); border-bottom: 2px solid transparent; }
+.ts-subnav a:hover { color: var(--gold-bright); }
+.ts-subnav a[aria-current] { color: var(--vellum); border-color: var(--gold); }
+.ga-crumbs { font-size: 1rem; color: var(--vellum-aged); margin-bottom: 1.8rem; }
+.ga-crumbs ol { list-style: none; display: flex; flex-wrap: wrap; }
+.ga-crumbs li + li::before { content: "/"; margin: 0 0.6rem; color: var(--gold-deep); }
+.ga-crumbs a:hover { color: var(--gold-bright); }
+.ga-crumbs [aria-current] { color: var(--gold); }
+
+/* the reading cloth */
+.ts-cloth { display: grid; place-items: center; background: var(--cloth); border: 1px solid var(--line); overflow: hidden; }
+.ts-cloth img { width: 100%; height: 100%; object-fit: contain; }
+
+/* hub: a short heading, the three decks, then the spreads, all within the first screen */
+.ts-hero { padding: 1.7rem 0 1.5rem; background: var(--ink-deep); }
+.ts-hero > .container { display: flex; align-items: center; justify-content: space-between; gap: 2rem; }
+.ts-hero h1, .ts-spread h1 { font-family: var(--serif-display); font-weight: 500; font-size: clamp(2.1rem, 4.6vw, 3.5rem); line-height: 1.1; letter-spacing: 0.01em; color: var(--vellum); text-wrap: balance; }
+.ts-hero h1 { font-size: clamp(1.9rem, 3.6vw, 2.8rem); }
+.ts-lead { margin-top: 0.4rem; font-size: 1.3rem; line-height: 1.45; color: var(--vellum-aged); }
+.ts-begin { flex: none; display: flex; align-items: center; gap: 1rem; font-size: 1.15rem; color: var(--vellum-aged); }
+.ts-text a:not(.ts-btn, .ts-decks a), .ts-figure a, .ts-after a { color: var(--gold-bright); border-bottom: 1px solid rgba(201,169,110,0.45); }
+.ts-text a:not(.ts-btn, .ts-decks a):hover, .ts-figure a:hover, .ts-after a:hover { color: var(--vellum); }
+.ts-body { padding: 0 0 5rem; background: linear-gradient(var(--ink-deep) 130px, var(--ink) 130px); }
+
+.ts-decks { list-style: none; display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 1rem; }
+.ts-decks a { display: grid; grid-template-columns: 92px 1fr; gap: 1.1rem; align-items: center; height: 100%; padding: 0.7rem; background: var(--ink); border: 1px solid var(--line); }
+.ts-decks .ts-cloth { position: relative; height: 92px; border: 0; }
+.ts-decks .ts-cloth img { position: absolute; inset: 0; }
+.ts-decks strong { display: block; font-family: var(--serif-display); font-weight: 500; font-size: 1.2rem; line-height: 1.25; color: var(--vellum); }
+.ts-decks strong + span { display: block; margin-top: 0.15rem; font-size: 1.05rem; line-height: 1.3; color: var(--vellum-aged); }
+.ts-decks a:hover { border-color: var(--gold); }
+.ts-decks a[aria-current] { background: var(--card-gold); border-color: var(--card-gold); }
+.ts-decks a[aria-current] strong, .ts-decks a[aria-current] strong + span { color: #14191c; }
+.ts-size { margin-top: 2.2rem; padding-bottom: 0.4rem; border-bottom: 1px solid var(--line); font-family: var(--serif-body); font-weight: 600; font-size: 1.35rem; line-height: 1.3; color: var(--card-gold); }
+.ts-size + .ts-grid { margin-top: 1.1rem; }
+.ts-group-lead + .ts-size { margin-top: 1.1rem; }
+.ts-group[hidden] { display: none; }
+.ts-card a:hover h3, .ts-card a:hover h4 { color: var(--gold-bright); }
+
+.ts-group { padding: 0; margin-top: 3.4rem; scroll-margin-top: 140px; }
+.ts-group h2, .ts-more h2 { font-family: var(--serif-display); font-weight: 500; font-size: clamp(1.4rem, 2.6vw, 1.9rem); line-height: 1.25; color: var(--vellum); }
+.ts-group-lead { margin-top: 0.3rem; font-size: 1.15rem; line-height: 1.45; color: var(--vellum); }
+.ts-grid { list-style: none; display: grid; grid-template-columns: repeat(5, minmax(0,1fr)); gap: 2.2rem 1.4rem; margin-top: 1.6rem; }
+.ts-card a { display: block; }
+/* absolute positioning keeps the whole drawing inside its square, whatever its proportions */
+.ts-card .ts-cloth { position: relative; aspect-ratio: 1; }
+.ts-card .ts-cloth img { position: absolute; inset: 0; }
+.ts-card a:hover .ts-cloth { border-color: var(--gold); }
+.ts-card h3, .ts-card h4 { margin-top: 0.85rem; font-family: var(--serif-display); font-weight: 500; font-size: 1.08rem; line-height: 1.3; color: var(--vellum); }
+.ts-card p { font-size: 1.08rem; line-height: 1.4; color: var(--vellum-aged); }
+.ts-card .ts-n { color: var(--gold); margin: 0.1rem 0 0.25rem; }
+.ts-decks + .ts-group, nav + .ts-group, [data-deck-group] { margin-top: 1.9rem; }
+.ts-grid--ones { grid-template-columns: repeat(6, minmax(0,1fr)); gap: 1.6rem 1.2rem; }
+.ts-grid--ones .ts-cloth img { padding: 7% 0; }
+.ts-refs { list-style: none; display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 0 2.5rem; margin-top: 1rem; }
+.ts-refs li { padding: 1rem 0; border-top: 1px solid var(--line); }
+.ts-refs a { font-size: 1.25rem; color: var(--gold-bright); }
+.ts-refs a:hover { color: var(--vellum); }
+.ts-refs span { display: block; color: var(--vellum-aged); line-height: 1.4; }
+
+/* one spread */
+.ts-spread { padding: 2.4rem 0 5rem; background: var(--ink); }
+.ts-layout { display: grid; grid-template-columns: minmax(0, 460px) minmax(0, 1fr); grid-template-rows: auto 1fr; gap: 1.5rem 2.8rem; }
+.ts-layout header { grid-column: 2; }
+.ts-layout .ts-figure { grid-column: 1; grid-row: 1 / 3; position: sticky; top: 150px; align-self: start; }
+.ts-layout .ts-text { grid-column: 2; }
+.ts-figure .ts-cloth { padding: 0.6rem; }
+.ts-figure img { max-height: calc(100vh - 250px); min-height: 260px; }
+.ts-figure figcaption { margin-top: 0.8rem; font-size: 1.05rem; color: var(--vellum-aged); }
+.ts-question { margin-top: 0.9rem; font-family: var(--serif-italic); font-style: italic; font-size: 1.35rem; line-height: 1.45; color: var(--vellum); max-width: 40em; }
+.ts-text p { font-size: 1.2rem; line-height: 1.6; color: var(--vellum-aged); max-width: 40em; }
+.ts-text p + p { margin-top: 0.7rem; }
+.ts-text section { padding: 0; margin-top: 2.2rem; scroll-margin-top: 140px; }
+.ts-text h2 { font-family: var(--serif-display); font-weight: 500; font-size: 1.35rem; line-height: 1.3; color: var(--vellum); margin-bottom: 0.7rem; }
+.ts-text h3 { font-family: var(--serif-body); font-weight: 600; font-size: 1.25rem; line-height: 1.35; color: var(--vellum); }
+.ts-facts { display: flex; flex-wrap: wrap; gap: 0.8rem 2.6rem; padding: 0.9rem 0; border-block: 1px solid var(--line); }
+.ts-facts dt { color: var(--gold); font-size: 1rem; line-height: 1.3; }
+.ts-facts dd { font-size: 1.15rem; line-height: 1.4; color: var(--vellum); }
+.ts-piles { list-style: none; counter-reset: p; margin: 0.6rem 0; }
+.ts-piles li { counter-increment: p; font-size: 1.2rem; color: var(--vellum); }
+.ts-piles li::before { content: "Pile " counter(p); display: inline-block; min-width: 4.2rem; color: var(--gold); }
+.ts-text .ts-aside, .ts-text .ts-src { font-size: 1.05rem; }
+.ts-positions { list-style: none; }
+.ts-positions li { display: grid; grid-template-columns: 40px 1fr; gap: 1.1rem; padding: 0.85rem 0; border-top: 1px solid var(--line); }
+/* the number disc printed on the cards, on card stock */
+.ts-disc { display: grid; place-items: center; width: 40px; height: 40px; border-radius: 50%; background: var(--card); color: var(--cloth); font: 700 1.05rem/1 "DejaVu Sans", Verdana, sans-serif; }
+.ts-positions p { line-height: 1.45; }
+.ts-positions p + p { margin-top: 0.1rem; }
+.ts-positions .ts-solo { color: var(--vellum); font-size: 1.25rem; padding-top: 0.35rem; }
+.ts-text .ts-note { margin-top: 1.6rem; font-family: var(--serif-italic); font-style: italic; font-size: 1.08rem; scroll-margin-top: 140px; }
+.ts-pager { display: flex; justify-content: space-between; gap: 2rem; margin-top: 3.5rem; padding: 1.3rem 0; border-block: 1px solid var(--line); }
+.ts-pager a { font-family: var(--serif-display); font-size: 1.1rem; color: var(--vellum); }
+.ts-pager a:hover { color: var(--gold-bright); }
+.ts-pager a[rel=next] { text-align: right; }
+.ts-pager a span { display: block; font-family: var(--serif-body); font-size: 1rem; color: var(--gold); }
+.ts-more { padding: 0; margin-top: 3rem; }
+@media (min-width: 1081px) { .ts-more .ts-grid { grid-template-columns: repeat(4, minmax(0,1fr)); } }
+
+/* manual offer */
+.ts-manual { display: flex; align-items: center; justify-content: space-between; gap: 2rem; margin-top: 4rem; padding: 1.8rem 2rem; background: var(--cloth); border: 1px solid var(--line); }
+.ts-manual h2 { font-family: var(--serif-display); font-weight: 500; font-size: 1.35rem; line-height: 1.3; }
+.ts-manual p { margin-top: 0.3rem; font-size: 1.12rem; color: var(--vellum-aged); }
+.ts-btn { flex: none; display: inline-block; font: 600 1.12rem/1.2 var(--serif-body); padding: 0.9rem 1.5rem; background: var(--card-gold); color: #14191c; border: 1px solid var(--card-gold); cursor: pointer; }
+.ts-btn:hover { background: var(--card); border-color: var(--card); }
+
+/* guides */
+.ts-ref .ts-text { margin-top: 1.8rem; }
+.ts-dailies { list-style: none; display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 0 2.4rem; }
+.ts-ref .ts-text:has(.ts-dailies) { max-width: none; }
+.ts-dailies li { scroll-margin-top: 150px; display: grid; grid-template-columns: 58px 1fr; gap: 1.1rem; padding: 1.1rem 0.8rem; border-top: 1px solid var(--line); }
+.ts-dailies li.is-picked, .ts-dailies li:target { background: var(--cloth); box-shadow: inset 3px 0 0 var(--card-gold); }
+.ts-tile { width: 58px; height: auto; }
+.ts-dailies h2 { font-size: 1.15rem; margin-bottom: 0.2rem; }
+.ts-dailies p { line-height: 1.4; }
+.ts-pick { margin-bottom: 1.6rem; }
+.ts-pick[hidden] { display: none; }
+.ts-steps { list-style: none; counter-reset: s; }
+.ts-steps > li { counter-increment: s; position: relative; padding-left: 3.4rem; margin-bottom: 2.2rem; scroll-margin-top: 140px; }
+.ts-steps > li::before { content: counter(s); position: absolute; left: 0; top: -0.15rem; font-family: var(--serif-display); font-size: 1.9rem; line-height: 1.2; color: var(--gold); }
+.ts-letters { list-style: none; display: grid; grid-template-columns: repeat(9, minmax(0,1fr)); gap: 0.45rem; margin: 1.2rem 0; }
+.ts-letters li { background: var(--cloth); border: 1px solid var(--line); text-align: center; padding: 0.5rem 0.1rem; }
+.ts-letters b { display: block; font-size: 1.2rem; color: var(--card-gold); }
+.ts-letters span { color: var(--card); font-size: 1.05rem; }
+.ts-defs > div { display: grid; grid-template-columns: 8rem 1fr; gap: 1rem; padding: 0.45rem 0; font-size: 1.18rem; line-height: 1.45; }
+.ts-defs dt { color: var(--gold-bright); }
+.ts-defs dd { color: var(--vellum-aged); }
+.ts-defs + p { margin-top: 0.7rem; }
+.ts-calc { margin-top: 2.6rem; padding: 1.8rem 2rem; background: var(--cloth); border: 1px solid var(--line); }
+.ts-calc[hidden], [data-y][hidden] { display: none; }
+.ts-calc label { display: block; margin: 1.1rem 0 0.35rem; font-size: 1.12rem; }
+.ts-calc input, .ga-su-form input[type=email] { width: 100%; max-width: 420px; font: inherit; font-size: 1.15rem; padding: 0.7rem 0.9rem; color: #14191c; background: var(--card); border: 1px solid var(--card); border-radius: 0; }
+.ts-ys { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 0.5rem 0; }
+[data-y] p { margin-top: 1rem; font-size: 1.08rem; }
+.ts-results { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; margin-top: 1.5rem; padding-top: 1.2rem; border-top: 1px solid var(--line); }
+.ts-results dt { color: var(--vellum-aged); }
+.ts-results dd { font-family: var(--serif-display); font-size: 2rem; line-height: 1.2; color: var(--card-gold); min-height: 1.2em; }
+.ts-results small { display: block; font: 1rem/1.4 var(--serif-body); color: var(--vellum-aged); }
+.ts-place { list-style: none; }
+.ts-place li { display: grid; grid-template-columns: 220px 1fr; gap: 2rem; align-items: center; padding: 1.2rem 0; border-top: 1px solid var(--line); }
+.ts-place img { width: 100%; height: auto; }
+.ts-table { overflow-x: auto; margin: 1.2rem 0; border: 1px solid var(--line); }
+.ts-table table { width: 100%; min-width: 640px; border-collapse: collapse; font-size: 1.1rem; line-height: 1.35; }
+.ts-table th, .ts-table td { text-align: left; padding: 0.65rem 0.9rem; font-weight: 400; color: var(--vellum-aged); }
+.ts-table thead th { background: var(--cloth); color: var(--card-gold); }
+.ts-table tbody tr + tr > * { border-top: 1px solid rgba(201,169,110,0.14); }
+.ts-table tbody th { color: var(--vellum); font-weight: 600; }
+.el-wands { background: rgba(196,92,58,0.17); } .el-cups { background: rgba(74,146,150,0.17); } .el-swords { background: rgba(214,190,130,0.11); } .el-pentacles { background: rgba(98,148,98,0.17); }
+.ts-days { display: flex; flex-wrap: wrap; gap: 0.4rem 2.2rem; margin: 0.9rem 0 0 1.4rem; font-size: 1.18rem; }
+.ts-days li { margin-right: 0.6rem; } .ts-days li::marker { color: var(--gold-bright); }
+
+/* The reading sheet: everything meant to be studied sits on the same vellum card as the Artifact
+   Dossiers. The color names below are re-pointed to ink for the sheet, so every rule above follows. */
+.ts-text, .ts-paper {
+  --vellum: #1c1813; --vellum-aged: #2a241b; --gold: #6b5328; --gold-bright: #6b4a14; --line: rgba(139,111,61,0.42);
+  padding: 2.5rem 2.7rem; background: #ede4d0; color: #1c1813; font-weight: 500;
+  border: 1px solid #8b6f3d; outline: 1px solid rgba(139,111,61,0.5); outline-offset: -7px;
+  box-shadow: 0 30px 60px -30px rgba(0,0,0,0.9);
+}
+.ts-text > section:first-child, .ts-text > ul:first-child, .ts-text > ol:first-child { margin-top: 0; }
+.ts-text h2 { font-weight: 600; }
+.ts-text > section > h2 { padding-bottom: 0.45rem; border-bottom: 2px solid #2a241b; }
+.ts-text .ts-facts { padding-top: 0; border-top: 0; border-bottom: 2px solid #2a241b; }
+.ts-text .ts-positions li:first-child { border-top: 0; }
+.ts-text a:not(.ts-btn, .ts-decks a), .ts-paper a { border-bottom-color: #a88a4e; }
+.ts-text .ts-disc { background: var(--cloth); color: var(--card); }
+#main .ts-text a:focus-visible, #main .ts-text button:focus-visible, #main .ts-paper a:focus-visible { outline-color: #6b4a14; }
+/* dark panels that sit on the sheet keep their light lettering */
+.ts-text .ts-calc, .ts-text .ts-decks, .ts-text .ts-cloth { --vellum: #ede4d0; --vellum-aged: #d8cbac; --gold: #c9a96e; --gold-bright: #e8c987; --line: rgba(201,169,110,0.24); color: #ede4d0; }
+.ts-text .ts-calc > h2 { padding: 0; border: 0; }
+.ts-text .el-wands { background: rgba(196,92,58,0.16); } .ts-text .el-cups { background: rgba(74,146,150,0.18); } .ts-text .el-swords { background: rgba(190,160,80,0.14); } .ts-text .el-pentacles { background: rgba(98,148,98,0.2); }
+.ts-dailies li.is-picked, .ts-dailies li:target { background: #e2d4b2; box-shadow: inset 4px 0 0 #8b6f3d; }
+.ts-dailies .ts-tile { padding: 5px; background: var(--cloth); }
+.ts-paper { margin-top: 1.2rem; }
+.ts-paper .ts-refs { margin-top: 0; }
+.ts-paper .ts-refs li:nth-child(-n+2) { border-top: 0; padding-top: 0.2rem; }
+.ts-paper .ts-refs a { border: 0; font-weight: 600; }
+@media (max-width: 820px) { .ts-text, .ts-paper { padding: 1.7rem 1.35rem; } .ts-paper .ts-refs li:nth-child(2) { border-top: 1px solid var(--line); padding-top: 1rem; } }
+/* captions under the pictures stay on the dark page, in the lighter of the two creams */
+.ts-card p { color: var(--vellum); }
+.ts-card .ts-n { color: var(--gold-bright); }
+
+/* tutorial */
+.ts-tut { padding-top: 1.8rem; }
+.ts-prog { display: flex; align-items: center; gap: 1.6rem; padding-bottom: 1.1rem; border-bottom: 1px solid var(--line); font-size: 1.1rem; color: var(--vellum-aged); }
+.ts-prog ol { list-style: none; display: flex; gap: 0.4rem; flex: 1; }
+.ts-prog li { flex: 1; max-width: 46px; }
+.ts-prog li a { display: block; padding: 10px 0; }
+.ts-prog li a::before { content: ""; display: block; height: 4px; background: rgba(201,169,110,0.25); }
+.ts-prog li.done a::before { background: var(--gold); }
+.ts-prog li a[aria-current]::before { background: var(--card-gold); height: 8px; margin: -2px 0; }
+.ts-prog > a { color: var(--gold-bright); border-bottom: 1px solid rgba(201,169,110,0.45); }
+.ts-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.ts-tut-grid { display: grid; grid-template-columns: minmax(0,440px) minmax(0,1fr); gap: 2.4rem; align-items: start; margin-top: 1.8rem; }
+.ts-tut-wide { grid-template-columns: minmax(0,1fr); }
+.ts-tut-fig .ts-cloth { padding: 0.8rem; }
+.ts-tut-fig img { max-height: 420px; }
+.ts-one { aspect-ratio: 1; }
+.ts-tut h1 { font-size: clamp(1.9rem, 3.8vw, 2.9rem); margin-bottom: 1.1rem; }
+.ts-tut .ts-text > * + * { margin-top: 1.1rem; }
+.ts-tut .ts-text > h1 + * { margin-top: 0; }
+.ts-do { counter-reset: d; list-style: none; }
+.ts-do li { counter-increment: d; position: relative; padding: 0.35rem 0 0.35rem 2.4rem; font-size: 1.2rem; line-height: 1.5; color: var(--vellum); max-width: 40em; }
+.ts-do li::before { content: counter(d); position: absolute; left: 0; font-family: var(--serif-display); font-size: 1.3rem; line-height: 1.4; color: var(--gold); }
+.ts-kinds { list-style: none; display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 1.6rem; }
+.ts-kinds .ts-cloth { position: relative; aspect-ratio: 1.25; }
+.ts-kinds .ts-cloth img { position: absolute; inset: 0; }
+.ts-kinds h2 { margin: 0.9rem 0 0.3rem; }
+.ts-place--two { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 0 2.6rem; }
+.ts-place--two li { grid-template-columns: 170px 1fr; gap: 1.4rem; }
+.ts-text .ts-branch { padding: 1.1rem 1.3rem; background: #e2d4b2; border: 1px solid var(--line); max-width: none; }
+.ts-branch strong { color: var(--vellum); }
+.ts-count5 { display: flex; gap: 0.6rem; align-items: center; padding: 2.4rem 1.2rem; background: var(--cloth); border: 1px solid var(--line); }
+.ts-count5 span, .ts-count5 img { flex: 1; min-width: 0; aspect-ratio: 75/118; }
+.ts-count5 span { border: 1px solid var(--gold-deep); border-radius: 5px; background: repeating-linear-gradient(45deg, #0d1d23 0 5px, #1c3a44 5px 6px); }
+.ts-count5 img { flex: 1.5; height: auto; }
+.ts-tut .ts-calc { margin-top: 1.4rem; max-width: 860px; }
+.ts-tut-nav { display: flex; align-items: center; justify-content: space-between; gap: 1.5rem; margin-top: 2.6rem; padding-top: 1.4rem; border-top: 1px solid var(--line); }
+.ts-back { font-size: 1.2rem; padding: 0.7rem 0; color: var(--gold-bright); }
+.ts-back:hover { color: var(--vellum); }
+
+/* newsletter page */
+.ts-news { padding-top: 8.5rem; }
+.ts-news-grid { display: grid; grid-template-columns: minmax(0,1fr) 380px; gap: 4.5rem; align-items: start; }
+.ts-news h2 { font-family: var(--serif-display); font-weight: 500; font-size: 1.3rem; margin: 2.6rem 0 0.5rem; }
+.ts-news p { font-size: 1.2rem; line-height: 1.6; color: var(--vellum-aged); max-width: 38em; }
+.ts-news .ts-question { color: var(--vellum); }
+.ts-news .ts-btn { margin-top: 2rem; color: #14191c; } .ts-after { margin-top: 1rem; }
+.ga-su-form { margin-top: 2rem; }
+.ga-su-form label { display: block; font-size: 1.12rem; margin-bottom: 0.35rem; }
+.ga-su-row { display: flex; gap: 0.6rem; max-width: 560px; }
+.ga-su-row button { flex: none; font: 600 1.12rem/1.2 var(--serif-body); padding: 0.8rem 1.3rem; background: var(--card-gold); color: #14191c; border: 0; cursor: pointer; }
+.ga-su-row button:hover { background: var(--card); }
+.ts-cover { width: 100%; height: auto; box-shadow: 0 30px 60px -20px #000; }
+
+@media (max-width: 1080px) { .ts-grid { grid-template-columns: repeat(3, minmax(0,1fr)); } .ts-layout { grid-template-columns: minmax(0, 380px) minmax(0, 1fr); gap: 1.6rem 2.6rem; } }
+@media (max-width: 960px) { .ts-subnav { top: 60px; margin-top: 62px; } .ts-facts { gap: 0.8rem 1.8rem; } }
+@media (max-width: 820px) {
+  .ts-layout { display: block; }
+  .ts-layout .ts-figure { position: static; margin: 1.5rem 0 1.6rem; }
+  .ts-figure img { max-height: 70vh; }
+  .ts-news-grid, .ts-tut-grid { grid-template-columns: minmax(0,1fr); gap: 1.8rem; }
+  .ts-hero > .container { flex-direction: column; align-items: flex-start; gap: 0.9rem; }
+  .ts-hero { padding: 1.1rem 0 1.1rem; }
+  .ts-decks { grid-template-columns: 1fr; gap: 0.6rem; }
+  .ts-decks a { grid-template-columns: 64px 1fr; padding: 0.5rem; }
+  .ts-decks .ts-cloth { height: 64px; }
+  .ts-grid--ones { grid-template-columns: repeat(3, minmax(0,1fr)); }
+  .ts-kinds, .ts-place--two { grid-template-columns: 1fr; }
+  .ts-kinds li { display: grid; grid-template-columns: 110px 1fr; gap: 1.1rem; align-items: center; }
+  .ts-kinds .ts-cloth { aspect-ratio: 1; }
+  .ts-kinds h2 { margin-top: 0; }
+  .ts-place--two li { grid-template-columns: 120px 1fr; gap: 1rem; }
+  .ts-prog { flex-wrap: wrap; gap: 0.3rem 1rem; }
+  .ts-prog ol { order: 3; flex: 1 0 100%; }
+  .ts-prog li { max-width: none; }
+  .ts-prog > a { margin-left: auto; }
+  .ts-tut-fig .ts-cloth img { max-height: 280px; }
+  .ts-cover { max-width: 300px; }
+  .ts-refs, .ts-dailies { grid-template-columns: 1fr; }
+  .ts-manual { flex-direction: column; align-items: flex-start; padding: 1.4rem; }
+}
+@media (max-width: 600px) {
+  .ts-subnav .container, .ts-hero .container, .ts-body .container, .ts-spread .container { padding: 0 1.25rem; }
+  .ts-grid:not(.ts-grid--ones) { grid-template-columns: repeat(2, minmax(0,1fr)); gap: 1.7rem 1rem; }
+  .ts-grid--ones { grid-template-columns: repeat(2, minmax(0,1fr)); }
+  .ts-tut-nav .ts-btn { padding: 0.85rem 1rem; }
+  .ts-card h3, .ts-card h4 { font-size: 1rem; }
+  .ts-spread { padding-top: 1.5rem; } .ts-news { padding-top: 6.5rem; }
+  .ga-crumbs { margin-bottom: 1.1rem; }
+  .ts-letters { grid-template-columns: repeat(3, minmax(0,1fr)); }
+  .ts-steps > li { padding-left: 2.3rem; }
+  .ts-results { grid-template-columns: 1fr 1fr; }
+  .ts-calc { padding: 1.3rem; }
+  .ts-place:not(.ts-place--two) li { grid-template-columns: 1fr; gap: 0.8rem; } .ts-place:not(.ts-place--two) img { max-width: 260px; }
+  .ts-defs > div { grid-template-columns: 6rem 1fr; }
+    .ga-su-row { flex-direction: column; }
+}
+@media print {
+  .nav, .ts-subnav, .ga-crumbs, .ts-pager, .ts-more, .ts-manual, .ga-close, footer, body::before { display: none !important; }
+  body, .ts-spread { background: #fff !important; color: #000 !important; padding: 0; }
+  .ts-spread * { color: #111 !important; } .ts-layout .ts-figure { position: static; }
+  .ts-cloth, .ts-disc { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+}

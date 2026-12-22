@@ -37,7 +37,6 @@
   "note": "For Arthur Edward Waite, the example in the counting key, the deal is 3rd Court, 7th Cup, 1st Major. The three positions themselves supply the alchemical sequence. No extra significator.",
   "slug": "the-philosophers-stone",
   "deck": "rota",
-  "topics": "self",
   "summary": "",
   "w": 262,
   "h": 225
@@ -87,7 +86,6 @@
   "note": "One marks the source. Ten marks Malkuth, the point of concrete expression. The staircase adapts descent through the Worlds. It abbreviates the full Lightning Flash.",
   "slug": "the-lightning-flash",
   "deck": "rota",
-  "topics": "spirit work",
   "summary": "",
   "w": 262,
   "h": 225
@@ -142,7 +140,6 @@
   "note": "Five gives the breach the force of disruption. Three personal counts can total 27, so return skipped Majors to the bottom of their pile.",
   "slug": "the-lost-word",
   "deck": "rota",
-  "topics": "spirit work",
   "summary": "",
   "w": 262,
   "h": 225
@@ -204,7 +201,6 @@
   "note": "Five and four correspond to Geburah and Chesed. Eight corresponds to Hod and six to Tiphareth.",
   "slug": "the-chymical-wedding",
   "deck": "rota",
-  "topics": "decision self",
   "summary": "",
   "w": 262,
   "h": 225
@@ -287,7 +283,6 @@
   "note": "",
   "slug": "the-serpent-of-wisdom",
   "deck": "rota",
-  "topics": "spirit self",
   "summary": "",
   "w": 262,
   "h": 225
@@ -303,7 +298,7 @@
    "Use the same pile for both partners. See page 10 for the decans."
   ],
   "tradition": "Planetary dignity · Elemental compatibility",
-  "reflect": "Compare the two elements. Check each planet in its own sign, then try it in the other person’s sign. Who can adapt more easily? Try letting that person work under the other’s lead. See page 16 for an example.",
+  "reflect": "Compare the two elements. Check each planet in its own sign, then try it in the other person’s sign. Who can adapt more easily? Try letting that person work under the other’s lead.",
   "positions": [
    [
     "1",
@@ -322,7 +317,6 @@
   "note": "If birth names are unavailable, use the letter count of each person’s everyday first name instead, reduced to 1–9. This asks about the roles they actually answer to. Read observable behavior and verify it with both people.",
   "slug": "the-two-ambassadors",
   "deck": "hermetic",
-  "topics": "people work",
   "summary": "",
   "w": 262,
   "h": 225
@@ -364,7 +358,6 @@
   "note": "Name = count letters in the name you actually use to address the listener, reduced to 1–9. Date = the planned conversation date, or today for a rehearsal. For a group use its agreed name. Write one opening sentence.",
   "slug": "the-messengers-hour",
   "deck": "hermetic",
-  "topics": "people",
   "summary": "",
   "w": 262,
   "h": 225
@@ -412,7 +405,6 @@
   "note": "Use the birth names of the two leads, or the two full role titles for an unstaffed project. For month take 1–12, unreduced, from an agreed first review date. Four is the fixed foundation count.",
   "slug": "the-four-corners",
   "deck": "hermetic",
-  "topics": "work people",
   "summary": "",
   "w": 262,
   "h": 225
@@ -466,7 +458,6 @@
   "note": "Month = 1–12. Date = reduced full date. Select Sun for visibility, Moon for care, Mercury for communication, Venus for accord, Mars for action, Jupiter for expansion or Saturn for durability.",
   "slug": "the-turning-tide",
   "deck": "hermetic",
-  "topics": "decision work",
   "summary": "",
   "w": 262,
   "h": 225
@@ -531,7 +522,6 @@
   "note": "",
   "slug": "the-council-of-seven",
   "deck": "hermetic",
-  "topics": "self",
   "summary": "",
   "w": 262,
   "h": 225
@@ -558,7 +548,6 @@
   "foot": "Shuffle the full deck and draw from the top. Read the cards in the order shown.",
   "slug": "past-present-future",
   "deck": "any",
-  "topics": "now",
   "summary": "See how you arrived here and where you are heading if nothing changes.",
   "w": 230,
   "h": 245
@@ -585,7 +574,6 @@
   "foot": "Shuffle the full deck and draw from the top. Read the cards in the order shown.",
   "slug": "me-event-advice",
   "deck": "any",
-  "topics": "now",
   "summary": "Separate what you felt from what happened, then ask how to handle it.",
   "w": 230,
   "h": 245
@@ -612,7 +600,6 @@
   "foot": "Shuffle the full deck and draw from the top. Read the cards in the order shown.",
   "slug": "body-mind-spirit",
   "deck": "any",
-  "topics": "self",
   "summary": "Find out which part of you has been left out of the decision.",
   "w": 230,
   "h": 245
@@ -639,7 +626,6 @@
   "foot": "Shuffle the full deck and draw from the top. Read the cards in the order shown.",
   "slug": "the-third-way",
   "deck": "any",
-  "topics": "decision self",
   "summary": "Look for an option that keeps the best of two opposite approaches.",
   "w": 230,
   "h": 245
@@ -666,7 +652,6 @@
   "foot": "The any-deck section includes traditional layouts and new variations on published reading exercises.",
   "slug": "two-sides-of-a-relationship",
   "deck": "any",
-  "topics": "people",
   "summary": "Turn an assumption about someone into a question you can ask them.",
   "w": 230,
   "h": 245
@@ -693,7 +678,6 @@
   "foot": "The any-deck section includes traditional layouts and new variations on published reading exercises.",
   "slug": "the-dream-image",
   "deck": "any",
-  "topics": "self spirit",
   "summary": "Trace the feeling a dream left behind back to waking life.",
   "w": 230,
   "h": 245
@@ -724,7 +708,6 @@
   "foot": "Shuffle the full deck and draw from the top. Read the cards in the order shown.",
   "slug": "the-four-elements",
   "deck": "any",
-  "topics": "now",
   "summary": "Weigh desire, understanding, feeling and resources against one another.",
   "w": 230,
   "h": 245
@@ -755,7 +738,6 @@
   "foot": "Shuffle the full deck and draw from the top. Read the cards in the order shown.",
   "slug": "the-whole-person",
   "deck": "any",
-  "topics": "self",
   "summary": "Compare how you see yourself with how you come across.",
   "w": 230,
   "h": 245
@@ -786,7 +768,6 @@
   "foot": "Shuffle the full deck and draw from the top. Read the cards in the order shown.",
   "slug": "either-way",
   "deck": "any",
-  "topics": "decision",
   "summary": "Set what each choice offers beside what it costs.",
   "w": 230,
   "h": 245
@@ -817,7 +798,6 @@
   "foot": "Shuffle the full deck and draw from the top. Read the cards in the order shown.",
   "slug": "working-through-an-obstacle",
   "deck": "any",
-  "topics": "now work",
   "summary": "Use an advantage you already have against the thing in your way.",
   "w": 230,
   "h": 245
@@ -852,7 +832,6 @@
   "foot": "Shuffle the full deck and draw from the top. Read the cards in the order shown.",
   "slug": "the-crossroads",
   "deck": "any",
-  "topics": "decision",
   "summary": "Compare the first step on each path with where it could lead.",
   "w": 230,
   "h": 245
@@ -887,7 +866,6 @@
   "foot": "Shuffle the full deck and draw from the top. Read the cards in the order shown.",
   "slug": "the-hidden-influence",
   "deck": "any",
-  "topics": "now self",
   "summary": "Find what keeps a pattern in place and what might interrupt it.",
   "w": 230,
   "h": 245
@@ -922,7 +900,6 @@
   "foot": "Optional linked draw for the Wheel only. See the counting examples on page 29.",
   "slug": "the-relationship-mirror",
   "deck": "any",
-  "topics": "people",
   "summary": "Compare what each person offers with what the other asks for.",
   "w": 230,
   "h": 245
@@ -957,7 +934,6 @@
   "foot": "Optional linked draw for the Wheel only. See the counting examples on page 29.",
   "slug": "the-turning-wheel",
   "deck": "any",
-  "topics": "self",
   "summary": "Follow a recurring situation around and find where you could step off.",
   "w": 230,
   "h": 245
@@ -1000,7 +976,6 @@
   "foot": "Shuffle the full deck and draw from the top. Read the cards in the order shown.",
   "slug": "the-horseshoe",
   "deck": "any",
-  "topics": "now",
   "summary": "Read a situation from its background to its likely direction, with your best action at the center.",
   "w": 230,
   "h": 245
@@ -1043,7 +1018,6 @@
   "foot": "Shuffle the full deck and draw from the top. Read the cards in the order shown.",
   "slug": "seven-centers",
   "deck": "any",
-  "topics": "self spirit",
   "summary": "Read upward through seven questions, from security to meaning.",
   "w": 230,
   "h": 245
@@ -1086,7 +1060,6 @@
   "foot": "Shuffle the full deck and draw from the top. Read the cards in the order shown.",
   "slug": "the-work-cycle",
   "deck": "any",
-  "topics": "work",
   "summary": "Review a project: what supports it, what drains it and what to change.",
   "w": 230,
   "h": 245
@@ -1129,7 +1102,6 @@
   "foot": "Shuffle the full deck and draw from the top. Read the cards in the order shown.",
   "slug": "two-views-of-the-same-event",
   "deck": "any",
-  "topics": "people now",
   "summary": "Test your account of an event against another possible account.",
   "w": 230,
   "h": 245
@@ -1184,7 +1156,6 @@
   "foot": "These readings use the whole deck, including Courts and Aces. No separate significator is needed.",
   "slug": "the-celtic-cross",
   "deck": "any",
-  "topics": "now",
   "summary": "The classic ten-card layout for a full look at one situation.",
   "w": 230,
   "h": 245
@@ -1239,7 +1210,6 @@
   "foot": "These readings use the whole deck, including Courts and Aces. No separate significator is needed.",
   "slug": "the-tree-of-life",
   "deck": "any",
-  "topics": "spirit work",
   "summary": "Follow an intention from its original purpose to its visible result.",
   "w": 230,
   "h": 245
@@ -1294,7 +1264,6 @@
   "foot": "Optional for either reading. Calculate the underlying theme on page 29 after reading the entire layout.",
   "slug": "the-relationship-inventory",
   "deck": "any",
-  "topics": "people",
   "summary": "Set both people’s goals, contributions and boundaries side by side.",
   "w": 230,
   "h": 245
@@ -1349,7 +1318,6 @@
   "foot": "Optional for either reading. Calculate the underlying theme on page 29 after reading the entire layout.",
   "slug": "the-year-in-review",
   "deck": "any",
-  "topics": "self work",
   "summary": "Look back over a year and name the lesson you want to keep.",
   "w": 230,
   "h": 245

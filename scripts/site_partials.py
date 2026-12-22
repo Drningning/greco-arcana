@@ -24,7 +24,7 @@ JS_TAG = '<script src="/assets/js/site-v1.js" defer></script>'
 LEADS_TAG = '<script src="/assets/js/leads-v1.js" defer></script>'
 
 # Newsletter sign-up window (offers The Art of Reading Tarot). site-extras-v1.css also keeps the main menu on one line.
-SIGNUP_TAGS = '<link rel="stylesheet" href="/assets/css/site-extras-v1.css">', '<script src="/assets/js/signup-v1.js" defer></script>'
+SIGNUP_TAGS = '<link rel="stylesheet" href="/assets/css/site-extras-v1.css">', '<script src="/assets/js/signup-v2.js" defer></script>'
 
 BOOK_URL = "/#pricing"
 CONSULT_URL = "/?service=consultation#contact"
@@ -280,7 +280,8 @@ def _add_assets(s):
         s = s.replace("</body>", LEADS_TAG + "\n</body>", 1)
     if "/assets/css/site-extras-v1.css" not in s:
         s = s.replace("</head>", SIGNUP_TAGS[0] + "\n</head>", 1)
-    if "/assets/js/signup-v1.js" not in s:
+    s = s.replace("/assets/js/signup-v1.js", "/assets/js/signup-v2.js")
+    if "/assets/js/signup-v2.js" not in s:
         s = s.replace("</body>", SIGNUP_TAGS[1] + "\n</body>", 1)
     return s
 

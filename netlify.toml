@@ -51,6 +51,13 @@
   status = 301
   force = true
 
+# The worked partnership example was withdrawn in December 2026.
+[[redirects]]
+  from = "/tarot-spreads/worked-example/*"
+  to = "/tarot-spreads/"
+  status = 301
+  force = true
+
 [[redirects]]
   from = "/services/hermetic-tarot-reading"
   to = "/services/hermetic-tarot-reading/"

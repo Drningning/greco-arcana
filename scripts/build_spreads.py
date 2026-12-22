@@ -20,8 +20,8 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 S = json.load(open(os.path.join(HERE, "spreads", "spreads.json"), encoding="utf-8"))
 B = "/tarot-spreads/"
 IMG = "/assets/img/spreads/"
-CSS = ["/assets/css/main.css", "/assets/css/nav-v2.css", "/assets/css/spreads-v1.css"]
-JS = ["/assets/js/spreads-v1.js"]
+CSS = ["/assets/css/main.css", "/assets/css/nav-v2.css", "/assets/css/spreads-v2.css"]
+JS = ["/assets/js/spreads-v2.js"]
 WORDS = {2: "Two", 3: "Three", 4: "Four", 5: "Five", 6: "Six", 7: "Seven", 10: "Ten"}
 DECKS = {
     "rota": ("Rota Mundi deck", "Spreads for the Rota Mundi deck",
@@ -31,16 +31,14 @@ DECKS = {
     "any": ("Any tarot deck", "Spreads for any tarot deck",
             "Shuffle all 78 cards and draw from the top. This section includes traditional layouts and new variations on published reading exercises."),
 }
-TOPICS = [("now", "Where things stand"), ("decision", "A decision"), ("people", "A relationship"),
-          ("work", "Work and plans"), ("self", "Knowing myself"), ("spirit", "Spiritual practice")]
-TABS = [("All spreads", B), ("Daily draw", B + "daily-draw/"), ("How to count", B + "counting-key/"),
+TUT = B + "getting-started/"
+TABS = [("Getting started", TUT), ("Spreads", B), ("One-card draws", B + "daily-draw/"), ("How to count", B + "counting-key/"),
         ("Card placement", B + "card-placement/"), ("Planetary key", B + "planetary-key/"),
         ("The 36 decans", B + "decans/"), ("Vary the draw", B + "vary-the-draw/")]
 A = lambda href, t: f'<a href="{B}{href}">{t}</a>'
 XREF = [("See page 2.", f"See {A('counting-key/#cycle', 'how to cycle a pile')}."),
         ("See page 10 for the decans.", f"See {A('decans/', 'the 36 decans')}."),
         ("See pages 9–10 for the trump lists.", f"See the {A('planetary-key/', 'planetary')} and {A('decans/', 'zodiac')} trump lists."),
-        ("See page 16 for an example.", f"See {A('worked-example/', 'a worked example')}."),
         ("Try the linked draw below.", f"Try {A('vary-the-draw/#linked-draw', 'the linked draw')}.")]
 
 
@@ -53,7 +51,7 @@ def rich(t):
 
 
 def subnav(cur):
-    lis = "".join(f'<li><a href="{p}"{" aria-current=" + chr(34) + "page" + chr(34) if p == cur else ""}>{n}</a></li>' for n, p in TABS)
+    lis = "".join(f'<li><a href="{p}"{" aria-current=" + chr(34) + "page" + chr(34) if p == cur or (p == TUT and cur.startswith(TUT)) else ""}>{n}</a></li>' for n, p in TABS)
     return f'<nav class="ts-subnav" aria-label="Tarot spreads"><div class="container"><ul>{lis}</ul></div></nav>'
 
 
@@ -76,8 +74,8 @@ def lead(s):
 
 
 def card(s, h="h3"):
-    return (f'<li class="ts-card" data-deck="{s["deck"]}" data-n="{n_cards(s)}" data-topics="{s["topics"]}"><a href="{B}{s["slug"]}/">'
-            f'<span class="ts-cloth"><img src="{IMG}{s["slug"]}.svg" alt="" width="{s["w"]}" height="{s["h"]}" loading="lazy"></span>'
+    return (f'<li class="ts-card" data-deck="{s["deck"]}"><a href="{B}{s["slug"]}/">'
+            f'<span class="ts-cloth"><img src="{IMG}{s["slug"]}.svg" alt="" width="{s["w"]}" height="{s["h"]}"></span>'
             f'<{h}>{e(s["title"])}</{h}><p class="ts-n">{n_cards(s)} cards</p><p>{e(lead(s))}</p></a></li>')
 
 
@@ -87,49 +85,64 @@ MANUAL = '''<aside class="ts-manual"><div><h2>Keep the handbook beside your deck
 
 
 # ---------------------------------------------------------------- hub
+PICK = [("any", "the-celtic-cross", "Rider-Waite, Marseille or any other 78-card deck"),
+        ("rota", "the-philosophers-stone", "Daniel E. Loeb’s Rota Mundi"),
+        ("hermetic", "the-two-ambassadors", "Golden Dawn, Thoth or The Hermetic Tarot")]
+
+
+def picker(base=""):
+    """The three deck choices. Plain links to each group; spreads-v2.js turns them into a switch."""
+    lis = ""
+    for d, img, note in PICK:
+        x = next(s for s in S if s["slug"] == img)
+        lis += (f'<li><a href="{base}#{d}" data-deck-link="{d}"><span class="ts-cloth"><img src="{IMG}{img}.svg" alt="" width="{x["w"]}" height="{x["h"]}"></span>'
+                f'<span><strong>{DECKS[d][0]}</strong><span>{note}</span></span></a></li>')
+    return f'<ul class="ts-decks">{lis}</ul>'
+
+
+def slugify(t):
+    return re.sub(r"[^a-z0-9]+", "-", t.lower().replace("’", "")).strip("-")
+
+
+def one_card(name, q):
+    return (f'<li class="ts-card"><a href="{B}daily-draw/#{slugify(name)}"><span class="ts-cloth"><img src="{IMG}daily-draw.svg" alt="" width="75" height="118"></span>'
+            f'<h4>{name}</h4><p>{q}</p></a></li>')
+
+
 def hub():
-    chips = lambda key, opts: "".join(
-        f'<button type="button" data-filter="{key}" data-value="{v}" aria-pressed="{"true" if v == "" else "false"}">{t}</button>' for v, t in opts)
-    ns = sorted({n_cards(s) for s in S})
     groups = ""
-    for d, (_, title, text) in DECKS.items():
-        groups += (f'<section class="ts-group" id="{d}" data-group><h2>{title}</h2><p class="ts-group-lead">{text}</p>'
-                   f'<ul class="ts-grid">{"".join(card(s) for s in S if s["deck"] == d)}</ul></section>')
+    for d, _, _ in PICK:
+        _, title, text = DECKS[d]
+        mine = [s for s in S if s["deck"] == d]
+        if d == "any":
+            inner = f'<h3 class="ts-size">One card</h3><ul class="ts-grid ts-grid--ones">{"".join(one_card(a, q) for a, q in DAILY)}</ul>'
+            for n in sorted({n_cards(s) for s in mine}):
+                inner += f'<h3 class="ts-size">{WORDS[n]} cards</h3><ul class="ts-grid">{"".join(card(s, "h4") for s in mine if n_cards(s) == n)}</ul>'
+        else:
+            inner = f'<ul class="ts-grid">{"".join(card(s) for s in mine)}</ul>'
+        groups += f'<section class="ts-group" id="{d}" data-deck-group aria-labelledby="h-{d}"><h2 id="h-{d}">{title}</h2><p class="ts-group-lead">{text}</p>{inner}</section>'
     body = f'''
-<header class="ts-hero"><div class="container ts-hero-grid">
-  <div>{{{{crumbs}}}}
-    <h1>Learn Tarot Spreads</h1>
-    <p class="ts-lead">A spread gives each card a place and a question. Choose one that suits your deck and what you want to ask, then lay your cards as the diagram shows.</p>
-    <p class="ts-start">New to tarot? Begin with {A("daily-draw/", "a daily one-card draw")}, then try {A("past-present-future/", "Past, Present, Future")}.</p>
-  </div>
-  <a class="ts-hero-fig" href="{B}the-celtic-cross/"><span class="ts-cloth"><img src="{IMG}the-celtic-cross.svg" alt="The Celtic Cross, a ten-card tarot layout" width="230" height="245"></span><span class="ts-hero-cap">The Celtic Cross</span></a>
+<header class="ts-hero"><div class="container">
+  <div><h1>Learn Tarot Spreads</h1><p class="ts-lead">Pick your deck, then choose a spread from the pictures.</p></div>
+  <p class="ts-begin"><span>New to this?</span><a class="ts-btn" href="{TUT}">Start the tutorial</a></p>
 </div></header>
 <div class="ts-body"><div class="container">
-  <form class="ts-finder" data-finder hidden aria-label="Find a spread">
-    <fieldset><legend>My deck</legend><div>{chips("deck", [("", "All"), ("any", "Any tarot deck"), ("rota", "Rota Mundi"), ("hermetic", "Hermetic")])}</div></fieldset>
-    <fieldset><legend>I want to ask about</legend><div>{chips("topic", [("", "Anything")] + TOPICS)}</div></fieldset>
-    <fieldset><legend>Number of cards</legend><div>{chips("n", [("", "Any number")] + [(n, n) for n in ns])}</div></fieldset>
-    <p class="ts-count" role="status" data-count></p>
-  </form>
-  <p class="ts-empty" data-empty hidden>No spread matches all three choices. <button type="button" data-reset>Show every spread</button></p>
-  <a class="ts-daily" href="{B}daily-draw/"><span class="ts-cloth"><img src="{IMG}daily-draw.svg" alt="" width="75" height="118"></span>
-    <span><strong>The daily draw</strong><span>One card and one question. Choose from twelve questions for the day.</span></span></a>
+  <nav aria-label="Choose your deck">{picker()}</nav>
   {groups}
   <section class="ts-group" id="reference"><h2>Reference guide</h2><p class="ts-group-lead">The keys behind the Rota Mundi and Hermetic spreads.</p>
-  <ul class="ts-refs">
+  <div class="ts-paper"><ul class="ts-refs">
     <li>{A("counting-key/", "The counting key")}<span>How to count down a pile, with a calculator for your personal numbers</span></li>
     <li>{A("card-placement/", "How cards work together")}<span>What it means when cards pair, fan, cross or cover</span></li>
     <li>{A("planetary-key/", "The planetary key")}<span>The seven planetary trumps and how they fare in each sign</span></li>
     <li>{A("decans/", "The 36 decans")}<span>The sign and planet behind each numbered card</span></li>
-    <li>{A("worked-example/", "A partnership at the table")}<span>The Two Ambassadors read from start to finish, with source notes</span></li>
     <li>{A("vary-the-draw/", "Two ways to vary the draw")}<span>Let one card choose the next, or find a reading’s underlying theme</span></li>
-  </ul></section>
+  </ul></div></section>
   {MANUAL}
 </div></div>'''
     ld = {"@context": "https://schema.org", "@type": "ItemList", "name": "Tarot spreads", "numberOfItems": len(S), "itemListElement": [
         {"@type": "ListItem", "position": i + 1, "name": s["title"], "url": SITE + B + s["slug"] + "/"} for i, s in enumerate(S)]}
-    build(B, "Learn Tarot Spreads: 32 Illustrated Layouts | Greco Arcana",
-          "Free illustrated tarot spreads from one card to ten, including the Celtic Cross, Tree of Life and original Hermetic layouts. Choose by deck, question or card count.",
+    build(B, "Learn Tarot Spreads: Illustrated Layouts | Greco Arcana",
+          "Free illustrated tarot spreads from one card to ten, including the Celtic Cross, Tree of Life and original Hermetic layouts. Pick your deck and choose from the pictures.",
           body, [("Learn Tarot Spreads", B)], [ld])
 
 
@@ -186,8 +199,7 @@ def spread(i, s):
                  f'<p class="{"" if name else "ts-solo"}">{e(q)}</p>' + (f'<p class="ts-src">{src}</p>' if src else "") + "</div></li>")
     tail = (f'<section><h2>Bring it together</h2><p>{rich(s["together"])}</p></section>' if s.get("together") else "")
     tail += f'<p class="ts-note" id="note">{note}</p>' if note else ""
-    same = [x for x in S if x is not s and x["deck"] == s["deck"] and set(x["topics"].split()) & set(s["topics"].split())]
-    more = (same + [x for x in S if x is not s and x not in same and set(x["topics"].split()) & set(s["topics"].split())])[:4]
+    more = [peers[(k + j) % len(peers)] for j in range(1, 5)]
     pager = '<nav class="ts-pager" aria-label="More spreads">' + (
         f'<a rel="prev" href="{B}{prev["slug"]}/"><span>Previous</span>{e(prev["title"])}</a>' if prev else "<span></span>") + (
         f'<a rel="next" href="{B}{nxt["slug"]}/"><span>Next</span>{e(nxt["title"])}</a>' if nxt else "<span></span>") + "</nav>"
@@ -208,7 +220,7 @@ def spread(i, s):
     </div>
   </div>
   {pager}
-  <section class="ts-more"><h2>Spreads for similar questions</h2><ul class="ts-grid">{"".join(card(x) for x in more)}</ul></section>
+  <section class="ts-more"><h2>More {DECKS[s["deck"]][1][0].lower() + DECKS[s["deck"]][1][1:]}</h2><ul class="ts-grid">{"".join(card(x) for x in more)}</ul></section>
   {MANUAL}
 </div></article>'''
     name = re.sub(r"^The ", "", s["title"]) if s["title"] in ("The Celtic Cross", "The Horseshoe", "The Tree of Life", "The Four Elements") else s["title"]
@@ -242,10 +254,17 @@ DAILY = [("The Daily Oracle", "What significant circumstance am I likely to enco
          ("The Warning", "What should I exercise particular caution around today?"), ("The Evening Examination", "What was the deeper lesson of today’s experiences?")]
 
 
+CALC = '''<form class="ts-calc" data-calc hidden><h2>Work out your numbers</h2><p>The sums are done on this page. Nothing you type is sent or saved.</p>
+<label for="tc-name">Full birth name</label><input id="tc-name" type="text" autocomplete="off" spellcheck="false">
+<div data-y hidden><p>Is each Y a vowel or a consonant in this name?</p><div class="ts-ys" data-ys></div></div>
+<label for="tc-date">Birth date</label><input id="tc-date" type="date" autocomplete="off">
+<dl class="ts-results" aria-live="polite"><div><dt>Soul</dt><dd data-r="soul"></dd></div><div><dt>Outer</dt><dd data-r="outer"></dd></div><div><dt>Destiny</dt><dd data-r="destiny"></dd></div><div><dt>Life Lesson</dt><dd data-r="life"></dd></div></dl></form>'''
+
+
 def references():
-    ref("daily-draw", "The daily draw", "Keep all 78 cards in one pile. Choose one question, shuffle and draw the top card.",
+    ref("daily-draw", "One-card draws", "Keep all 78 cards in one pile. Choose one question, shuffle and draw the top card.",
         '<p class="ts-pick" data-pick hidden><button type="button" class="ts-btn">Choose a question for me</button></p><ol class="ts-dailies">' +
-        "".join(f'<li><span class="ts-tile" aria-hidden="true">1</span><div><h2>{a}</h2><p>{q}</p></div></li>' for a, q in DAILY) +
+        "".join(f'<li id="{slugify(a)}"><img class="ts-tile" src="{IMG}daily-draw.svg" alt="" width="75" height="118"><div><h2>{a}</h2><p>{q}</p></div></li>' for a, q in DAILY) +
         "</ol><p class=\"ts-note\">Choose one detail in the picture that helps you answer the question. At day’s end, write down a moment that confirmed or challenged your first impression.</p>",
         "Daily Tarot Card Draw: 12 One-Card Questions | Greco Arcana", "Draw one tarot card a day with a clear question. Twelve one-card tarot questions for any deck, from the Daily Oracle to the Evening Examination.")
 
@@ -260,12 +279,10 @@ def references():
 <dl class="ts-defs"><div><dt>Soul</dt><dd>Vowels only. Use for inward desire or devotion.</dd></div><div><dt>Outer</dt><dd>Consonants only. Use for the face others meet.</dd></div>
 <div><dt>Destiny</dt><dd>All letters. Use for a capacity you can put to work.</dd></div><div><dt>Life Lesson</dt><dd>Birth month + day + digits of birth year. Use for recurring lessons.</dd></div>
 <div><dt>Date</dt><dd>Sum all digits of the specified date. Use for a particular occasion.</dd></div></dl></li></ol>
-<form class="ts-calc" data-calc hidden><h2>Work out your numbers</h2><p>The sums are done on this page. Nothing you type is sent or saved.</p>
-<label for="tc-name">Full birth name</label><input id="tc-name" type="text" autocomplete="off" spellcheck="false">
-<div data-y hidden><p>Is each Y a vowel or a consonant in this name?</p><div class="ts-ys" data-ys></div></div>
-<label for="tc-date">Birth date</label><input id="tc-date" type="date" autocomplete="off">
-<dl class="ts-results" aria-live="polite"><div><dt>Soul</dt><dd data-r="soul"></dd></div><div><dt>Outer</dt><dd data-r="outer"></dd></div><div><dt>Destiny</dt><dd data-r="destiny"></dd></div><div><dt>Life Lesson</dt><dd data-r="life"></dd></div></dl></form>
-<section><h2>Example: Arthur Edward Waite, 2 October 1857</h2><p>Soul 25 → 7. Outer 57 → 12 → 3. Destiny 82 → 10 → 1. Life Lesson 10 + 2 + 21 = 33 → 6. Fixed ritual counts such as 10, 12 or 22 stay whole.</p></section>''',
+''' + CALC + '''
+<section><h2>Example: Arthur Edward Waite, 2 October 1857</h2><p>Soul 25 → 7. Outer 57 → 12 → 3. Destiny 82 → 10 → 1. Life Lesson 10 + 2 + 21 = 33 → 6. Fixed ritual counts such as 10, 12 or 22 stay whole.</p></section>
+<section id="sources"><h2>Source notes</h2><p>Faith Javane and Dusty Bunker, <cite>Numerology and the Divine Triangle</cite>, chapters 1–2, for the personal numbers. Dion Fortune, <cite>The Mystical Qabalah</cite>, chapters 3–4 and 8–10, for symbolic relationships and the Four Worlds. Golden Dawn <cite>Book T</cite> for the decans. Traditional seven-planet rulerships and exaltations inform the sign tests.</p>
+<p>Greco Arcana devised the ten Rota Mundi and Hermetic layouts, counts and reading rules. The Rota Mundi suit choices draw on Daniel E. Loeb’s deck as discussed by Benebell Wen. The Serpent is a ten-station review using the trumps, not a traversal of all 22 paths. Gold marks cards to revisit. Numbers show deal order.</p></section>''',
         "Tarot Counting Key and Personal Number Calculator | Greco Arcana", "How to count down a pile of tarot cards, with the letter table and a calculator for your Soul, Outer, Destiny and Life Lesson numbers.")
 
     pl = [("A pair", "compare", "Leave a gap. Ask where the two can act independently. If either could disappear without changing the other, keep them apart.", "Two cards side by side with a gap"),
@@ -316,17 +333,6 @@ Virgo, Pentacles|Hermit|8 Sun|9 Venus|10 Mercury""".split("\n")]
 <section><h2>Scope of the reading</h2><p>These symbolic comparisons use no live sky positions. Reserve triplicity, bounds and electional timing for a chart.</p></section>''',
         "The 36 Decans of the Tarot: Signs and Planets | Greco Arcana", "A table of the 36 decans of the tarot minor arcana: the zodiac sign, zodiac trump and ruling planet for every Two through Ten.")
 
-    ref("worked-example", "A partnership at the table", "The Two Ambassadors: how should two partners divide a negotiation?", f'''
-<section><h2>Make one pile of 36 decans, Twos through Tens</h2><p>Suppose the partners use the everyday names Joe and Jacqueline. Use the optional name count. Joe has 3 letters and Jacqueline has 10, reduced to 1. Burn two and reveal the third. Draw the next card immediately. These example cards are illustrative.</p>
-<div class="ts-duo"><p><strong>Joe, Two of Wands</strong>Mars in Aries</p><p><strong>Jacqueline, Six of Wands</strong>Jupiter in Leo</p></div></section>
-<section><h2>Element and condition</h2><p>Fire meets Fire. The pair can generate momentum and can also rush. Mars is at home in Aries. Jupiter in Leo has no major condition on our four-category table. This leaves room for judgment about Jupiter’s role.</p></section>
-<section><h2>Trade environments</h2><p>Fan 2 over 1 to test Mars in Leo. Swap to test Jupiter in Aries. Neither acquires a major advantage on this table. Keep the original division as a trial. Joe could make the opening proposal while Jacqueline explains the scope for agreement. Require a pause before either partner makes a concession.</p></section>
-<section><h2>What would change the interpretation?</h2><p>Replace the Six of Wands with the Two of Cups. Mars in Aries now faces Venus in Cancer. Fire and Water oppose. In the exchange Mars falls in Cancer and Venus is in detriment in Aries. Agree explicitly on when to push and when to listen.</p>
-<p>{A("the-two-ambassadors/", "Try The Two Ambassadors yourself")}</p></section>
-<section id="sources"><h2>Source notes</h2><p>Faith Javane and Dusty Bunker, <cite>Numerology and the Divine Triangle</cite>, chapters 1–2, for the personal numbers. Dion Fortune, <cite>The Mystical Qabalah</cite>, chapters 3–4 and 8–10, for symbolic relationships and the Four Worlds. Golden Dawn <cite>Book T</cite> for the decans. Traditional seven-planet rulerships and exaltations inform the sign tests.</p>
-<p>Greco Arcana devised the ten Rota Mundi and Hermetic layouts, counts and reading rules. The Rota Mundi suit choices draw on Daniel E. Loeb’s deck as discussed by Benebell Wen. The Serpent is a ten-station review using the trumps, not a traversal of all 22 paths. Gold marks cards to revisit. Numbers show deal order.</p></section>''',
-        "A Partnership Tarot Reading, Worked Step by Step | Greco Arcana", "A sample two-card partnership reading with the Two Ambassadors spread: planets, signs and elements compared step by step, with source notes.")
-
     ref("vary-the-draw", "Two ways to vary the draw", "One pile of 78 cards. Choose your method before you shuffle.", '''
 <section id="linked-draw"><h2>Let one card choose the next</h2><p>Draw the first card normally. Its value tells you where to stop for the next card. Move every skipped card to the bottom of the pile face down. Leave each selected card on the table.</p>
 <h3>Which number do I use?</h3><p>Aces and all Courts count as 1. Twos through Tens count as printed. Use the conventional Major Arcana number, not a Qabalistic path number. Count the Fool as 1 for dealing. For values over 10, add the digits until the answer is 10 or less.</p>
@@ -336,6 +342,96 @@ Virgo, Pentacles|Hermit|8 Sun|9 Venus|10 Mercury""".split("\n")]
 <h3>Special cases</h3><p>If no Majors appear, skip this step. If one appears, use that card. A total of zero points to the Fool.</p></section>
 <p class="ts-note">These optional rules are Greco Arcana variations. Use the linked count for the ''' + A("the-turning-wheel/", "Turning Wheel") + ''' or the theme after any multi-card reading.</p>''',
         "Linked Draws and Underlying Themes in Tarot | Greco Arcana", "Two optional ways to vary a tarot draw: let one card choose the next, or add the Major Arcana to find the underlying theme of a reading.")
+
+
+# ---------------------------------------------------------------- the Getting Started Tutorial
+def fig(slug, altx=None):
+    x = next(s for s in S if s["slug"] == slug)
+    return f'<span class="ts-cloth"><img src="{IMG}{slug}.svg" alt="{e(altx or alt(x))}" width="{x["w"]}" height="{x["h"]}"></span>'
+
+
+ONE = f'<span class="ts-cloth ts-one"><img src="{IMG}daily-draw.svg" alt="A single tarot card, numbered 1" width="75" height="118"></span>'
+COUNT5 = ('<div class="ts-count5" role="img" aria-label="Four cards face down in a row, then the fifth card face up">' +
+          '<span></span>' * 4 + f'<img src="{IMG}daily-draw.svg" alt="" width="75" height="118"></div>')
+
+
+def steps():
+    kinds = "".join(f'<li><img src="{IMG}place-{i}.svg" alt="" width="126" height="88"><div><h2>{a}</h2><p>{t}</p></div></li>' for i, (a, t) in enumerate([
+        ("Side by side", "Read each card separately, then compare them."),
+        ("Fanned", "The front card changes how you understand the one behind it."),
+        ("Crossing", "The sideways card acts on the one beneath. Lift it to see what was there first."),
+        ("A gate", "Something has to happen before the top card can lead to the bottom one."),
+        ("Covering two", "The third card grows out of both. Say what it takes from each."),
+        ("A fork", "Two cards share one source. Ask how each develops it differently.")], 1))
+    return [
+        ("", "What a tarot spread does", fig("past-present-future"), """
+<p>A tarot spread is a plan for laying out cards. Each place in the plan asks a question, and the card you put there helps you answer it.</p>
+<p>In the spread shown here, place 1 asks what brought you here. Place 2 asks what is happening now. Place 3 asks where you’re heading if you continue. The same card would say something different in each place.</p>
+<p>This tutorial takes you from a single card to choosing a spread of your own. Have your deck beside you and lay the cards as you go.</p>"""),
+        ("your-deck", "Know which deck you have", None, """
+<p>Every spread on this site is made for one of three kinds of deck.</p>
+<ul class="ts-kinds">
+<li>""" + fig("the-celtic-cross", "The Celtic Cross") + """<div><h2>Any tarot deck</h2><p>These spreads use all 78 cards in one pile. If you’re new, or not sure what you have, start here.</p></div></li>
+<li>""" + fig("the-philosophers-stone", "The Philosopher’s Stone") + """<div><h2>Rota Mundi deck</h2><p>You sort the deck into piles and count down to each card.</p></div></li>
+<li>""" + fig("the-two-ambassadors", "The Two Ambassadors") + """<div><h2>Hermetic tarot decks</h2><p>For the Magical Tarot of the Golden Dawn, Thoth and The Hermetic Tarot. You also read the planet and sign that belong to each card.</p></div></li></ul>
+<p>Whichever you have, the next four steps apply to you.</p>"""),
+        ("the-diagram", "Read the diagram", fig("me-event-advice"), """
+<p>Every spread has a picture like this one. It tells you four things.</p>
+<dl class="ts-defs"><div><dt>Numbers</dt><dd>The order to lay the cards. Start at 1.</dd></div>
+<div><dt>Overlaps</dt><dd>Where cards touch, the later card goes on top.</dd></div>
+<div><dt>Diamond</dt><dd>The top of the card. When a card lies sideways, turn it clockwise.</dd></div>
+<div><dt>Gold card</dt><dd>A point to come back to before you finish.</dd></div></dl>
+<p>Here you would lay card 1 on the left, card 2 on the right, then card 3 sideways across card 2.</p>"""),
+        ("first-card", "Draw your first card", ONE, """
+<p>Begin with one card and one question.</p>
+<ol class="ts-do"><li>Keep all 78 cards in one pile, face down.</li><li>Ask: <em>What quality must I consciously embody today?</em></li><li>Shuffle, then turn over the top card.</li>
+<li>Find one detail in the picture that helps you answer the question.</li></ol>
+<p>At the end of the day, write down a moment that confirmed or challenged your first impression. When you want a different question, there are """ + A("daily-draw/", "twelve one-card draws") + """ to choose from.</p>"""),
+        ("three-cards", "Lay three cards together", fig("past-present-future"), """
+<p>Now try a spread. Think of a specific event, shuffle the full deck and draw three cards from the top. Lay them from left to right.</p>
+<ol class="ts-positions"><li><span class="ts-disc">1</span><div><p class="ts-solo">What brought me here?</p></div></li><li><span class="ts-disc">2</span><div><p class="ts-solo">What is happening now?</p></div></li><li><span class="ts-disc">3</span><div><p class="ts-solo">Where is this heading if I continue?</p></div></li></ol>
+<p>Read each card in its place first. Then read them together. What changed between the first two cards? If that change continues, does the third card make sense? Name one choice you have today that could change the direction.</p>"""),
+        ("touching-cards", "Notice how cards touch", None, f"""
+<p>The way two cards meet is part of the reading. There are six arrangements to know.</p><ul class="ts-place ts-place--two">{kinds}</ul>
+<p>You can look these up at any time under {A("card-placement/", "Card placement")}.</p>
+<p class="ts-branch"><strong>Reading with any tarot deck?</strong> That’s everything you need. <a href="{TUT}choose/">Go and choose your spread</a>. The next three steps are for the Rota Mundi and Hermetic spreads.</p>"""),
+        ("counting", "Sort the deck and count", COUNT5, """
+<p>The Rota Mundi and Hermetic spreads don’t draw from the top of the whole deck. Each spread tells you which cards to separate into piles, and how far to count into each pile.</p>
+<ol class="ts-do"><li>Make the piles the spread lists. Set every other card aside.</li><li>Shuffle and cut each pile once.</li><li>Count from the top. A count of 5 means put four cards aside face down and lay the fifth in the spread.</li>
+<li>When you return to a pile, carry on from the next card.</li></ol>
+<p>Some small piles are marked to cycle. There, slide each skipped card under its own pile and keep counting.</p>"""),
+        ("your-numbers", "Find your personal numbers", None, """
+<p>Some counts come from your own name and birth date. A spread might ask you to count your Soul number into the Cups, for example. Work yours out once and keep them with your deck.</p>
+""" + CALC + """
+<dl class="ts-defs"><div><dt>Soul</dt><dd>The vowels in your name. Inward desire or devotion.</dd></div><div><dt>Outer</dt><dd>The consonants. The face others meet.</dd></div><div><dt>Destiny</dt><dd>All the letters. A capacity you can put to work.</dd></div><div><dt>Life Lesson</dt><dd>Your birth date. Recurring lessons.</dd></div></dl>
+<p>To work them out by hand, see """ + A("counting-key/", "the counting key") + """.</p>"""),
+        ("planets-and-signs", "Read the planets and signs", fig("the-two-ambassadors"), f"""
+<p>This step is for the Hermetic spreads. In these decks, every card from Two to Ten belongs to a planet in a sign. The Two of Wands, for instance, is Mars in Aries.</p>
+<ol class="ts-do"><li>Look up your card’s planet and sign in {A("decans/", "the 36 decans")}.</li><li>Check how that planet fares in that sign with {A("planetary-key/", "the planetary key")}. Mars is at home in Aries, so it has its own tools there.</li>
+<li>Compare the elements of two cards. Fire supports Air and Water supports Earth. Fire opposes Water and Air opposes Earth.</li></ol>
+<p>You don’t need to memorize any of this. Keep both pages open while you read.</p>"""),
+        ("choose", "Choose your spread", None, f"""
+<p>You’re ready. Pick your deck to see its spreads, then choose the picture that suits what you want to look at.</p>{picker(B)}
+<p>Each spread’s page shows the diagram, how to prepare the deck and what every place asks. If you’re reading with any tarot deck, {A("past-present-future/", "Past, Present, Future")} is a good one to repeat until it feels natural.</p>"""),
+    ]
+
+
+def tutorial():
+    st = steps()
+    url = lambda i: TUT + (st[i][0] + "/" if st[i][0] else "")
+    for i, (slug, h1, f, text) in enumerate(st):
+        last = i == len(st) - 1
+        dots = "".join(f'<li{" class=" + chr(34) + "done" + chr(34) if k < i else ""}><a href="{url(k)}"{" aria-current=" + chr(34) + "step" + chr(34) if k == i else ""} title="{e(x[1])}"><span class="ts-sr">Step {k + 1}: {e(x[1])}</span></a></li>' for k, x in enumerate(st))
+        back = f'<a class="ts-back" rel="prev" href="{url(i - 1)}">Back</a>' if i else "<span></span>"
+        nxt = "" if last else f'<a class="ts-btn" rel="next" href="{url(i + 1)}">{"Begin" if not i else "Next"}: {st[i + 1][1][0].lower() + st[i + 1][1][1:]}</a>'
+        body = f'''<article class="ts-spread ts-tut"><div class="container">
+<div class="ts-prog"><p>Getting Started Tutorial, step {i + 1} of {len(st)}</p><ol>{dots}</ol>{"" if last else f'<a href="{B}">Skip to the spreads</a>'}</div>
+<div class="ts-tut-grid{"" if f else " ts-tut-wide"}">{f'<div class="ts-tut-fig">{f}</div>' if f else ""}<div class="ts-text"><h1>{h1}</h1>{text}</div></div>
+<nav class="ts-tut-nav" aria-label="Tutorial">{back}{nxt}</nav></div></article>'''
+        trail = [("Learn Tarot Spreads", B), ("Getting Started Tutorial", TUT)] + ([(h1, url(i))] if i else [])
+        t = "How to Read Tarot Spreads: Getting Started Tutorial" if not i else f"{h1}: Tarot Tutorial, Step {i + 1}"
+        build(url(i), t, "A step-by-step tarot spread tutorial for beginners, from drawing one card to choosing a spread for your deck." if not i else
+              f"Step {i + 1} of the Greco Arcana tarot tutorial: {h1[0].lower() + h1[1:]}.", body, trail)
 
 
 # ---------------------------------------------------------------- newsletter
@@ -364,5 +460,6 @@ if __name__ == "__main__":
     for i, s in enumerate(S):
         spread(i, s)
     references()
+    tutorial()
     newsletter()
-    print(f"Tarot spreads: {len(S)} spreads and 7 guides written.")
+    print(f"Tarot spreads: {len(S)} spreads the tutorial and the guides written.")
