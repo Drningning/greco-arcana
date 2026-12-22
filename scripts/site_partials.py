@@ -23,6 +23,9 @@ JS_TAG = '<script src="/assets/js/site-v1.js" defer></script>'
 # because /assets/js/* is cached for a year.
 LEADS_TAG = '<script src="/assets/js/leads-v1.js" defer></script>'
 
+# Newsletter sign-up window (offers The Art of Reading Tarot). site-extras-v1.css also keeps the main menu on one line.
+SIGNUP_TAGS = '<link rel="stylesheet" href="/assets/css/site-extras-v1.css">', '<script src="/assets/js/signup-v1.js" defer></script>'
+
 BOOK_URL = "/#pricing"
 CONSULT_URL = "/?service=consultation#contact"
 
@@ -77,6 +80,20 @@ def e(s):
 
 
 # ---------------------------------------------------------------- header menu
+def services_menu(path):
+    """The "Tarot & Services" dropdown in the main menu."""
+    cur = lambda p: ' aria-current="page"' if path == p else ""
+    active = " is-active" if path.startswith(("/services/", "/tarot-spreads/")) else ""
+    top = "#services" if path == "/" else "/services/"
+    return f'''<!-- ga:services --><li class="nav-has-menu{active}"><a href="{top}"{cur("/services/")}>Tarot &amp; Services</a>
+        <ul class="nav-submenu">
+          <li><a href="/services/hermetic-tarot-reading/"{cur("/services/hermetic-tarot-reading/")}>Tarot Readings<span class="nav-sub-note">Private readings, in person or by Zoom</span></a></li>
+          <li><a href="/services/talismans-and-amulets/"{cur("/services/talismans-and-amulets/")}>Amulets &amp; Talismans<span class="nav-sub-note">Made for your case and consecrated</span></a></li>
+          <li><a href="/tarot-spreads/"{cur("/tarot-spreads/")}>Learn Tarot Spreads<span class="nav-sub-note">Illustrated layouts to use with your own deck</span></a></li>
+        </ul>
+      </li><!-- /ga:services -->'''
+
+
 def nav_cta():
     return f'''<!-- ga:book --><div class="ga-book" data-ga-book>
       <a href="{BOOK_URL}" class="nav-cta ga-book-btn" aria-haspopup="true" aria-expanded="false" aria-controls="ga-book-menu">Book a Reading</a>
@@ -207,7 +224,9 @@ FOOTER = f'''<!-- ga:footer --><footer>
         <h5>Practice</h5>
         <ul>
           <li><a href="/#about">The Practitioner</a></li>
-          <li><a href="/services/">Offerings</a></li>
+          <li><a href="/services/">Tarot &amp; Services</a></li>
+          <li><a href="/tarot-spreads/">Learn Tarot Spreads</a></li>
+          <li><a href="/newsletter/">Free Tarot Handbook</a></li>
           <li><a href="/#pricing">Pricing</a></li>
           <li><a href="/lectures/">Lectures</a></li>
           <li><a href="/new-jersey/">Hidden New Jersey</a></li>
@@ -259,6 +278,10 @@ def _add_assets(s):
         s = s.replace("</body>", JS_TAG + "\n</body>", 1)
     if "/assets/js/leads-v1.js" not in s:
         s = s.replace("</body>", LEADS_TAG + "\n</body>", 1)
+    if "/assets/css/site-extras-v1.css" not in s:
+        s = s.replace("</head>", SIGNUP_TAGS[0] + "\n</head>", 1)
+    if "/assets/js/signup-v1.js" not in s:
+        s = s.replace("</body>", SIGNUP_TAGS[1] + "\n</body>", 1)
     return s
 
 
@@ -270,7 +293,14 @@ def apply(s, path):
     """Bring one page up to date with the shared components. Idempotent."""
     is_home = path == "/"
     is_st = path.startswith("/silver-temple/")
-    no_close = is_home or path in ("/thank-you.html",)
+    no_close = is_home or path in ("/thank-you.html", "/newsletter/", "/newsletter/thank-you/")
+
+    # header: Tarot & Services dropdown (replaces the former "Offerings" link)
+    if not is_st:
+        s, done = _swap(s, "services", services_menu(path))
+        if not done:
+            s = re.sub(r'<li(?: class="is-active")?><a href="(?:/services/|#services)"[^>]*>Offerings</a></li>',
+                       lambda m: services_menu(path), s, count=1)
 
     # header: Book a Reading menu
     s, done = _swap(s, "book", st_nav_cta() if is_st else nav_cta())

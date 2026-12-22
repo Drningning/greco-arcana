@@ -1,0 +1,61 @@
+/* Site-wide additions (v1): the main menu on laptop screens, and the newsletter sign-up window
+   whose markup comes from assets/js/signup-v1.js.
+   Netlify caches /assets/css/* for a year: save changes as site-extras-v2.css. */
+
+/* ---------- main menu: one line on every desktop width ---------- */
+@media (min-width: 961px) {
+  .nav-links > li > a, .brand, .nav .nav-cta { white-space: nowrap; }
+}
+@media (min-width: 961px) and (max-width: 1480px) {
+  .nav .nav-links { gap: 1.7rem; }
+  .nav .nav-links > li > a { font-size: 0.74rem; letter-spacing: 0.13em; }
+  .nav .brand { font-size: 1.05rem; letter-spacing: 0.22em; }
+  .nav .nav-cta { font-size: 0.74rem; letter-spacing: 0.13em; padding: 0.7rem 1.1rem; }
+}
+@media (min-width: 961px) and (max-width: 1220px) {
+  .nav, .nav.scrolled { padding-left: 1.2rem; padding-right: 1.2rem; }
+  .nav .nav-links { gap: 1.15rem; }
+  .nav .nav-links > li > a { font-size: 0.7rem; letter-spacing: 0.05em; }
+  .nav .brand { font-size: 0.95rem; letter-spacing: 0.1em; gap: 0.5rem; }
+  .nav .nav-cta { font-size: 0.7rem; letter-spacing: 0.05em; padding: 0.65rem 0.8rem; }
+}
+
+/* solid, so a sticky section bar beneath an open menu does not show through */
+@media (min-width: 961px) { .nav .nav-submenu, .nav .ga-book-menu { background: #050709; } }
+
+/* ---------- newsletter sign-up window ---------- */
+.ga-su { position: fixed; inset: 0; margin: auto; padding: 0; width: min(760px, calc(100vw - 2rem)); max-width: none; height: fit-content; max-height: calc(100dvh - 2rem); overflow: auto; border: 1px solid rgba(201,169,110,0.4); background: #0a0d14; color: #ede4d0; font: 400 18px/1.5 'Cormorant Garamond', 'EB Garamond', Georgia, serif; box-shadow: 0 40px 90px -20px #000; }
+.ga-su::backdrop { background: rgba(5,7,9,0.72); }
+.ga-su-in { display: grid; grid-template-columns: 250px 1fr; }
+.ga-su-pic { background: #050709; display: grid; place-items: center; padding: 1.4rem; }
+.ga-su-pic img { width: 100%; height: auto; box-shadow: 0 14px 30px -10px #000; }
+.ga-su-txt { padding: 2.2rem 2rem 1.5rem; }
+.ga-su h2 { font: 500 1.5rem/1.25 'Cinzel', 'Trajan Pro', serif; margin: 0 2rem 0.7rem 0; color: #ede4d0; }
+.ga-su p { margin: 0; color: #d8cbac; font-size: 1.12rem; }
+.ga-su label { display: block; margin: 1.1rem 0 0.3rem; font-size: 1.05rem; }
+.ga-su-line { display: flex; gap: 0.5rem; }
+.ga-su input[type=email] { flex: 1; min-width: 0; font: inherit; font-size: 1.1rem; padding: 0.6rem 0.8rem; border: 0; border-radius: 0; background: #fbf7ec; color: #14191c; }
+.ga-su-go { flex: none; display: inline-block; font: inherit; font-weight: 600; font-size: 1.08rem; padding: 0.65rem 1.1rem; border: 0; background: #ecc78b; color: #14191c; cursor: pointer; text-decoration: none; }
+.ga-su-go:hover { background: #fbf7ec; }
+.ga-su-go:disabled { opacity: 0.6; cursor: default; }
+.ga-su .ga-su-fine { margin-top: 0.9rem; font-size: 1.02rem; line-height: 1.4; }
+.ga-su .ga-su-err { margin-top: 0.6rem; color: #f0b49a; }
+.ga-su .ga-su-err:empty { display: none; }
+.ga-su-no { display: block; margin: 0.7rem 0 0 -0.6rem; font: inherit; font-size: 1.05rem; padding: 0.5rem 0.6rem; background: none; border: 0; color: #d8cbac; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+.ga-su-no:hover { color: #e8c987; }
+.ga-su-x { position: absolute; top: 0.4rem; right: 0.4rem; width: 44px; height: 44px; font: 400 1.9rem/1 Georgia, serif; background: none; border: 0; color: #ede4d0; cursor: pointer; }
+.ga-su-x:hover { color: #e8c987; }
+.ga-su :focus-visible { outline: 2px solid #e8c987; outline-offset: 2px; }
+.ga-su h2:focus { outline: none; }
+.ga-su-done .ga-su-go { margin-top: 1.2rem; }
+@media (max-width: 680px) {
+  /* a sheet at the foot of the screen, so the page stays in view and a tap above it closes it */
+  .ga-su { margin: auto 0 0; width: 100vw; border-width: 1px 0 0; max-height: 80dvh; }
+  .ga-su-in { display: block; }
+  .ga-su-pic { float: left; width: 104px; margin: 1.35rem 1rem 0.4rem 1.25rem; padding: 0; background: none; }
+  .ga-su form, .ga-su-fine { clear: left; }
+  .ga-su-done { min-height: 170px; }
+  .ga-su-txt { padding: 1.3rem 1.25rem 0.9rem; }
+  .ga-su h2 { font-size: 1.2rem; }
+  .ga-su p { font-size: 1.08rem; }
+}

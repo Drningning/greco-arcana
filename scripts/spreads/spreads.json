@@ -1,0 +1,1357 @@
+[
+ {
+  "title": "The Philosopher’s Stone",
+  "question": "What useful quality have I buried inside a habit I want to change?",
+  "deckline": "Separate the deck into 3 piles.",
+  "piles": [
+   "All 16 Court cards",
+   "Cups from Ace through Ten",
+   "All 22 Major Arcana"
+  ],
+  "rule": [
+   "Set the rest aside. Draw from each pile once."
+  ],
+  "tradition": "Spiritual alchemy · Pythagorean numerology",
+  "reflect": "Think of a habit you would like to change. What does it help you do well? What do you hope to get from it? Look for a way to keep the skill and meet the need without repeating the habit.",
+  "positions": [
+   [
+    "1",
+    "The rough stone",
+    "Courts",
+    "Outer · How does the habit show itself to others?"
+   ],
+   [
+    "2",
+    "The descent",
+    "Cups",
+    "Soul · What desire is the habit trying to serve?"
+   ],
+   [
+    "3",
+    "The Stone",
+    "Majors",
+    "Destiny · What gift could serve that desire better?"
+   ]
+  ],
+  "together": "Taking over every task may combine foresight with care. Teaching a colleague how to anticipate a problem preserves both qualities while giving them room to act.",
+  "note": "For Arthur Edward Waite, the example in the counting key, the deal is 3rd Court, 7th Cup, 1st Major. The three positions themselves supply the alchemical sequence. No extra significator.",
+  "slug": "the-philosophers-stone",
+  "deck": "rota",
+  "topics": "self",
+  "summary": "",
+  "w": 262,
+  "h": 225
+ },
+ {
+  "title": "The Lightning Flash",
+  "question": "At which stage does my spiritual intention lose its force?",
+  "deckline": "Separate the deck into 4 piles.",
+  "piles": [
+   "Wands from Ace through Ten",
+   "Cups from Ace through Ten",
+   "Swords from Ace through Ten",
+   "Pentacles from Ace through Ten"
+  ],
+  "rule": [
+   "Set aside all Courts and Major Arcana."
+  ],
+  "tradition": "Hermetic Qabalah · The Four Worlds",
+  "reflect": "Think of something you keep meaning to do. You know why it matters. What does the Sword suggest you still need to decide before you can take the step shown by the Pentacle?",
+  "positions": [
+   [
+    "1",
+    "Atziluth",
+    "Wands",
+    "1 · What single purpose gives this work its fire?"
+   ],
+   [
+    "2",
+    "Briah",
+    "Cups",
+    "Soul · What heartfelt commitment sustains it?"
+   ],
+   [
+    "3",
+    "Yetzirah",
+    "Swords",
+    "Destiny · What skill gives the idea a workable plan?"
+   ],
+   [
+    "4",
+    "Assiah",
+    "Pentacles",
+    "10 · What finished act would make it real?"
+   ]
+  ],
+  "together": "A desire to pass on a tradition, fueled by gratitude to a mentor, becomes a teachable lecture only when the speaker chooses one symbol and works it through.",
+  "note": "One marks the source. Ten marks Malkuth, the point of concrete expression. The staircase adapts descent through the Worlds. It abbreviates the full Lightning Flash.",
+  "slug": "the-lightning-flash",
+  "deck": "rota",
+  "topics": "spirit work",
+  "summary": "",
+  "w": 262,
+  "h": 225
+ },
+ {
+  "title": "The Lost Word",
+  "question": "What commitment have I lost sight of at this turning point in my life?",
+  "deckline": "Separate the deck into 3 piles.",
+  "piles": [
+   "All 16 Court cards",
+   "All 22 Major Arcana",
+   "Pentacles from Ace through Ten"
+  ],
+  "rule": [
+   "Cycle the Major Arcana only. See page 2."
+  ],
+  "tradition": "Masonic initiation · Royal Arch symbolism",
+  "reflect": "When did the responsibilities of your role start getting in the way of the reason you took it on? Read the last two cards together. What could you do this week to honor the original commitment?",
+  "positions": [
+   [
+    "1",
+    "The builder",
+    "Courts",
+    "Outer · Which role have I been trying to maintain?"
+   ],
+   [
+    "2",
+    "The Temple",
+    "Majors",
+    "Soul · What ideal originally drew me to this role?"
+   ],
+   [
+    "3",
+    "The breach",
+    "Pentacles",
+    "5 · Where did strain enter the structure?"
+   ],
+   [
+    "4",
+    "The vault",
+    "Majors",
+    "Life Lesson · Which recurring test points inward?"
+   ],
+   [
+    "5",
+    "The Word",
+    "Majors",
+    "Destiny · Which principle can I put back into practice?"
+   ]
+  ],
+  "together": "A teacher takes office to educate. Administration crowds out study. The recovered promise could be to teach one Brother each month, even after leaving office.",
+  "note": "Five gives the breach the force of disruption. Three personal counts can total 27, so return skipped Majors to the bottom of their pile.",
+  "slug": "the-lost-word",
+  "deck": "rota",
+  "topics": "spirit work",
+  "summary": "",
+  "w": 262,
+  "h": 225
+ },
+ {
+  "title": "The Chymical Wedding",
+  "question": "How can I honor two genuine loyalties that pull me in opposite directions?",
+  "deckline": "Separate the deck into 4 piles.",
+  "piles": [
+   "The 4 Wands Court cards",
+   "The 4 Cups Court cards",
+   "Cups from Ace through Ten",
+   "All 22 Major Arcana"
+  ],
+  "rule": [
+   "Cycle the two Court piles only. See page 2."
+  ],
+  "tradition": "Rosicrucian alchemy · The sacred marriage",
+  "reflect": "Name two things you feel equally committed to. What could you give up on one side, and what could the other side offer? Use the fifth card to work out the terms. Does your answer to the sixth make room for both?",
+  "positions": [
+   [
+    "1",
+    "Sol",
+    "Wands Courts",
+    "Outer · What am I actively pledged to do?"
+   ],
+   [
+    "2",
+    "Luna",
+    "Cups Courts",
+    "Soul · What needs room to be received?"
+   ],
+   [
+    "3",
+    "The demand",
+    "Cups",
+    "5 · What must the active side relinquish?"
+   ],
+   [
+    "4",
+    "The offering",
+    "Cups",
+    "4 · What can the receptive side contribute?"
+   ],
+   [
+    "5",
+    "Mercurius",
+    "Majors",
+    "8 · What language could bring them together?"
+   ],
+   [
+    "6",
+    "The child",
+    "Majors",
+    "6 · What third possibility would honor both?"
+   ]
+  ],
+  "together": "If service releases the need for an audience and solitude offers depth, a fixed monthly meeting might let private study become a small teaching circle.",
+  "note": "Five and four correspond to Geburah and Chesed. Eight corresponds to Hod and six to Tiphareth.",
+  "slug": "the-chymical-wedding",
+  "deck": "rota",
+  "topics": "decision self",
+  "summary": "",
+  "w": 262,
+  "h": 225
+ },
+ {
+  "title": "The Serpent of Wisdom",
+  "question": "What has this cycle of study actually changed in me?",
+  "deckline": "Make one pile. Set all other cards aside.",
+  "piles": [
+   "All 22 Major Arcana"
+  ],
+  "rule": [
+   "Cycle this pile throughout. See page 2."
+  ],
+  "tradition": "Hermetic Qabalah · The Tree of Life",
+  "reflect": "Look for something you understand and care enough to practice. What has that taught you to refuse or offer? Compare the last two insights with the first two cards. Where can someone else see the change in you?",
+  "positions": [
+   [
+    "1",
+    "Malkuth",
+    "Majors",
+    "10 · What changed in my conduct?"
+   ],
+   [
+    "2",
+    "Yesod",
+    "Majors",
+    "9 · Which habitual image still shapes my behavior?"
+   ],
+   [
+    "3",
+    "Hod",
+    "Majors",
+    "8 · What can I now explain clearly?"
+   ],
+   [
+    "4",
+    "Netzach",
+    "Majors",
+    "7 · What keeps my devotion alive?"
+   ],
+   [
+    "5",
+    "Tiphareth",
+    "Majors",
+    "6 · Where have belief and conduct come together?"
+   ],
+   [
+    "6",
+    "Geburah",
+    "Majors",
+    "5 · What have I learned to refuse?"
+   ],
+   [
+    "7",
+    "Chesed",
+    "Majors",
+    "4 · What am I now qualified to give?"
+   ],
+   [
+    "8",
+    "Binah",
+    "Majors",
+    "3 · Which limit taught me understanding?"
+   ],
+   [
+    "9",
+    "Chokmah",
+    "Majors",
+    "2 · What fresh insight emerged?"
+   ],
+   [
+    "10",
+    "Kether",
+    "Majors",
+    "1 · What single principle gathers the whole work?"
+   ]
+  ],
+  "together": "Bring the Crown back to the first fan. State the principle at 10, the image at 2 that might sustain it and one act at 1 that proves it. The ascent reviews ten stations using trumps.",
+  "note": "",
+  "slug": "the-serpent-of-wisdom",
+  "deck": "rota",
+  "topics": "spirit self",
+  "summary": "",
+  "w": 262,
+  "h": 225
+ },
+ {
+  "title": "The Two Ambassadors",
+  "question": "Where will two partners cooperate easily, and where will they need a rule?",
+  "deckline": "Make one pile. Set all other cards aside.",
+  "piles": [
+   "All 36 decans (Twos through Tens of all four suits)"
+  ],
+  "rule": [
+   "Use the same pile for both partners. See page 10 for the decans."
+  ],
+  "tradition": "Planetary dignity · Elemental compatibility",
+  "reflect": "Compare the two elements. Check each planet in its own sign, then try it in the other person’s sign. Who can adapt more easily? Try letting that person work under the other’s lead. See page 16 for an example.",
+  "positions": [
+   [
+    "1",
+    "Partner A",
+    "Decans",
+    "A’s Outer · How does A approach the shared task?"
+   ],
+   [
+    "2",
+    "Partner B",
+    "Decans",
+    "B’s Outer · How does B approach the shared task?"
+   ]
+  ],
+  "together": "Name one shared task. Choose who should lead its first stage and write the handoff. If both arrangements strain the partnership, agree on a rule neither person can change alone.",
+  "note": "If birth names are unavailable, use the letter count of each person’s everyday first name instead, reduced to 1–9. This asks about the roles they actually answer to. Read observable behavior and verify it with both people.",
+  "slug": "the-two-ambassadors",
+  "deck": "hermetic",
+  "topics": "people work",
+  "summary": "",
+  "w": 262,
+  "h": 225
+ },
+ {
+  "title": "The Messenger’s Hour",
+  "question": "How can I deliver difficult news so the other person can act on it?",
+  "deckline": "Separate the deck into 2 piles.",
+  "piles": [
+   "The 12 zodiac trumps",
+   "All 36 decans (Twos through Tens)"
+  ],
+  "rule": [
+   "Reserve the Magician as card 1 before shuffling. Set all other unused cards aside."
+  ],
+  "tradition": "Planetary dignity · Mercury and communication",
+  "reflect": "How would you put the request if you could speak freely? Now consider Mercury in the listener’s sign. How would you change your wording? Check the last card’s planet in its own sign and compare the two signs by element.",
+  "positions": [
+   [
+    "1",
+    "Messenger",
+    "Fixed",
+    "Magician · Mercury carries the words."
+   ],
+   [
+    "2",
+    "The ear",
+    "Zodiac",
+    "Name · What tone would help this listener engage?"
+   ],
+   [
+    "3",
+    "The delivery",
+    "Decans",
+    "Date · What action should the message invite?"
+   ]
+  ],
+  "together": "Keep the request intact. With compatible elements ask directly. With friction, acknowledge a concern first. With a neutral pair, illustrate the request. Say both versions aloud.",
+  "note": "Name = count letters in the name you actually use to address the listener, reduced to 1–9. Date = the planned conversation date, or today for a rehearsal. For a group use its agreed name. Write one opening sentence.",
+  "slug": "the-messengers-hour",
+  "deck": "hermetic",
+  "topics": "people",
+  "summary": "",
+  "w": 262,
+  "h": 225
+ },
+ {
+  "title": "The Four Corners",
+  "question": "Which part of a shared enterprise needs reinforcement before we commit?",
+  "deckline": "Separate the deck into 2 piles.",
+  "piles": [
+   "The 7 planetary trumps",
+   "The 12 zodiac trumps"
+  ],
+  "rule": [
+   "Cycle both piles. See pages 9–10 for the trump lists."
+  ],
+  "tradition": "Traditional astrology · Pythagorean numerology",
+  "reflect": "Test each person’s planet in the sign of their assignment. Compare the two signs by element. Now exchange assignments. Does the difficulty stay with one person, stay with one job or disappear when they trade?",
+  "positions": [
+   [
+    "1",
+    "Initiative",
+    "Planets",
+    "Destiny of lead A · How does A take initiative?"
+   ],
+   [
+    "2",
+    "Stewardship",
+    "Planets",
+    "Destiny of lead B · How does B keep things going?"
+   ],
+   [
+    "3",
+    "Foundation",
+    "Zodiac",
+    "4 · What condition must be stable from the start?"
+   ],
+   [
+    "4",
+    "Endurance",
+    "Zodiac",
+    "Month · What condition must hold at review?"
+   ]
+  ],
+  "together": "If strain follows the same person, offer support. If it follows the same condition, change the terms. If both pairings improve, test a temporary exchange of duties.",
+  "note": "Use the birth names of the two leads, or the two full role titles for an unstaffed project. For month take 1–12, unreduced, from an agreed first review date. Four is the fixed foundation count.",
+  "slug": "the-four-corners",
+  "deck": "hermetic",
+  "topics": "work people",
+  "summary": "",
+  "w": 262,
+  "h": 225
+ },
+ {
+  "title": "The Turning Tide",
+  "question": "Which of two launch dates better suits the change I want to make?",
+  "deckline": "Separate the deck into 2 piles.",
+  "piles": [
+   "The 12 zodiac trumps",
+   "All 36 decans (Twos through Tens)"
+  ],
+  "rule": [
+   "Choose one planetary trump for card 1 before shuffling. Cycle the zodiac pile only."
+  ],
+  "tradition": "Planetary dignity · Calendar symbolism",
+  "reflect": "Compare the same planet in both dates’ signs. Then check each event card’s own dignity and compare its element with the climate for that date. Which date gives you a problem you can actually solve?",
+  "positions": [
+   [
+    "1",
+    "The purpose",
+    "Planets",
+    "Select the governing trump before shuffling."
+   ],
+   [
+    "2",
+    "A • climate",
+    "Zodiac",
+    "Month A · What conditions surround the first date?"
+   ],
+   [
+    "3",
+    "A • event",
+    "Decans",
+    "Date A · What is the likely pressure point?"
+   ],
+   [
+    "4",
+    "B • climate",
+    "Zodiac",
+    "Month B · What conditions surround the second?"
+   ],
+   [
+    "5",
+    "B • event",
+    "Decans",
+    "Date B · What is the likely pressure point?"
+   ]
+  ],
+  "together": "Use the earlier date for A and the later date for B. Which date supports your goal, and what would you need to do to make it work? The cards give a symbolic comparison of the dates.",
+  "note": "Month = 1–12. Date = reduced full date. Select Sun for visibility, Moon for care, Mercury for communication, Venus for accord, Mars for action, Jupiter for expansion or Saturn for durability.",
+  "slug": "the-turning-tide",
+  "deck": "hermetic",
+  "topics": "decision work",
+  "summary": "",
+  "w": 262,
+  "h": 225
+ },
+ {
+  "title": "The Council of Seven",
+  "question": "What keeps repeating, and which part of my response deserves closer study?",
+  "deckline": "Make one pile. Set all other cards aside.",
+  "piles": [
+   "All 36 decans (Twos through Tens of all four suits)"
+  ],
+  "rule": [
+   "Keep the four suits together. See page 10 for the decans."
+  ],
+  "tradition": "Seven classical planets · Elemental dignity",
+  "reflect": "What do you tend to do when something important to you feels threatened? Which explanation makes that reaction seem necessary? Look at what you gain from repeating it and what limit might help you respond differently.",
+  "positions": [
+   [
+    "1",
+    "Sun",
+    "Decans",
+    "1 · What identity am I protecting?"
+   ],
+   [
+    "2",
+    "Moon",
+    "Decans",
+    "2 · Which feeling returns?"
+   ],
+   [
+    "3",
+    "Mars",
+    "Decans",
+    "3 · Where do I push back?"
+   ],
+   [
+    "4",
+    "Mercury",
+    "Decans",
+    "4 · What story do I keep telling?"
+   ],
+   [
+    "5",
+    "Jupiter",
+    "Decans",
+    "5 · What am I enlarging?"
+   ],
+   [
+    "6",
+    "Venus",
+    "Decans",
+    "6 · What reward keeps me attached?"
+   ],
+   [
+    "7",
+    "Saturn",
+    "Decans",
+    "7 · Which boundary would interrupt the pattern?"
+   ]
+  ],
+  "together": "Check each planet in the sign of its card. Compare Jupiter’s element with Venus’s and Saturn’s. Which is easier to sustain, the reward or the boundary? Try changing one for a week.",
+  "note": "",
+  "slug": "the-council-of-seven",
+  "deck": "hermetic",
+  "topics": "self",
+  "summary": "",
+  "w": 262,
+  "h": 225
+ },
+ {
+  "title": "Past, Present, Future",
+  "group": "Three cards / Time and advice",
+  "groupline": "Start with a specific event. Ask what changed or what you can do next.",
+  "positions": [
+   [
+    "1",
+    "What brought me here?"
+   ],
+   [
+    "2",
+    "What is happening now?"
+   ],
+   [
+    "3",
+    "Where is this heading if I continue?"
+   ]
+  ],
+  "reflect": "Look for what changed between the first two cards. If that change continues, does the third card make sense? Name one choice you have today that could change the direction.",
+  "foot": "Shuffle the full deck and draw from the top. Read the cards in the order shown.",
+  "slug": "past-present-future",
+  "deck": "any",
+  "topics": "now",
+  "summary": "See how you arrived here and where you are heading if nothing changes.",
+  "w": 230,
+  "h": 245
+ },
+ {
+  "title": "Me, Event, Advice",
+  "group": "Three cards / Time and advice",
+  "groupline": "Start with a specific event. Ask what changed or what you can do next.",
+  "positions": [
+   [
+    "1",
+    "Me · How am I approaching this?"
+   ],
+   [
+    "2",
+    "Event · What actually happened?"
+   ],
+   [
+    "3",
+    "Advice · How should I handle the event?"
+   ]
+  ],
+  "reflect": "What part of the event does the advice address directly? Separate what you felt from what happened. If a reply is overdue, for example, the useful advice might be to ask for a date instead of guessing why.",
+  "foot": "Shuffle the full deck and draw from the top. Read the cards in the order shown.",
+  "slug": "me-event-advice",
+  "deck": "any",
+  "topics": "now",
+  "summary": "Separate what you felt from what happened, then ask how to handle it.",
+  "w": 230,
+  "h": 245
+ },
+ {
+  "title": "Body, Mind, Spirit",
+  "group": "Three cards / Self-knowledge",
+  "groupline": "Compare different parts of yourself before deciding what to do.",
+  "positions": [
+   [
+    "1",
+    "Body · What do I have energy for?"
+   ],
+   [
+    "2",
+    "Mind · What seems reasonable?"
+   ],
+   [
+    "3",
+    "Spirit · What matters most to me?"
+   ]
+  ],
+  "reflect": "Which two agree? Give the third a say. If your ideals and plans agree but your body needs rest, what smaller commitment could you keep?",
+  "foot": "Shuffle the full deck and draw from the top. Read the cards in the order shown.",
+  "slug": "body-mind-spirit",
+  "deck": "any",
+  "topics": "self",
+  "summary": "Find out which part of you has been left out of the decision.",
+  "w": 230,
+  "h": 245
+ },
+ {
+  "title": "The Third Way",
+  "group": "Three cards / Self-knowledge",
+  "groupline": "Compare different parts of yourself before deciding what to do.",
+  "positions": [
+   [
+    "1",
+    "What I normally do"
+   ],
+   [
+    "2",
+    "The opposite approach"
+   ],
+   [
+    "3",
+    "An alternative that draws on both"
+   ]
+  ],
+  "reflect": "Imagine taking each approach to its extreme. What does each protect? The third choice needs to preserve something valuable from both.",
+  "foot": "Shuffle the full deck and draw from the top. Read the cards in the order shown.",
+  "slug": "the-third-way",
+  "deck": "any",
+  "topics": "decision self",
+  "summary": "Look for an option that keeps the best of two opposite approaches.",
+  "w": 230,
+  "h": 245
+ },
+ {
+  "title": "Two Sides of a Relationship",
+  "group": "Three cards / Perspective",
+  "groupline": "Use these when you feel certain about your answer but curious about your assumptions.",
+  "positions": [
+   [
+    "1",
+    "What I bring to this relationship"
+   ],
+   [
+    "2",
+    "What I assume about the other person"
+   ],
+   [
+    "3",
+    "What I can ask them directly"
+   ]
+  ],
+  "reflect": "How much of that assumption comes from your own experience? Turn the last card into a question the other person can answer in their own words.",
+  "foot": "The any-deck section includes traditional layouts and new variations on published reading exercises.",
+  "slug": "two-sides-of-a-relationship",
+  "deck": "any",
+  "topics": "people",
+  "summary": "Turn an assumption about someone into a question you can ask them.",
+  "w": 230,
+  "h": 245
+ },
+ {
+  "title": "The Dream Image",
+  "group": "Three cards / Perspective",
+  "groupline": "Use these when you feel certain about your answer but curious about your assumptions.",
+  "positions": [
+   [
+    "1",
+    "The image I remember most vividly"
+   ],
+   [
+    "2",
+    "The feeling it left behind"
+   ],
+   [
+    "3",
+    "Where that feeling appears in waking life"
+   ]
+  ],
+  "reflect": "Start with a detail you remember from the dream. Read the last two together. What recent moment felt like that, even if the setting was completely different?",
+  "foot": "The any-deck section includes traditional layouts and new variations on published reading exercises.",
+  "slug": "the-dream-image",
+  "deck": "any",
+  "topics": "self spirit",
+  "summary": "Trace the feeling a dream left behind back to waking life.",
+  "w": 230,
+  "h": 245
+ },
+ {
+  "title": "The Four Elements",
+  "group": "Four cards / Taking stock",
+  "groupline": "Use four perspectives to find the part of a situation you have overlooked.",
+  "positions": [
+   [
+    "1",
+    "Fire · What do I want to do?"
+   ],
+   [
+    "2",
+    "Air · What do I need to understand?"
+   ],
+   [
+    "3",
+    "Water · How do I feel about it?"
+   ],
+   [
+    "4",
+    "Earth · What resources can I use?"
+   ]
+  ],
+  "reflect": "Compare desire with feeling, then compare your plan with what you can afford in time and effort. Which difference needs your attention first?",
+  "foot": "Shuffle the full deck and draw from the top. Read the cards in the order shown.",
+  "slug": "the-four-elements",
+  "deck": "any",
+  "topics": "now",
+  "summary": "Weigh desire, understanding, feeling and resources against one another.",
+  "w": 230,
+  "h": 245
+ },
+ {
+  "title": "The Whole Person",
+  "group": "Four cards / Taking stock",
+  "groupline": "Use four perspectives to find the part of a situation you have overlooked.",
+  "positions": [
+   [
+    "1",
+    "How I see myself"
+   ],
+   [
+    "2",
+    "How I tend to come across"
+   ],
+   [
+    "3",
+    "What I keep private"
+   ],
+   [
+    "4",
+    "What I want to express more openly"
+   ]
+  ],
+  "reflect": "Compare 1 with 3 and 2 with 4. Which private strength could you put to use in a way others would recognize?",
+  "foot": "Shuffle the full deck and draw from the top. Read the cards in the order shown.",
+  "slug": "the-whole-person",
+  "deck": "any",
+  "topics": "self",
+  "summary": "Compare how you see yourself with how you come across.",
+  "w": 230,
+  "h": 245
+ },
+ {
+  "title": "Either Way",
+  "group": "Four cards / Decisions",
+  "groupline": "Decide what you want the reading to help you choose before you shuffle.",
+  "positions": [
+   [
+    "1",
+    "What I gain by choosing A"
+   ],
+   [
+    "2",
+    "The price of A"
+   ],
+   [
+    "3",
+    "What I gain by choosing B"
+   ],
+   [
+    "4",
+    "The price of B"
+   ]
+  ],
+  "reflect": "Read each choice with its cost. If both outcomes were equally attractive, which price would you willingly pay?",
+  "foot": "Shuffle the full deck and draw from the top. Read the cards in the order shown.",
+  "slug": "either-way",
+  "deck": "any",
+  "topics": "decision",
+  "summary": "Set what each choice offers beside what it costs.",
+  "w": 230,
+  "h": 245
+ },
+ {
+  "title": "Working Through an Obstacle",
+  "group": "Four cards / Decisions",
+  "groupline": "Decide what you want the reading to help you choose before you shuffle.",
+  "positions": [
+   [
+    "1",
+    "The goal"
+   ],
+   [
+    "2",
+    "What gets in the way"
+   ],
+   [
+    "3",
+    "What I already have going for me"
+   ],
+   [
+    "4",
+    "One step that uses that advantage"
+   ]
+  ],
+  "reflect": "How does 2 interfere with 1? The action in 4 should use the resource in 3 to address that exact difficulty.",
+  "foot": "Shuffle the full deck and draw from the top. Read the cards in the order shown.",
+  "slug": "working-through-an-obstacle",
+  "deck": "any",
+  "topics": "now work",
+  "summary": "Use an advantage you already have against the thing in your way.",
+  "w": 230,
+  "h": 245
+ },
+ {
+  "title": "The Crossroads",
+  "group": "Five cards / Choices",
+  "groupline": "Compare where you are with the direction you want to take.",
+  "positions": [
+   [
+    "1",
+    "The decision I face"
+   ],
+   [
+    "2",
+    "My first step on path A"
+   ],
+   [
+    "3",
+    "Where A could lead"
+   ],
+   [
+    "4",
+    "My first step on path B"
+   ],
+   [
+    "5",
+    "Where B could lead"
+   ]
+  ],
+  "reflect": "Compare the first steps before comparing the outcomes. Which choice depends on something you cannot control?",
+  "foot": "Shuffle the full deck and draw from the top. Read the cards in the order shown.",
+  "slug": "the-crossroads",
+  "deck": "any",
+  "topics": "decision",
+  "summary": "Compare the first step on each path with where it could lead.",
+  "w": 230,
+  "h": 245
+ },
+ {
+  "title": "The Hidden Influence",
+  "group": "Five cards / Choices",
+  "groupline": "Compare where you are with the direction you want to take.",
+  "positions": [
+   [
+    "1",
+    "What I notice"
+   ],
+   [
+    "2",
+    "What I overlook"
+   ],
+   [
+    "3",
+    "The pattern they create together"
+   ],
+   [
+    "4",
+    "What keeps that pattern in place"
+   ],
+   [
+    "5",
+    "What might interrupt it"
+   ]
+  ],
+  "reflect": "Compare what you notice with what you overlook. If you removed the influence in 4, how would your response to 3 change? Try that response once.",
+  "foot": "Shuffle the full deck and draw from the top. Read the cards in the order shown.",
+  "slug": "the-hidden-influence",
+  "deck": "any",
+  "topics": "now self",
+  "summary": "Find what keeps a pattern in place and what might interrupt it.",
+  "w": 230,
+  "h": 245
+ },
+ {
+  "title": "The Relationship Mirror",
+  "group": "Five cards / Relationships",
+  "groupline": "Use what you have observed. Treat guesses about another person as questions.",
+  "positions": [
+   [
+    "1",
+    "What I offer"
+   ],
+   [
+    "2",
+    "What I expect in return"
+   ],
+   [
+    "3",
+    "What I have received"
+   ],
+   [
+    "4",
+    "What they have asked of me"
+   ],
+   [
+    "5",
+    "An agreement we could try"
+   ]
+  ],
+  "reflect": "Where is there a difference between what one person offers and what the other asks for? Let 5 suggest a way to talk about it.",
+  "foot": "Optional linked draw for the Wheel only. See the counting examples on page 29.",
+  "slug": "the-relationship-mirror",
+  "deck": "any",
+  "topics": "people",
+  "summary": "Compare what each person offers with what the other asks for.",
+  "w": 230,
+  "h": 245
+ },
+ {
+  "title": "The Turning Wheel",
+  "group": "Five cards / Relationships",
+  "groupline": "Use what you have observed. Treat guesses about another person as questions.",
+  "positions": [
+   [
+    "1",
+    "What keeps recurring"
+   ],
+   [
+    "2",
+    "How it begins"
+   ],
+   [
+    "3",
+    "What I do next"
+   ],
+   [
+    "4",
+    "What I get out of it"
+   ],
+   [
+    "5",
+    "Where I could respond differently"
+   ]
+  ],
+  "reflect": "Try the linked draw below. Read the outer cards as a sequence. At which point could you change the ending without needing to change anybody else?",
+  "foot": "Optional linked draw for the Wheel only. See the counting examples on page 29.",
+  "slug": "the-turning-wheel",
+  "deck": "any",
+  "topics": "self",
+  "summary": "Follow a recurring situation around and find where you could step off.",
+  "w": 230,
+  "h": 245
+ },
+ {
+  "title": "The Horseshoe",
+  "group": "Seven cards / Reflection",
+  "groupline": "Use seven stages to see which part of a longer process needs attention.",
+  "positions": [
+   [
+    "1",
+    "The background"
+   ],
+   [
+    "2",
+    "The present"
+   ],
+   [
+    "3",
+    "What I have yet to notice"
+   ],
+   [
+    "4",
+    "My best course of action"
+   ],
+   [
+    "5",
+    "Other people’s contribution"
+   ],
+   [
+    "6",
+    "The main obstacle"
+   ],
+   [
+    "7",
+    "The likely direction"
+   ]
+  ],
+  "reflect": "Compare 1 with 7, 2 with 6 and 3 with 5. How does the action at 4 address what you discovered in those pairs?",
+  "foot": "Shuffle the full deck and draw from the top. Read the cards in the order shown.",
+  "slug": "the-horseshoe",
+  "deck": "any",
+  "topics": "now",
+  "summary": "Read a situation from its background to its likely direction, with your best action at the center.",
+  "w": 230,
+  "h": 245
+ },
+ {
+  "title": "Seven Centers",
+  "group": "Seven cards / Reflection",
+  "groupline": "Use seven stages to see which part of a longer process needs attention.",
+  "positions": [
+   [
+    "1",
+    "Root · What helps me feel secure?"
+   ],
+   [
+    "2",
+    "Sacral · What brings enjoyment?"
+   ],
+   [
+    "3",
+    "Solar plexus · What can I decide?"
+   ],
+   [
+    "4",
+    "Heart · What deserves care?"
+   ],
+   [
+    "5",
+    "Throat · What needs saying?"
+   ],
+   [
+    "6",
+    "Brow · What am I seeing clearly?"
+   ],
+   [
+    "7",
+    "Crown · What gives this meaning?"
+   ]
+  ],
+  "reflect": "Read upward. Where does your answer to one question make the next difficult? Start there. This is a reflection on experience, not a health assessment.",
+  "foot": "Shuffle the full deck and draw from the top. Read the cards in the order shown.",
+  "slug": "seven-centers",
+  "deck": "any",
+  "topics": "self spirit",
+  "summary": "Read upward through seven questions, from security to meaning.",
+  "w": 230,
+  "h": 245
+ },
+ {
+  "title": "The Work Cycle",
+  "group": "Seven cards / Reading patterns",
+  "groupline": "Try these when you suspect the story you tell yourself has left something out.",
+  "positions": [
+   [
+    "1",
+    "Where the work began"
+   ],
+   [
+    "2",
+    "What supports it"
+   ],
+   [
+    "3",
+    "What drains it"
+   ],
+   [
+    "4",
+    "The decision I keep postponing"
+   ],
+   [
+    "5",
+    "What to continue"
+   ],
+   [
+    "6",
+    "What to change"
+   ],
+   [
+    "7",
+    "What progress would look like"
+   ]
+  ],
+  "reflect": "Read the first three together. How would deciding 4 change what you keep and what you drop? Define one sign of progress you could check next week.",
+  "foot": "Shuffle the full deck and draw from the top. Read the cards in the order shown.",
+  "slug": "the-work-cycle",
+  "deck": "any",
+  "topics": "work",
+  "summary": "Review a project: what supports it, what drains it and what to change.",
+  "w": 230,
+  "h": 245
+ },
+ {
+  "title": "Two Views of the Same Event",
+  "group": "Seven cards / Reading patterns",
+  "groupline": "Try these when you suspect the story you tell yourself has left something out.",
+  "positions": [
+   [
+    "1",
+    "My account"
+   ],
+   [
+    "2",
+    "My emotional investment"
+   ],
+   [
+    "3",
+    "Another possible account"
+   ],
+   [
+    "4",
+    "What might explain that view"
+   ],
+   [
+    "5",
+    "What I know firsthand"
+   ],
+   [
+    "6",
+    "What I still need to check"
+   ],
+   [
+    "7",
+    "One fair next step"
+   ]
+  ],
+  "reflect": "Look for the difference between the two stories. Test it against the evidence at 5 and the unanswered question at 6. Choose a step that remains fair under either story.",
+  "foot": "Shuffle the full deck and draw from the top. Read the cards in the order shown.",
+  "slug": "two-views-of-the-same-event",
+  "deck": "any",
+  "topics": "people now",
+  "summary": "Test your account of an event against another possible account.",
+  "w": 230,
+  "h": 245
+ },
+ {
+  "title": "The Celtic Cross",
+  "group": "Ten cards / The wider picture",
+  "groupline": "One layout follows a situation. The other explores how an intention becomes an act.",
+  "positions": [
+   [
+    "1",
+    "The situation"
+   ],
+   [
+    "2",
+    "What crosses it"
+   ],
+   [
+    "3",
+    "The underlying cause"
+   ],
+   [
+    "4",
+    "What is passing"
+   ],
+   [
+    "5",
+    "What I hope to achieve"
+   ],
+   [
+    "6",
+    "What comes next"
+   ],
+   [
+    "7",
+    "My stance"
+   ],
+   [
+    "8",
+    "The environment"
+   ],
+   [
+    "9",
+    "Hopes and fears"
+   ],
+   [
+    "10",
+    "Likely outcome"
+   ]
+  ],
+  "reflect": "Compare 3 with 5, then 7 with 8. How much of the outcome depends on your own response to 2?",
+  "foot": "These readings use the whole deck, including Courts and Aces. No separate significator is needed.",
+  "slug": "the-celtic-cross",
+  "deck": "any",
+  "topics": "now",
+  "summary": "The classic ten-card layout for a full look at one situation.",
+  "w": 230,
+  "h": 245
+ },
+ {
+  "title": "The Tree of Life",
+  "group": "Ten cards / The wider picture",
+  "groupline": "One layout follows a situation. The other explores how an intention becomes an act.",
+  "positions": [
+   [
+    "1",
+    "Kether · The original purpose"
+   ],
+   [
+    "2",
+    "Chokmah · The first impulse"
+   ],
+   [
+    "3",
+    "Binah · The shape it takes"
+   ],
+   [
+    "4",
+    "Chesed · What to encourage"
+   ],
+   [
+    "5",
+    "Geburah · What to limit"
+   ],
+   [
+    "6",
+    "Tiphareth · What brings balance"
+   ],
+   [
+    "7",
+    "Netzach · What keeps desire alive"
+   ],
+   [
+    "8",
+    "Hod · How to express it"
+   ],
+   [
+    "9",
+    "Yesod · The underlying pattern"
+   ],
+   [
+    "10",
+    "Malkuth · The visible result"
+   ]
+  ],
+  "reflect": "Compare the pairs 2/3, 4/5 and 7/8. Then follow 1, 6, 9 and 10. Would you recognize the original intention in the result?",
+  "foot": "These readings use the whole deck, including Courts and Aces. No separate significator is needed.",
+  "slug": "the-tree-of-life",
+  "deck": "any",
+  "topics": "spirit work",
+  "summary": "Follow an intention from its original purpose to its visible result.",
+  "w": 230,
+  "h": 245
+ },
+ {
+  "title": "The Relationship Inventory",
+  "group": "Ten cards / A second look",
+  "groupline": "These two variations revisit a decision from several perspectives.",
+  "positions": [
+   [
+    "1",
+    "My stated goal"
+   ],
+   [
+    "2",
+    "Their stated goal"
+   ],
+   [
+    "3",
+    "What I contribute"
+   ],
+   [
+    "4",
+    "What I receive"
+   ],
+   [
+    "5",
+    "What I avoid"
+   ],
+   [
+    "6",
+    "What we rarely discuss"
+   ],
+   [
+    "7",
+    "My boundary"
+   ],
+   [
+    "8",
+    "Their expressed boundary"
+   ],
+   [
+    "9",
+    "The condition for agreement"
+   ],
+   [
+    "10",
+    "A practical proposal"
+   ]
+  ],
+  "reflect": "Compare each pair before reading 9. What could you propose at 10 that respects both boundaries and gives each person something they asked for?",
+  "foot": "Optional for either reading. Calculate the underlying theme on page 29 after reading the entire layout.",
+  "slug": "the-relationship-inventory",
+  "deck": "any",
+  "topics": "people",
+  "summary": "Set both people’s goals, contributions and boundaries side by side.",
+  "w": 230,
+  "h": 245
+ },
+ {
+  "title": "The Year in Review",
+  "group": "Ten cards / A second look",
+  "groupline": "These two variations revisit a decision from several perspectives.",
+  "positions": [
+   [
+    "1",
+    "What I set out to do"
+   ],
+   [
+    "2",
+    "What I tried"
+   ],
+   [
+    "3",
+    "What happened"
+   ],
+   [
+    "4",
+    "What surprised me"
+   ],
+   [
+    "5",
+    "How I responded"
+   ],
+   [
+    "6",
+    "What changed"
+   ],
+   [
+    "7",
+    "What I learned"
+   ],
+   [
+    "8",
+    "What I will repeat"
+   ],
+   [
+    "9",
+    "What I will retire"
+   ],
+   [
+    "10",
+    "The lesson I want to remember"
+   ]
+  ],
+  "reflect": "Read each row as one sentence. Then compare 1, 5 and 9. How has your response to the unexpected changed what you value?",
+  "foot": "Optional for either reading. Calculate the underlying theme on page 29 after reading the entire layout.",
+  "slug": "the-year-in-review",
+  "deck": "any",
+  "topics": "self work",
+  "summary": "Look back over a year and name the lesson you want to keep.",
+  "w": 230,
+  "h": 245
+ }
+]

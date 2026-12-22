@@ -339,6 +339,12 @@
   [headers.values]
     Cache-Control = "public, max-age=31536000, immutable"
 
+# The tarot handbook is a gift for newsletter subscribers: keep the file itself out of search results.
+[[headers]]
+  for = "/downloads/*"
+  [headers.values]
+    X-Robots-Tag = "noindex"
+
 # Security headers
 [[headers]]
   for = "/*"
